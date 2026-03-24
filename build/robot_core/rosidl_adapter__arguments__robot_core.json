@@ -1,0 +1,6 @@
+{
+  "package_name": "robot_core",
+  "non_idl_tuples": [
+    "/home/duarte/edubot/ros_ws/src/robot_core:srv/SetMode.srv"
+  ]
+}

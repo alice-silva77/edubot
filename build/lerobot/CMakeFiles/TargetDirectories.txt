@@ -1,0 +1,13 @@
+/home/duarte/edubot/build/lerobot/CMakeFiles/uninstall.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/lerobot_uninstall.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/lerobot_sim.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/lerobot_hw.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/lerobot_read.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/path_publisher.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/test.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/edit_cache.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/rebuild_cache.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/list_install_components.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/install.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/install/local.dir
+/home/duarte/edubot/build/lerobot/CMakeFiles/install/strip.dir

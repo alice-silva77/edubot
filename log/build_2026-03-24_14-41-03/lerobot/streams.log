@@ -1,0 +1,60 @@
+[0.008s] Invoking command in '/home/duarte/edubot/build/lerobot': AMENT_PREFIX_PATH=/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/feetech_cpp_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/feetech_cpp_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/duarte/edubot/install/robot_sim/lib:/home/duarte/edubot/install/robot_core/lib:/home/duarte/edubot/install/feetech_cpp_lib/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/duarte/edubot/install/robot_core/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/duarte/edubot/build/lerobot -- -j8 -l8
+[0.058s] [ 50%] Built target path_publisher
+[0.059s] [ 50%] Built target lerobot_read
+[0.063s] [ 75%] Built target lerobot_hw
+[0.063s] [100%] Built target lerobot_sim
+[0.072s] Invoked command in '/home/duarte/edubot/build/lerobot' returned '0': AMENT_PREFIX_PATH=/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/feetech_cpp_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/feetech_cpp_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/duarte/edubot/install/robot_sim/lib:/home/duarte/edubot/install/robot_core/lib:/home/duarte/edubot/install/feetech_cpp_lib/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/duarte/edubot/install/robot_core/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/duarte/edubot/build/lerobot -- -j8 -l8
+[0.074s] Invoking command in '/home/duarte/edubot/build/lerobot': AMENT_PREFIX_PATH=/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/feetech_cpp_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/feetech_cpp_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/duarte/edubot/install/robot_sim/lib:/home/duarte/edubot/install/robot_core/lib:/home/duarte/edubot/install/feetech_cpp_lib/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/duarte/edubot/install/robot_core/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/duarte/edubot/build/lerobot
+[0.080s] -- Install configuration: ""
+[0.080s] -- Up-to-date: /home/duarte/edubot/install/lerobot/lib/lerobot/lerobot_sim
+[0.081s] -- Up-to-date: /home/duarte/edubot/install/lerobot/lib/lerobot/lerobot_hw
+[0.081s] -- Up-to-date: /home/duarte/edubot/install/lerobot/lib/lerobot/lerobot_read
+[0.081s] -- Up-to-date: /home/duarte/edubot/install/lerobot/lib/lerobot/path_publisher
+[0.081s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/launch
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/launch/hw_velocity.launch.py
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/launch/sim_velocity.launch.py
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/launch/hw_read.launch.py
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/launch/sim_position.launch.py
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/launch/rviz.launch.py
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/launch/hw_position.launch.py
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/launch/joint_slider.launch.py
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/config
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/config/.gitignore
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/config/robot_read.yaml
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/config/robot_hw.yaml
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/config/lerobot_pos_sim.yaml
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/config/lerobot_vel_sim.yaml
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/rviz
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/rviz/rviz_basic_settings.rviz
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/urdf
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/urdf/lerobot.urdf
+[0.082s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Rotation_Pitch.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Base.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Upper_Arm.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Base_Motor.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Fixed_Jaw_Motor.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Lower_Arm.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Wrist_Pitch_Roll_Motor.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Wrist_Pitch_Roll.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Upper_Arm_Motor.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Lower_Arm_Motor.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Rotation_Pitch_Motor.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Fixed_Jaw.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/meshes/Moving_Jaw.stl
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/ament_index/resource_index/package_run_dependencies/lerobot
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/ament_index/resource_index/parent_prefix_path/lerobot
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/environment/ament_prefix_path.sh
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/environment/ament_prefix_path.dsv
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/environment/path.sh
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/environment/path.dsv
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/local_setup.bash
+[0.083s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/local_setup.sh
+[0.084s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/local_setup.zsh
+[0.084s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/local_setup.dsv
+[0.084s] -- Installing: /home/duarte/edubot/install/lerobot/share/lerobot/package.dsv
+[0.084s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/ament_index/resource_index/packages/lerobot
+[0.084s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/cmake/lerobotConfig.cmake
+[0.084s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/cmake/lerobotConfig-version.cmake
+[0.084s] -- Up-to-date: /home/duarte/edubot/install/lerobot/share/lerobot/package.xml
+[0.085s] Invoked command in '/home/duarte/edubot/build/lerobot' returned '0': AMENT_PREFIX_PATH=/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/feetech_cpp_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/feetech_cpp_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/duarte/edubot/install/robot_sim/lib:/home/duarte/edubot/install/robot_core/lib:/home/duarte/edubot/install/feetech_cpp_lib/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/duarte/edubot/install/robot_core/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/duarte/edubot/build/lerobot

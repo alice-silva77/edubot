@@ -1,0 +1,27 @@
+[0.686s] Invoking command in '/home/duarte/edubot/ros_ws/src/python_controllers': PYTHONPATH=/home/duarte/edubot/build/python_controllers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/duarte/edubot/install/python_controllers/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/python_controllers build --build-base /home/duarte/edubot/build/python_controllers/build install --record /home/duarte/edubot/build/python_controllers/install.log --single-version-externally-managed install_data
+[0.865s] running egg_info
+[0.866s] writing ../../../build/python_controllers/python_controllers.egg-info/PKG-INFO
+[0.866s] writing dependency_links to ../../../build/python_controllers/python_controllers.egg-info/dependency_links.txt
+[0.866s] writing entry points to ../../../build/python_controllers/python_controllers.egg-info/entry_points.txt
+[0.866s] writing requirements to ../../../build/python_controllers/python_controllers.egg-info/requires.txt
+[0.866s] writing top-level names to ../../../build/python_controllers/python_controllers.egg-info/top_level.txt
+[0.868s] reading manifest file '../../../build/python_controllers/python_controllers.egg-info/SOURCES.txt'
+[0.869s] writing manifest file '../../../build/python_controllers/python_controllers.egg-info/SOURCES.txt'
+[0.869s] running build
+[0.869s] running build_py
+[0.869s] running install
+[0.870s] running install_lib
+[0.870s] running install_data
+[0.871s] running install_egg_info
+[0.872s] removing '/home/duarte/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers-0.0.0-py3.10.egg-info' (and everything under it)
+[0.872s] Copying ../../../build/python_controllers/python_controllers.egg-info to /home/duarte/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers-0.0.0-py3.10.egg-info
+[0.873s] running install_scripts
+[0.888s] Installing circle_traj script to /home/duarte/edubot/install/python_controllers/lib/python_controllers
+[0.888s] Installing cube_stacker script to /home/duarte/edubot/install/python_controllers/lib/python_controllers
+[0.889s] Installing example_pos_traj script to /home/duarte/edubot/install/python_controllers/lib/python_controllers
+[0.889s] Installing example_vel_traj script to /home/duarte/edubot/install/python_controllers/lib/python_controllers
+[0.889s] Installing letter_a_traj script to /home/duarte/edubot/install/python_controllers/lib/python_controllers
+[0.889s] Installing path_follower script to /home/duarte/edubot/install/python_controllers/lib/python_controllers
+[0.889s] Installing pick_and_place script to /home/duarte/edubot/install/python_controllers/lib/python_controllers
+[0.889s] writing list of installed files to '/home/duarte/edubot/build/python_controllers/install.log'
+[0.906s] Invoked command in '/home/duarte/edubot/ros_ws/src/python_controllers' returned '0': PYTHONPATH=/home/duarte/edubot/build/python_controllers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/duarte/edubot/install/python_controllers/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/python_controllers build --build-base /home/duarte/edubot/build/python_controllers/build install --record /home/duarte/edubot/build/python_controllers/install.log --single-version-externally-managed install_data

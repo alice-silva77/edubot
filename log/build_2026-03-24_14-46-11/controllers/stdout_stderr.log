@@ -1,0 +1,24 @@
+[ 50%] Built target example_pos_traj
+[100%] Built target example_vel_traj
+-- Install configuration: ""
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/launch
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/launch/lerobot_controller.launch.py
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/config
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/config/lerobot_params.yaml
+-- Up-to-date: /home/duarte/edubot/install/controllers/lib/controllers/example_pos_traj
+-- Up-to-date: /home/duarte/edubot/install/controllers/lib/controllers/example_vel_traj
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/ament_index/resource_index/package_run_dependencies/controllers
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/ament_index/resource_index/parent_prefix_path/controllers
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/environment/ament_prefix_path.sh
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/environment/path.sh
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/environment/path.dsv
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/local_setup.bash
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/local_setup.sh
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/local_setup.zsh
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/local_setup.dsv
+-- Installing: /home/duarte/edubot/install/controllers/share/controllers/package.dsv
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/ament_index/resource_index/packages/controllers
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/cmake/controllersConfig.cmake
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/cmake/controllersConfig-version.cmake
+-- Up-to-date: /home/duarte/edubot/install/controllers/share/controllers/package.xml

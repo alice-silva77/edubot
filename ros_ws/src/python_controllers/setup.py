@@ -22,6 +22,11 @@ setup(
         'console_scripts': [
             'example_pos_traj = python_controllers.example_pos_traj:main',
             'example_vel_traj = python_controllers.example_vel_traj:main',
+            'circle_traj = python_controllers.circle_traj:main',
+            'letter_a_traj = python_controllers.letter_a_traj:main',
+            'pick_and_place = python_controllers.pick_and_place:main',
+            'cube_stacker = python_controllers.cube_stacker:main',
+            'path_follower = python_controllers.path_follower:main',
         ],
     },
 )

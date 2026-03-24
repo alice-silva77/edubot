@@ -1,0 +1,4 @@
+Invoking command in '/home/duarte/edubot/build/controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/duarte/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/controllers -- -j8 -l8
+Invoked command in '/home/duarte/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/duarte/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/controllers -- -j8 -l8
+Invoking command in '/home/duarte/edubot/build/controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/duarte/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/controllers
+Invoked command in '/home/duarte/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/duarte/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/controllers

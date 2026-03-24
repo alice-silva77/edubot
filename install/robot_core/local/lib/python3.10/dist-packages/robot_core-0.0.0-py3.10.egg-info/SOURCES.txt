@@ -1,0 +1,8 @@
+setup.py
+robot_core/__init__.py
+robot_core.egg-info/PKG-INFO
+robot_core.egg-info/SOURCES.txt
+robot_core.egg-info/dependency_links.txt
+robot_core.egg-info/top_level.txt
+robot_core/srv/__init__.py
+robot_core/srv/_set_mode.py

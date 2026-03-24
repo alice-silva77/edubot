@@ -1,0 +1,2 @@
+/usr/bin/ar qc libfeetech_lib.a CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o
+/usr/bin/ranlib libfeetech_lib.a

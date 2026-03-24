@@ -1,0 +1,80 @@
+[0.011s] Invoking command in '/home/duarte/edubot/build/controllers': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/duarte/edubot/ros_ws/src/controllers -DCMAKE_INSTALL_PREFIX=/home/duarte/edubot/install/controllers
+[0.097s] -- The C compiler identification is GNU 11.4.0
+[0.177s] -- The CXX compiler identification is GNU 11.4.0
+[0.185s] -- Detecting C compiler ABI info
+[0.239s] -- Detecting C compiler ABI info - done
+[0.245s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.246s] -- Detecting C compile features
+[0.246s] -- Detecting C compile features - done
+[0.249s] -- Detecting CXX compiler ABI info
+[0.327s] -- Detecting CXX compiler ABI info - done
+[0.337s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.337s] -- Detecting CXX compile features
+[0.337s] -- Detecting CXX compile features - done
+[0.339s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.472s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.546s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[0.589s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.593s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.603s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.617s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.634s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.680s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.683s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.763s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.788s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.823s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.832s] -- Looking for pthread.h
+[0.886s] -- Looking for pthread.h - found
+[0.887s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.946s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.947s] -- Found Threads: TRUE  
+[1.003s] -- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[1.046s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.126s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.126s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/duarte/edubot/ros_ws/src/controllers/include/controllers>
+[1.126s] -- Configured cppcheck exclude dirs and/or files: 
+[1.127s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.128s] -- Added test 'lint_cmake' to check CMake code style
+[1.129s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.130s] -- Added test 'uncrustify' to check C / C++ code style
+[1.130s] -- Configured uncrustify additional arguments: 
+[1.131s] -- Added test 'xmllint' to check XML markup files
+[1.133s] -- Configuring done
+[1.149s] -- Generating done
+[1.155s] -- Build files have been written to: /home/duarte/edubot/build/controllers
+[1.166s] Invoked command in '/home/duarte/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/duarte/edubot/ros_ws/src/controllers -DCMAKE_INSTALL_PREFIX=/home/duarte/edubot/install/controllers
+[1.167s] Invoking command in '/home/duarte/edubot/build/controllers': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/controllers -- -j8 -l8
+[1.204s] [ 50%] [32mBuilding CXX object CMakeFiles/example_pos_traj.dir/src/example_pos_traj.cpp.o[0m
+[1.204s] [ 50%] [32mBuilding CXX object CMakeFiles/example_vel_traj.dir/src/example_vel_traj.cpp.o[0m
+[5.570s] [ 75%] [32m[1mLinking CXX executable example_vel_traj[0m
+[5.780s] [100%] [32m[1mLinking CXX executable example_pos_traj[0m
+[5.795s] [100%] Built target example_vel_traj
+[5.931s] [100%] Built target example_pos_traj
+[5.939s] Invoked command in '/home/duarte/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/controllers -- -j8 -l8
+[5.940s] Invoking command in '/home/duarte/edubot/build/controllers': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/controllers
+[5.945s] -- Install configuration: ""
+[5.945s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/launch
+[5.945s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/launch/lerobot_controller.launch.py
+[5.945s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/config
+[5.945s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/config/lerobot_params.yaml
+[5.946s] -- Installing: /home/duarte/edubot/install/controllers/lib/controllers/example_pos_traj
+[5.946s] -- Set runtime path of "/home/duarte/edubot/install/controllers/lib/controllers/example_pos_traj" to ""
+[5.947s] -- Installing: /home/duarte/edubot/install/controllers/lib/controllers/example_vel_traj
+[5.948s] -- Set runtime path of "/home/duarte/edubot/install/controllers/lib/controllers/example_vel_traj" to ""
+[5.948s] -- Installing: /home/duarte/edubot/install/controllers/share/ament_index/resource_index/package_run_dependencies/controllers
+[5.948s] -- Installing: /home/duarte/edubot/install/controllers/share/ament_index/resource_index/parent_prefix_path/controllers
+[5.948s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/environment/ament_prefix_path.sh
+[5.948s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/environment/ament_prefix_path.dsv
+[5.948s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/environment/path.sh
+[5.948s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/environment/path.dsv
+[5.949s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/local_setup.bash
+[5.949s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/local_setup.sh
+[5.949s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/local_setup.zsh
+[5.949s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/local_setup.dsv
+[5.949s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/package.dsv
+[5.949s] -- Installing: /home/duarte/edubot/install/controllers/share/ament_index/resource_index/packages/controllers
+[5.949s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/cmake/controllersConfig.cmake
+[5.949s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/cmake/controllersConfig-version.cmake
+[5.949s] -- Installing: /home/duarte/edubot/install/controllers/share/controllers/package.xml
+[5.951s] Invoked command in '/home/duarte/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/controllers

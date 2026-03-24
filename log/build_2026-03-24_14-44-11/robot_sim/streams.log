@@ -1,0 +1,32 @@
+[0.009s] Invoking command in '/home/duarte/edubot/build/robot_sim': CMAKE_PREFIX_PATH=/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/lerobot:/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/feetech_cpp_lib:/home/duarte/edubot/install/controllers:/home/duarte/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/duarte/edubot/install/robot_core/lib:/home/duarte/edubot/install/robot_sim/lib:/home/duarte/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/duarte/edubot/build/robot_sim -- -j8 -l8
+[0.053s] [100%] Built target robot_sim
+[0.061s] Invoked command in '/home/duarte/edubot/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/lerobot:/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/feetech_cpp_lib:/home/duarte/edubot/install/controllers:/home/duarte/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/duarte/edubot/install/robot_core/lib:/home/duarte/edubot/install/robot_sim/lib:/home/duarte/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/duarte/edubot/build/robot_sim -- -j8 -l8
+[0.062s] Invoking command in '/home/duarte/edubot/build/robot_sim': CMAKE_PREFIX_PATH=/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/lerobot:/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/feetech_cpp_lib:/home/duarte/edubot/install/controllers:/home/duarte/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/duarte/edubot/install/robot_core/lib:/home/duarte/edubot/install/robot_sim/lib:/home/duarte/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/duarte/edubot/build/robot_sim
+[0.067s] -- Install configuration: ""
+[0.067s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/library_path.sh
+[0.067s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/library_path.dsv
+[0.067s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/include/robot_sim
+[0.067s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/include/robot_sim/robot_sim.hpp
+[0.067s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/lib/librobot_sim.a
+[0.067s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/ament_index/resource_index/package_run_dependencies/robot_sim
+[0.067s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/ament_index/resource_index/parent_prefix_path/robot_sim
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/ament_prefix_path.sh
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/ament_prefix_path.dsv
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/path.sh
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/path.dsv
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/local_setup.bash
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/local_setup.sh
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/local_setup.zsh
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/local_setup.dsv
+[0.068s] -- Installing: /home/duarte/edubot/install/robot_sim/share/robot_sim/package.dsv
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/ament_index/resource_index/packages/robot_sim
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/robot_simExport.cmake
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/robot_simExport-noconfig.cmake
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_targets-extras.cmake
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_libraries-extras.cmake
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/robot_simConfig.cmake
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/robot_simConfig-version.cmake
+[0.068s] -- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/package.xml
+[0.070s] Invoked command in '/home/duarte/edubot/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/duarte/edubot/install/robot_core:/home/duarte/edubot/install/lerobot:/home/duarte/edubot/install/robot_sim:/home/duarte/edubot/install/feetech_cpp_lib:/home/duarte/edubot/install/controllers:/home/duarte/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/duarte/edubot/install/robot_core/lib:/home/duarte/edubot/install/robot_sim/lib:/home/duarte/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/duarte/edubot/build/robot_sim

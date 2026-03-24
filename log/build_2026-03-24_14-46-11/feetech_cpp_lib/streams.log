@@ -1,0 +1,34 @@
+[0.013s] Invoking command in '/home/duarte/edubot/build/feetech_cpp_lib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/duarte/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/feetech_cpp_lib -- -j8 -l8
+[0.066s] [100%] Built target feetech_lib
+[0.277s] Invoked command in '/home/duarte/edubot/build/feetech_cpp_lib' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/duarte/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/feetech_cpp_lib -- -j8 -l8
+[0.278s] Invoking command in '/home/duarte/edubot/build/feetech_cpp_lib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/duarte/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/feetech_cpp_lib
+[0.284s] -- Install configuration: ""
+[0.284s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/library_path.sh
+[0.284s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/library_path.dsv
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/boost_timer.hpp
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/serial_logger.hpp
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/feetech_lib.hpp
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/lib/libfeetech_lib.a
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/ament_index/resource_index/package_run_dependencies/feetech_cpp_lib
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/ament_index/resource_index/parent_prefix_path/feetech_cpp_lib
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/ament_prefix_path.sh
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/ament_prefix_path.dsv
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/path.sh
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/path.dsv
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/local_setup.bash
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/local_setup.sh
+[0.285s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/local_setup.zsh
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/local_setup.dsv
+[0.286s] -- Installing: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.dsv
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/ament_index/resource_index/packages/feetech_cpp_lib
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/feetech_libExport.cmake
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/feetech_libExport-noconfig.cmake
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/ament_cmake_export_targets-extras.cmake
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/ament_cmake_export_libraries-extras.cmake
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/feetech_cpp_libConfig.cmake
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/feetech_cpp_libConfig-version.cmake
+[0.286s] -- Up-to-date: /home/duarte/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.xml
+[0.310s] Invoked command in '/home/duarte/edubot/build/feetech_cpp_lib' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/duarte/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/feetech_cpp_lib

@@ -1,0 +1,29 @@
+[35m[1mConsolidate compiler generated dependencies of target robot_sim[0m
+[100%] Built target robot_sim
+-- Install configuration: ""
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/library_path.sh
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/library_path.dsv
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/include/robot_sim
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/include/robot_sim/robot_sim.hpp
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/lib/librobot_sim.a
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/ament_index/resource_index/package_run_dependencies/robot_sim
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/ament_index/resource_index/parent_prefix_path/robot_sim
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/ament_prefix_path.sh
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/path.sh
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/environment/path.dsv
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/local_setup.bash
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/local_setup.sh
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/local_setup.zsh
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/local_setup.dsv
+-- Installing: /home/duarte/edubot/install/robot_sim/share/robot_sim/package.dsv
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/ament_index/resource_index/packages/robot_sim
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/robot_simExport.cmake
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/robot_simExport-noconfig.cmake
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/robot_simConfig.cmake
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/cmake/robot_simConfig-version.cmake
+-- Up-to-date: /home/duarte/edubot/install/robot_sim/share/robot_sim/package.xml

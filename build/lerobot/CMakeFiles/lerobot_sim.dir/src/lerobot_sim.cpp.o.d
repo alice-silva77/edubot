@@ -1,9 +1,9 @@
 CMakeFiles/lerobot_sim.dir/src/lerobot_sim.cpp.o: \
- /home/duarte/edubot/ros_ws/src/lerobot/src/lerobot_sim.cpp \
+ /home/alice/edubot/ros_ws/src/lerobot/src/lerobot_sim.cpp \
  /usr/include/stdc-predef.h \
- /home/duarte/edubot/ros_ws/src/lerobot/include/lerobot/lerobot_sim.hpp \
- /home/duarte/edubot/install/robot_sim/include/robot_sim/robot_sim.hpp \
- /home/duarte/edubot/install/robot_core/include/robot_core/robot.hpp \
+ /home/alice/edubot/ros_ws/src/lerobot/include/lerobot/lerobot_sim.hpp \
+ /home/alice/edubot/install/robot_sim/include/robot_sim/robot_sim.hpp \
+ /home/alice/edubot/install/robot_core/include/robot_core/robot.hpp \
  /usr/include/c++/11/string \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h \
@@ -1513,9 +1513,9 @@ CMakeFiles/lerobot_sim.dir/src/lerobot_sim.cpp.o: \
  /opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joint_state__traits.hpp \
  /opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joint_state__type_support.hpp \
  /opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
- /home/duarte/edubot/install/robot_core/include/robot_core/robot_core/srv/set_mode.hpp \
- /home/duarte/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__struct.hpp \
- /home/duarte/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__builder.hpp \
- /home/duarte/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__traits.hpp \
- /home/duarte/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.hpp \
- /home/duarte/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_generator_cpp__visibility_control.hpp
+ /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/set_mode.hpp \
+ /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__struct.hpp \
+ /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__builder.hpp \
+ /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__traits.hpp \
+ /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.hpp \
+ /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_generator_cpp__visibility_control.hpp

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/controllers
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/controllers
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/controllers
+CMAKE_BINARY_DIR = /home/alice/edubot/build/controllers
 
 # Utility rule file for controllers_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/controllers_uninstall.dir/compiler_depend.make
 include CMakeFiles/controllers_uninstall.dir/progress.make
 
 CMakeFiles/controllers_uninstall:
-	/usr/bin/cmake -P /home/duarte/edubot/build/controllers/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/alice/edubot/build/controllers/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 controllers_uninstall: CMakeFiles/controllers_uninstall
 controllers_uninstall: CMakeFiles/controllers_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/controllers_uninstall.dir/clean:
 .PHONY : CMakeFiles/controllers_uninstall.dir/clean
 
 CMakeFiles/controllers_uninstall.dir/depend:
-	cd /home/duarte/edubot/build/controllers && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/controllers /home/duarte/edubot/ros_ws/src/controllers /home/duarte/edubot/build/controllers /home/duarte/edubot/build/controllers /home/duarte/edubot/build/controllers/CMakeFiles/controllers_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/controllers && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/controllers /home/alice/edubot/ros_ws/src/controllers /home/alice/edubot/build/controllers /home/alice/edubot/build/controllers /home/alice/edubot/build/controllers/CMakeFiles/controllers_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/controllers_uninstall.dir/depend
 

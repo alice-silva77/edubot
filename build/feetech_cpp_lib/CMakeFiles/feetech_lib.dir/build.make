@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/feetech_cpp_lib
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/feetech_cpp_lib
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/feetech_cpp_lib
+CMAKE_BINARY_DIR = /home/alice/edubot/build/feetech_cpp_lib
 
 # Include any dependencies generated for this target.
 include CMakeFiles/feetech_lib.dir/depend.make
@@ -70,18 +70,18 @@ include CMakeFiles/feetech_lib.dir/progress.make
 include CMakeFiles/feetech_lib.dir/flags.make
 
 CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o: CMakeFiles/feetech_lib.dir/flags.make
-CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o: /home/duarte/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp
+CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o: /home/alice/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp
 CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o: CMakeFiles/feetech_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/duarte/edubot/build/feetech_cpp_lib/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o -MF CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o.d -o CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o -c /home/duarte/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/alice/edubot/build/feetech_cpp_lib/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o -MF CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o.d -o CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o -c /home/alice/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp
 
 CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/duarte/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp > CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alice/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp > CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.i
 
 CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/duarte/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp -o CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alice/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp -o CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.s
 
 # Object files for target feetech_lib
 feetech_lib_OBJECTS = \
@@ -93,7 +93,7 @@ feetech_lib_EXTERNAL_OBJECTS =
 libfeetech_lib.a: CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o
 libfeetech_lib.a: CMakeFiles/feetech_lib.dir/build.make
 libfeetech_lib.a: CMakeFiles/feetech_lib.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/duarte/edubot/build/feetech_cpp_lib/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libfeetech_lib.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/alice/edubot/build/feetech_cpp_lib/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libfeetech_lib.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/feetech_lib.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/feetech_lib.dir/link.txt --verbose=$(VERBOSE)
 
@@ -106,6 +106,6 @@ CMakeFiles/feetech_lib.dir/clean:
 .PHONY : CMakeFiles/feetech_lib.dir/clean
 
 CMakeFiles/feetech_lib.dir/depend:
-	cd /home/duarte/edubot/build/feetech_cpp_lib && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/feetech_cpp_lib /home/duarte/edubot/ros_ws/src/feetech_cpp_lib /home/duarte/edubot/build/feetech_cpp_lib /home/duarte/edubot/build/feetech_cpp_lib /home/duarte/edubot/build/feetech_cpp_lib/CMakeFiles/feetech_lib.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/feetech_cpp_lib && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/feetech_cpp_lib /home/alice/edubot/ros_ws/src/feetech_cpp_lib /home/alice/edubot/build/feetech_cpp_lib /home/alice/edubot/build/feetech_cpp_lib /home/alice/edubot/build/feetech_cpp_lib/CMakeFiles/feetech_lib.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/feetech_lib.dir/depend
 

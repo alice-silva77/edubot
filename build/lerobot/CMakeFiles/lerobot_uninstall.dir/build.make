@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/lerobot
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/lerobot
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/lerobot
+CMAKE_BINARY_DIR = /home/alice/edubot/build/lerobot
 
 # Utility rule file for lerobot_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/lerobot_uninstall.dir/compiler_depend.make
 include CMakeFiles/lerobot_uninstall.dir/progress.make
 
 CMakeFiles/lerobot_uninstall:
-	/usr/bin/cmake -P /home/duarte/edubot/build/lerobot/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/alice/edubot/build/lerobot/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 lerobot_uninstall: CMakeFiles/lerobot_uninstall
 lerobot_uninstall: CMakeFiles/lerobot_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/lerobot_uninstall.dir/clean:
 .PHONY : CMakeFiles/lerobot_uninstall.dir/clean
 
 CMakeFiles/lerobot_uninstall.dir/depend:
-	cd /home/duarte/edubot/build/lerobot && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/lerobot /home/duarte/edubot/ros_ws/src/lerobot /home/duarte/edubot/build/lerobot /home/duarte/edubot/build/lerobot /home/duarte/edubot/build/lerobot/CMakeFiles/lerobot_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/lerobot && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/lerobot /home/alice/edubot/ros_ws/src/lerobot /home/alice/edubot/build/lerobot /home/alice/edubot/build/lerobot /home/alice/edubot/build/lerobot/CMakeFiles/lerobot_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/lerobot_uninstall.dir/depend
 

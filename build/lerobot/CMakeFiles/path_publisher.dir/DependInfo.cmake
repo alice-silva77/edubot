@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/duarte/edubot/ros_ws/src/lerobot/src/path_publisher.cpp" "CMakeFiles/path_publisher.dir/src/path_publisher.cpp.o" "gcc" "CMakeFiles/path_publisher.dir/src/path_publisher.cpp.o.d"
+  "/home/alice/edubot/ros_ws/src/lerobot/src/path_publisher.cpp" "CMakeFiles/path_publisher.dir/src/path_publisher.cpp.o" "gcc" "CMakeFiles/path_publisher.dir/src/path_publisher.cpp.o.d"
   )
 
 # Targets to which this target links.

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/robot_core
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/robot_core
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/robot_core
+CMAKE_BINARY_DIR = /home/alice/edubot/build/robot_core
 
 # Include any dependencies generated for this target.
 include CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/depend.make
@@ -72,16 +72,16 @@ include CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/flags.make
 CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o: CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/flags.make
 CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o: rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c
 CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o: CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/duarte/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o -MF CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o.d -o CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o -c /home/duarte/edubot/build/robot_core/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/alice/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o -MF CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o.d -o CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o -c /home/alice/edubot/build/robot_core/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c
 
 CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/duarte/edubot/build/robot_core/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c > CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.i
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/alice/edubot/build/robot_core/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c > CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.i
 
 CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/duarte/edubot/build/robot_core/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c -o CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.s
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/alice/edubot/build/robot_core/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c -o CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.s
 
 # Object files for target robot_core__rosidl_typesupport_c__pyext
 robot_core__rosidl_typesupport_c__pyext_OBJECTS = \
@@ -116,7 +116,7 @@ rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x8
 rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so: /opt/ros/humble/lib/librosidl_runtime_c.so
 rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so: /opt/ros/humble/lib/librcutils.so
 rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so: CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/duarte/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C shared library rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/alice/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C shared library rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -128,6 +128,6 @@ CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/clean:
 .PHONY : CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/clean
 
 CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/depend:
-	cd /home/duarte/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core/CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core/CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/depend
 

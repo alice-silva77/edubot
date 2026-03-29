@@ -1,8 +1,8 @@
-# Install script for directory: /home/duarte/edubot/build/robot_core/robot_core__py
+# Install script for directory: /home/alice/edubot/build/robot_core/robot_core__py
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/duarte/edubot/install/robot_core")
+  set(CMAKE_INSTALL_PREFIX "/home/alice/edubot/install/robot_core")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

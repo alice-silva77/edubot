@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/robot_core
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/robot_core
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/robot_core
+CMAKE_BINARY_DIR = /home/alice/edubot/build/robot_core
 
 # Utility rule file for ament_cmake_python_copy_robot_core.
 
@@ -67,7 +67,7 @@ include CMakeFiles/ament_cmake_python_copy_robot_core.dir/compiler_depend.make
 include CMakeFiles/ament_cmake_python_copy_robot_core.dir/progress.make
 
 CMakeFiles/ament_cmake_python_copy_robot_core:
-	/usr/bin/cmake -E copy_directory /home/duarte/edubot/build/robot_core/rosidl_generator_py/robot_core /home/duarte/edubot/build/robot_core/ament_cmake_python/robot_core/robot_core
+	/usr/bin/cmake -E copy_directory /home/alice/edubot/build/robot_core/rosidl_generator_py/robot_core /home/alice/edubot/build/robot_core/ament_cmake_python/robot_core/robot_core
 
 ament_cmake_python_copy_robot_core: CMakeFiles/ament_cmake_python_copy_robot_core
 ament_cmake_python_copy_robot_core: CMakeFiles/ament_cmake_python_copy_robot_core.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/ament_cmake_python_copy_robot_core.dir/clean:
 .PHONY : CMakeFiles/ament_cmake_python_copy_robot_core.dir/clean
 
 CMakeFiles/ament_cmake_python_copy_robot_core.dir/depend:
-	cd /home/duarte/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core/CMakeFiles/ament_cmake_python_copy_robot_core.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core/CMakeFiles/ament_cmake_python_copy_robot_core.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/ament_cmake_python_copy_robot_core.dir/depend
 

@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/duarte/edubot/ros_ws/src/feetech_cpp_lib/include/feetech_cpp_lib
+CXX_INCLUDES = -I/home/alice/edubot/ros_ws/src/feetech_cpp_lib/include/feetech_cpp_lib
 
 CXX_FLAGS = -Wall -Wextra -Wpedantic
 

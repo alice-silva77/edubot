@@ -1,7 +1,7 @@
 CMakeFiles/lerobot_read.dir/src/lerobot_read.cpp.o: \
- /home/duarte/edubot/ros_ws/src/lerobot/src/lerobot_read.cpp \
+ /home/alice/edubot/ros_ws/src/lerobot/src/lerobot_read.cpp \
  /usr/include/stdc-predef.h \
- /home/duarte/edubot/ros_ws/src/lerobot/include/lerobot/lerobot_read.hpp \
+ /home/alice/edubot/ros_ws/src/lerobot/include/lerobot/lerobot_read.hpp \
  /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp \
  /usr/include/c++/11/csignal \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
@@ -628,7 +628,7 @@ CMakeFiles/lerobot_read.dir/src/lerobot_read.cpp.o: \
  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/header__traits.hpp \
  /opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joint_state__type_support.hpp \
  /opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
- /home/duarte/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/feetech_lib.hpp \
+ /home/alice/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/feetech_lib.hpp \
  /usr/include/boost/asio.hpp \
  /usr/include/boost/asio/associated_allocator.hpp \
  /usr/include/boost/asio/detail/config.hpp /usr/include/boost/config.hpp \
@@ -1494,8 +1494,8 @@ CMakeFiles/lerobot_read.dir/src/lerobot_read.cpp.o: \
  /usr/include/boost/asio/windows/stream_handle.hpp \
  /usr/include/boost/asio/write_at.hpp \
  /usr/include/boost/asio/impl/write_at.hpp \
- /home/duarte/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/boost_timer.hpp \
- /home/duarte/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/serial_logger.hpp \
+ /home/alice/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/boost_timer.hpp \
+ /home/alice/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/serial_logger.hpp \
  /usr/include/c++/11/fstream \
  /usr/include/x86_64-linux-gnu/c++/11/bits/basic_file.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++io.h \

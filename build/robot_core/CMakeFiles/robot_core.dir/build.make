@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/robot_core
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/robot_core
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/robot_core
+CMAKE_BINARY_DIR = /home/alice/edubot/build/robot_core
 
 # Utility rule file for robot_core.
 
@@ -66,7 +66,7 @@ include CMakeFiles/robot_core.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/robot_core.dir/progress.make
 
-CMakeFiles/robot_core: /home/duarte/edubot/ros_ws/src/robot_core/srv/SetMode.srv
+CMakeFiles/robot_core: /home/alice/edubot/ros_ws/src/robot_core/srv/SetMode.srv
 CMakeFiles/robot_core: rosidl_cmake/srv/SetMode_Request.msg
 CMakeFiles/robot_core: rosidl_cmake/srv/SetMode_Response.msg
 CMakeFiles/robot_core: /opt/ros/humble/share/builtin_interfaces/msg/Duration.idl
@@ -85,6 +85,6 @@ CMakeFiles/robot_core.dir/clean:
 .PHONY : CMakeFiles/robot_core.dir/clean
 
 CMakeFiles/robot_core.dir/depend:
-	cd /home/duarte/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core/CMakeFiles/robot_core.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core/CMakeFiles/robot_core.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/robot_core.dir/depend
 

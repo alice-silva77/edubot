@@ -1,8 +1,8 @@
-# Install script for directory: /home/duarte/edubot/ros_ws/src/controllers
+# Install script for directory: /home/alice/edubot/ros_ws/src/controllers
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/duarte/edubot/install/controllers")
+  set(CMAKE_INSTALL_PREFIX "/home/alice/edubot/install/controllers")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -44,8 +44,8 @@ endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE DIRECTORY FILES
-    "/home/duarte/edubot/ros_ws/src/controllers/launch"
-    "/home/duarte/edubot/ros_ws/src/controllers/config"
+    "/home/alice/edubot/ros_ws/src/controllers/launch"
+    "/home/alice/edubot/ros_ws/src/controllers/config"
     )
 endif()
 
@@ -56,7 +56,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/controllers/example_pos_traj"
          RPATH "")
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/controllers" TYPE EXECUTABLE FILES "/home/duarte/edubot/build/controllers/example_pos_traj")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/controllers" TYPE EXECUTABLE FILES "/home/alice/edubot/build/controllers/example_pos_traj")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/controllers/example_pos_traj" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/controllers/example_pos_traj")
     file(RPATH_CHANGE
@@ -76,7 +76,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/controllers/example_vel_traj"
          RPATH "")
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/controllers" TYPE EXECUTABLE FILES "/home/duarte/edubot/build/controllers/example_vel_traj")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/controllers" TYPE EXECUTABLE FILES "/home/alice/edubot/build/controllers/example_vel_traj")
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/controllers/example_vel_traj" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/controllers/example_vel_traj")
     file(RPATH_CHANGE
@@ -90,11 +90,11 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/controllers")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/package_run_dependencies" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/controllers")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/controllers")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/parent_prefix_path" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_index/share/ament_index/resource_index/parent_prefix_path/controllers")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -102,7 +102,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers/environment" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_environment_hooks/ament_prefix_path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers/environment" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_environment_hooks/ament_prefix_path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -110,42 +110,42 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers/environment" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_environment_hooks/path.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers/environment" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_environment_hooks/path.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_environment_hooks/local_setup.bash")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_environment_hooks/local_setup.bash")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_environment_hooks/local_setup.sh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_environment_hooks/local_setup.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_environment_hooks/local_setup.zsh")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_environment_hooks/local_setup.zsh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_environment_hooks/local_setup.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_environment_hooks/local_setup.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_environment_hooks/package.dsv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_environment_hooks/package.dsv")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/duarte/edubot/build/controllers/ament_cmake_index/share/ament_index/resource_index/packages/controllers")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/ament_index/resource_index/packages" TYPE FILE FILES "/home/alice/edubot/build/controllers/ament_cmake_index/share/ament_index/resource_index/packages/controllers")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers/cmake" TYPE FILE FILES
-    "/home/duarte/edubot/build/controllers/ament_cmake_core/controllersConfig.cmake"
-    "/home/duarte/edubot/build/controllers/ament_cmake_core/controllersConfig-version.cmake"
+    "/home/alice/edubot/build/controllers/ament_cmake_core/controllersConfig.cmake"
+    "/home/alice/edubot/build/controllers/ament_cmake_core/controllersConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/duarte/edubot/ros_ws/src/controllers/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/controllers" TYPE FILE FILES "/home/alice/edubot/ros_ws/src/controllers/package.xml")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -156,5 +156,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/duarte/edubot/build/controllers/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/alice/edubot/build/controllers/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

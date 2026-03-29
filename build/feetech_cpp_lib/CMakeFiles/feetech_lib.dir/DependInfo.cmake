@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/duarte/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp" "CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o" "gcc" "CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o.d"
+  "/home/alice/edubot/ros_ws/src/feetech_cpp_lib/src/feetech_lib.cpp" "CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o" "gcc" "CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o.d"
   )
 
 # Targets to which this target links.

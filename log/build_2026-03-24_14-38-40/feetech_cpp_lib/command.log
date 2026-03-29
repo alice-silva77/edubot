@@ -1,6 +1,0 @@
-Invoking command in '/home/duarte/edubot/build/feetech_cpp_lib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/duarte/edubot/ros_ws/src/feetech_cpp_lib -DCMAKE_INSTALL_PREFIX=/home/duarte/edubot/install/feetech_cpp_lib
-Invoked command in '/home/duarte/edubot/build/feetech_cpp_lib' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/duarte/edubot/ros_ws/src/feetech_cpp_lib -DCMAKE_INSTALL_PREFIX=/home/duarte/edubot/install/feetech_cpp_lib
-Invoking command in '/home/duarte/edubot/build/feetech_cpp_lib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/feetech_cpp_lib -- -j8 -l8
-Invoked command in '/home/duarte/edubot/build/feetech_cpp_lib' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/feetech_cpp_lib -- -j8 -l8
-Invoking command in '/home/duarte/edubot/build/feetech_cpp_lib': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/feetech_cpp_lib
-Invoked command in '/home/duarte/edubot/build/feetech_cpp_lib' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/feetech_cpp_lib

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/controllers
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/controllers
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/controllers
+CMAKE_BINARY_DIR = /home/alice/edubot/build/controllers
 
 # Utility rule file for uninstall.
 
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/duarte/edubot/build/controllers && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/controllers /home/duarte/edubot/ros_ws/src/controllers /home/duarte/edubot/build/controllers /home/duarte/edubot/build/controllers /home/duarte/edubot/build/controllers/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/controllers && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/controllers /home/alice/edubot/ros_ws/src/controllers /home/alice/edubot/build/controllers /home/alice/edubot/build/controllers /home/alice/edubot/build/controllers/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/uninstall.dir/depend
 

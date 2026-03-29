@@ -1,0 +1,255 @@
+[0.013s] Invoking command in '/home/alice/edubot/build/robot_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/alice/edubot/ros_ws/src/robot_core -DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/robot_core
+[0.115s] -- The C compiler identification is GNU 11.4.0
+[0.203s] -- The CXX compiler identification is GNU 11.4.0
+[0.214s] -- Detecting C compiler ABI info
+[0.279s] -- Detecting C compiler ABI info - done
+[0.284s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.286s] -- Detecting C compile features
+[0.287s] -- Detecting C compile features - done
+[0.290s] -- Detecting CXX compiler ABI info
+[0.383s] -- Detecting CXX compiler ABI info - done
+[0.385s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.385s] -- Detecting CXX compile features
+[0.386s] -- Detecting CXX compile features - done
+[0.392s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.522s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.587s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.616s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.620s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.626s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.637s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.649s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.679s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.682s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.776s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.811s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.852s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.859s] -- Looking for pthread.h
+[0.935s] -- Looking for pthread.h - found
+[0.935s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.013s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.014s] -- Found Threads: TRUE  
+[1.063s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.097s] -- Found trajectory_msgs: 4.9.1 (/opt/ros/humble/share/trajectory_msgs/cmake)
+[1.108s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.348s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.750s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.892s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.916s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.918s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.960s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.960s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.960s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.960s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.981s] -- Found PythonExtra: .so  
+[2.021s] -- Configuring done
+[2.070s] -- Generating done
+[2.089s] -- Build files have been written to: /home/alice/edubot/build/robot_core
+[2.103s] Invoked command in '/home/alice/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/alice/edubot/ros_ws/src/robot_core -DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/robot_core
+[2.104s] Invoking command in '/home/alice/edubot/build/robot_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/robot_core -- -j16 -l16
+[2.144s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.155s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.166s] [  6%] Built target ament_cmake_python_copy_robot_core
+[2.396s] [  6%] Built target robot_core__cpp
+[2.409s] [ 12%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.409s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.410s] [ 15%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.424s] running egg_info
+[2.424s] creating robot_core.egg-info
+[2.424s] writing robot_core.egg-info/PKG-INFO
+[2.424s] writing dependency_links to robot_core.egg-info/dependency_links.txt
+[2.424s] writing top-level names to robot_core.egg-info/top_level.txt
+[2.426s] writing manifest file 'robot_core.egg-info/SOURCES.txt'
+[2.428s] reading manifest file 'robot_core.egg-info/SOURCES.txt'
+[2.432s] writing manifest file 'robot_core.egg-info/SOURCES.txt'
+[2.458s] [ 15%] Built target ament_cmake_python_build_robot_core_egg
+[2.464s] [ 18%] [32mBuilding C object CMakeFiles/robot_core__rosidl_generator_c.dir/rosidl_generator_c/robot_core/srv/detail/set_mode__functions.c.o[0m
+[2.523s] [ 21%] [32m[1mLinking C shared library librobot_core__rosidl_generator_c.so[0m
+[2.569s] [ 21%] Built target robot_core__rosidl_generator_c
+[2.581s] [ 30%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.581s] [ 27%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.581s] [ 30%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.624s] [ 33%] [32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_core/srv/set_mode__type_support.cpp.o[0m
+[2.655s] [ 36%] [32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_core/srv/detail/set_mode__type_support.cpp.o[0m
+[2.687s] [ 39%] [32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_core/srv/detail/dds_fastrtps/set_mode__type_support.cpp.o[0m
+[2.820s] [ 42%] [32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_core/srv/set_mode__type_support.cpp.o[0m
+[2.827s] [ 45%] [32mBuilding C object CMakeFiles/robot_core__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_core/srv/detail/set_mode__type_support.c.o[0m
+[2.827s] [ 48%] [32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o[0m
+[2.854s] [ 51%] [32m[1mLinking CXX shared library librobot_core__rosidl_typesupport_cpp.so[0m
+[2.860s] [ 54%] [32m[1mLinking CXX shared library librobot_core__rosidl_typesupport_c.so[0m
+[2.866s] [ 57%] [32m[1mLinking C shared library librobot_core__rosidl_typesupport_introspection_c.so[0m
+[2.903s] [ 57%] Built target robot_core__rosidl_typesupport_cpp
+[2.904s] [ 57%] Built target robot_core__rosidl_typesupport_introspection_c
+[2.906s] [ 57%] Built target robot_core__rosidl_typesupport_c
+[2.920s] [ 60%] [32mBuilding CXX object CMakeFiles/robot.dir/src/robot.cpp.o[0m
+[2.987s] [ 63%] [32m[1mLinking CXX shared library librobot_core__rosidl_typesupport_introspection_cpp.so[0m
+[3.051s] [ 66%] [32m[1mLinking CXX shared library librobot_core__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.056s] [ 66%] Built target robot_core__rosidl_typesupport_introspection_cpp
+[3.135s] [ 66%] Built target robot_core__rosidl_typesupport_fastrtps_cpp
+[3.143s] [ 69%] [32m[1mLinking CXX shared library librobot_core__rosidl_typesupport_fastrtps_c.so[0m
+[3.235s] [ 69%] Built target robot_core__rosidl_typesupport_fastrtps_c
+[3.264s] [ 69%] Built target robot_core
+[3.299s] [ 72%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.611s] [ 72%] Built target robot_core__py
+[3.638s] [ 75%] [32mBuilding C object CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o[0m
+[3.763s] [ 78%] [32m[1mLinking C shared library rosidl_generator_py/robot_core/librobot_core__rosidl_generator_py.so[0m
+[3.819s] [ 78%] Built target robot_core__rosidl_generator_py
+[3.848s] [ 84%] [32mBuilding C object CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.848s] [ 84%] [32mBuilding C object CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o[0m
+[3.854s] [ 87%] [32mBuilding C object CMakeFiles/robot_core__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.946s] [ 90%] [32m[1mLinking C shared library rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.949s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.949s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.988s] [ 96%] Built target robot_core__rosidl_typesupport_fastrtps_c__pyext
+[3.988s] [ 96%] Built target robot_core__rosidl_typesupport_introspection_c__pyext
+[3.989s] [ 96%] Built target robot_core__rosidl_typesupport_c__pyext
+[12.450s] [100%] [32m[1mLinking CXX shared library librobot.so[0m
+[12.919s] [100%] Built target robot
+[12.933s] Invoked command in '/home/alice/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/robot_core -- -j16 -l16
+[12.935s] Invoking command in '/home/alice/edubot/build/robot_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/robot_core
+[12.943s] -- Install configuration: ""
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/share/ament_index/resource_index/rosidl_interfaces/robot_core
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_generator_c__visibility_control.h
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__struct.h
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__functions.h
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__functions.c
+[12.943s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.h
+[12.944s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/set_mode.h
+[12.944s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/library_path.sh
+[12.944s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/library_path.dsv
+[12.944s] -- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_c.so
+[12.945s] -- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_c.so" to ""
+[12.945s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__rosidl_typesupport_fastrtps_c.h
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_c.so
+[12.946s] -- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_c.so" to ""
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_generator_cpp__visibility_control.hpp
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.hpp
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__traits.hpp
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__builder.hpp
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__struct.hpp
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/set_mode.hpp
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg
+[12.946s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[12.946s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv
+[12.947s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__rosidl_typesupport_fastrtps_cpp.hpp
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/dds_fastrtps
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_cpp.so
+[12.947s] -- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_cpp.so" to ""
+[12.947s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core
+[12.947s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[12.947s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv
+[12.947s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.c
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__rosidl_typesupport_introspection_c.h
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_c.so
+[12.947s] -- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_c.so" to ""
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_c.so
+[12.947s] -- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_c.so" to ""
+[12.947s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core
+[12.947s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv
+[12.947s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__rosidl_typesupport_introspection_cpp.hpp
+[12.947s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.cpp
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_cpp.so
+[12.948s] -- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_cpp.so" to ""
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_cpp.so
+[12.948s] -- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_cpp.so" to ""
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/pythonpath.sh
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/pythonpath.dsv
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info/top_level.txt
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info/PKG-INFO
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info/dependency_links.txt
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info/SOURCES.txt
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core
+[12.948s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[12.949s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c
+[12.949s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[12.949s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/librobot_core__rosidl_generator_py.so
+[12.949s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[12.949s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/__init__.py
+[12.949s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv
+[12.949s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/_set_mode_s.c
+[12.950s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/_set_mode.py
+[12.950s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/__init__.py
+[12.950s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/_robot_core_s.ep.rosidl_typesupport_introspection_c.c
+[12.950s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/_robot_core_s.ep.rosidl_typesupport_fastrtps_c.c
+[12.992s] Listing '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core'...
+[12.992s] Compiling '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/__init__.py'...
+[12.992s] Listing '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv'...
+[12.992s] Compiling '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/__init__.py'...
+[12.992s] Compiling '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/_set_mode.py'...
+[12.999s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[12.999s] -- Set runtime path of "/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[12.999s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[12.999s] -- Set runtime path of "/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[12.999s] -- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[12.999s] -- Set runtime path of "/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[12.999s] -- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_py.so
+[13.001s] -- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_py.so" to ""
+[13.001s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/srv/SetMode.idl
+[13.001s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/srv/SetMode.srv
+[13.001s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/srv/SetMode_Request.msg
+[13.001s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/srv/SetMode_Response.msg
+[13.001s] -- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core
+[13.001s] -- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot.hpp
+[13.001s] -- Installing: /home/alice/edubot/install/robot_core/lib/librobot.so
+[13.009s] -- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot.so" to ""
+[13.009s] -- Installing: /home/alice/edubot/install/robot_core/share/ament_index/resource_index/package_run_dependencies/robot_core
+[13.009s] -- Installing: /home/alice/edubot/install/robot_core/share/ament_index/resource_index/parent_prefix_path/robot_core
+[13.009s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/ament_prefix_path.sh
+[13.009s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/ament_prefix_path.dsv
+[13.009s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/path.sh
+[13.009s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/path.dsv
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/local_setup.bash
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/local_setup.sh
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/local_setup.zsh
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/local_setup.dsv
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/package.dsv
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/ament_index/resource_index/packages/robot_core
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_cExport.cmake
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_cExport-noconfig.cmake
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_typesupport_fastrtps_cExport.cmake
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_cppExport.cmake
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_typesupport_fastrtps_cppExport.cmake
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_introspection_cExport.cmake
+[13.010s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_cExport.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_cExport-noconfig.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_introspection_cppExport.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_cppExport.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_cppExport-noconfig.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_pyExport.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_pyExport-noconfig.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robotExport.cmake
+[13.011s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robotExport-noconfig.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/rosidl_cmake-extras.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/ament_cmake_export_dependencies-extras.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/ament_cmake_export_include_directories-extras.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/ament_cmake_export_libraries-extras.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/ament_cmake_export_targets-extras.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_coreConfig.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_coreConfig-version.cmake
+[13.012s] -- Installing: /home/alice/edubot/install/robot_core/share/robot_core/package.xml
+[13.016s] Invoked command in '/home/alice/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/robot_core

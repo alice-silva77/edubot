@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/duarte/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp" "CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o" "gcc" "CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o.d"
+  "/home/alice/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp" "CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o" "gcc" "CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o.d"
   )
 
 # Targets to which this target links.

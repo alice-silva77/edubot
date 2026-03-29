@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-579eb77680eaf5bfa71c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "robot_core__py",
+					"jsonFile" : "directory-robot_core__py-c2e088e49dd24cde724f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/alice/edubot/build/robot_core/robot_core__py",
+					"targetIndexes" : 
+					[
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "robot_core",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_robot_core_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_robot_core_egg-20048f9b79d7cbf04377.json",
+					"name" : "ament_cmake_python_build_robot_core_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_robot_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_robot_core-8ecf4db414c28bb7592b.json",
+					"name" : "ament_cmake_python_copy_robot_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot-e86e1a591f4ee01d074a.json",
+					"name" : "robot",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core-b7a58c3f63c0425ad080.json",
+					"name" : "robot_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__cpp-3b5f2d591e36d2517e89.json",
+					"name" : "robot_core__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "robot_core__py::@0a0adb0b78c9d2b4513a",
+					"jsonFile" : "target-robot_core__py-8d06ad0676136d0ea813.json",
+					"name" : "robot_core__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_generator_c-1fb5b4903ca07eca9ef2.json",
+					"name" : "robot_core__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_generator_py-da4544a22daee6f74d5d.json",
+					"name" : "robot_core__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_typesupport_c-43cdf9c209ebed3ea5af.json",
+					"name" : "robot_core__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_typesupport_c__pyext-c9006e61a6d2fadad148.json",
+					"name" : "robot_core__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_typesupport_cpp-86dc4251a00caf91afb5.json",
+					"name" : "robot_core__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_typesupport_fastrtps_c-9abfd5b877e9b22995ba.json",
+					"name" : "robot_core__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_typesupport_fastrtps_c__pyext-9e54678761d1e3edd7d9.json",
+					"name" : "robot_core__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_typesupport_fastrtps_cpp-b25525339eb17044604d.json",
+					"name" : "robot_core__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_typesupport_introspection_c-6b8de780309fb9be3ed4.json",
+					"name" : "robot_core__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_typesupport_introspection_c__pyext-43a52c6470fdda1fcbc7.json",
+					"name" : "robot_core__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core__rosidl_typesupport_introspection_cpp-af57f32f1ca41b706d6c.json",
+					"name" : "robot_core__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_core_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_core_uninstall-2da166fc89012f867c0e.json",
+					"name" : "robot_core_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-ccb4073b032d5e6f895c.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/alice/edubot/build/robot_core",
+		"source" : "/home/alice/edubot/ros_ws/src/robot_core"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

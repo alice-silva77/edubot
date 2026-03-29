@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/robot_core
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/robot_core
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/robot_core
+CMAKE_BINARY_DIR = /home/alice/edubot/build/robot_core
 
 # Utility rule file for robot_core__py.
 
@@ -89,8 +89,8 @@ rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_fastrtps_c.c:
 rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/robot_core/srv/SetMode.idl
 rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/builtin_interfaces/msg/Duration.idl
 rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/share/builtin_interfaces/msg/Time.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/duarte/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
-	cd /home/duarte/edubot/build/robot_core/robot_core__py && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/duarte/edubot/build/robot_core/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/alice/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
+	cd /home/alice/edubot/build/robot_core/robot_core__py && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/alice/edubot/build/robot_core/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 
 rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_introspection_c.c: rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_introspection_c.c
@@ -122,10 +122,10 @@ robot_core__py/CMakeFiles/robot_core__py.dir/build: robot_core__py
 .PHONY : robot_core__py/CMakeFiles/robot_core__py.dir/build
 
 robot_core__py/CMakeFiles/robot_core__py.dir/clean:
-	cd /home/duarte/edubot/build/robot_core/robot_core__py && $(CMAKE_COMMAND) -P CMakeFiles/robot_core__py.dir/cmake_clean.cmake
+	cd /home/alice/edubot/build/robot_core/robot_core__py && $(CMAKE_COMMAND) -P CMakeFiles/robot_core__py.dir/cmake_clean.cmake
 .PHONY : robot_core__py/CMakeFiles/robot_core__py.dir/clean
 
 robot_core__py/CMakeFiles/robot_core__py.dir/depend:
-	cd /home/duarte/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/build/robot_core/robot_core__py /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core/robot_core__py /home/duarte/edubot/build/robot_core/robot_core__py/CMakeFiles/robot_core__py.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/build/robot_core/robot_core__py /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core/robot_core__py /home/alice/edubot/build/robot_core/robot_core__py/CMakeFiles/robot_core__py.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : robot_core__py/CMakeFiles/robot_core__py.dir/depend
 

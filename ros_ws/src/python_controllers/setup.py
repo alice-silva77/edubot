@@ -27,6 +27,10 @@ setup(
             'pick_and_place = python_controllers.pick_and_place:main',
             'cube_stacker = python_controllers.cube_stacker:main',
             'path_follower = python_controllers.path_follower:main',
+            'tower = python_controllers.tower:main',
+            'double_tower = python_controllers.double_tower:main',
+            'fast_tower = python_controllers.fast_tower:main',
+            'tall_tower = python_controllers.tall_tower:main',
         ],
     },
 )

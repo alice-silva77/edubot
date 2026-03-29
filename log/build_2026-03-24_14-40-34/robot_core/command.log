@@ -1,4 +1,0 @@
-Invoking command in '/home/duarte/edubot/build/robot_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/robot_core -- -j8 -l8
-Invoked command in '/home/duarte/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/duarte/edubot/build/robot_core -- -j8 -l8
-Invoking command in '/home/duarte/edubot/build/robot_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/robot_core
-Invoked command in '/home/duarte/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/duarte/edubot/build/robot_core

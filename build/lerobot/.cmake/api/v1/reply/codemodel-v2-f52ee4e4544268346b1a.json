@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-dfaca0a7931ba2169677.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "lerobot",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "lerobot_hw::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lerobot_hw-ce4037761a3f283fb770.json",
+					"name" : "lerobot_hw",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lerobot_read::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lerobot_read-1e3381d3c0965acfe8f9.json",
+					"name" : "lerobot_read",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lerobot_sim::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lerobot_sim-7157175cb02bb4072cfd.json",
+					"name" : "lerobot_sim",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lerobot_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lerobot_uninstall-5836ce6a464a7922d89d.json",
+					"name" : "lerobot_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "path_publisher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-path_publisher-5f0745fd153b53cb5d76.json",
+					"name" : "path_publisher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-f717b99f0aec3e4ce024.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/alice/edubot/build/lerobot",
+		"source" : "/home/alice/edubot/ros_ws/src/lerobot"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/lerobot
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/lerobot
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/lerobot
+CMAKE_BINARY_DIR = /home/alice/edubot/build/lerobot
 
 # Include any dependencies generated for this target.
 include CMakeFiles/lerobot_hw.dir/depend.make
@@ -70,18 +70,18 @@ include CMakeFiles/lerobot_hw.dir/progress.make
 include CMakeFiles/lerobot_hw.dir/flags.make
 
 CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o: CMakeFiles/lerobot_hw.dir/flags.make
-CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o: /home/duarte/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp
+CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o: /home/alice/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp
 CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o: CMakeFiles/lerobot_hw.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/duarte/edubot/build/lerobot/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o -MF CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o.d -o CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o -c /home/duarte/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/alice/edubot/build/lerobot/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o -MF CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o.d -o CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o -c /home/alice/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp
 
 CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/duarte/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp > CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alice/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp > CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.i
 
 CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/duarte/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp -o CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alice/edubot/ros_ws/src/lerobot/src/lerobot_hw.cpp -o CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.s
 
 # Object files for target lerobot_hw
 lerobot_hw_OBJECTS = \
@@ -92,16 +92,16 @@ lerobot_hw_EXTERNAL_OBJECTS =
 
 lerobot_hw: CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o
 lerobot_hw: CMakeFiles/lerobot_hw.dir/build.make
-lerobot_hw: /home/duarte/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_c.so
-lerobot_hw: /home/duarte/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_cpp.so
-lerobot_hw: /home/duarte/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_c.so
-lerobot_hw: /home/duarte/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_cpp.so
-lerobot_hw: /home/duarte/edubot/install/robot_core/lib/librobot_core__rosidl_generator_py.so
-lerobot_hw: /home/duarte/edubot/install/robot_core/lib/librobot.so
-lerobot_hw: /home/duarte/edubot/install/feetech_cpp_lib/lib/libfeetech_lib.a
-lerobot_hw: /home/duarte/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_c.so
-lerobot_hw: /home/duarte/edubot/install/robot_core/lib/librobot_core__rosidl_generator_c.so
-lerobot_hw: /home/duarte/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_cpp.so
+lerobot_hw: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_c.so
+lerobot_hw: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_cpp.so
+lerobot_hw: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_c.so
+lerobot_hw: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_cpp.so
+lerobot_hw: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_py.so
+lerobot_hw: /home/alice/edubot/install/robot_core/lib/librobot.so
+lerobot_hw: /home/alice/edubot/install/feetech_cpp_lib/lib/libfeetech_lib.a
+lerobot_hw: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_c.so
+lerobot_hw: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_c.so
+lerobot_hw: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_cpp.so
 lerobot_hw: /opt/ros/humble/lib/librclcpp.so
 lerobot_hw: /opt/ros/humble/lib/liblibstatistics_collector.so
 lerobot_hw: /opt/ros/humble/lib/librcl.so
@@ -189,7 +189,7 @@ lerobot_hw: /opt/ros/humble/lib/librosidl_runtime_c.so
 lerobot_hw: /opt/ros/humble/lib/librcpputils.so
 lerobot_hw: /opt/ros/humble/lib/librcutils.so
 lerobot_hw: CMakeFiles/lerobot_hw.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/duarte/edubot/build/lerobot/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable lerobot_hw"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/alice/edubot/build/lerobot/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable lerobot_hw"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/lerobot_hw.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -201,6 +201,6 @@ CMakeFiles/lerobot_hw.dir/clean:
 .PHONY : CMakeFiles/lerobot_hw.dir/clean
 
 CMakeFiles/lerobot_hw.dir/depend:
-	cd /home/duarte/edubot/build/lerobot && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/lerobot /home/duarte/edubot/ros_ws/src/lerobot /home/duarte/edubot/build/lerobot /home/duarte/edubot/build/lerobot /home/duarte/edubot/build/lerobot/CMakeFiles/lerobot_hw.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/lerobot && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/lerobot /home/alice/edubot/ros_ws/src/lerobot /home/alice/edubot/build/lerobot /home/alice/edubot/build/lerobot /home/alice/edubot/build/lerobot/CMakeFiles/lerobot_hw.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/lerobot_hw.dir/depend
 

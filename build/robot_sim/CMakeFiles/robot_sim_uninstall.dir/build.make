@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/robot_sim
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/robot_sim
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/robot_sim
+CMAKE_BINARY_DIR = /home/alice/edubot/build/robot_sim
 
 # Utility rule file for robot_sim_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/robot_sim_uninstall.dir/compiler_depend.make
 include CMakeFiles/robot_sim_uninstall.dir/progress.make
 
 CMakeFiles/robot_sim_uninstall:
-	/usr/bin/cmake -P /home/duarte/edubot/build/robot_sim/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/alice/edubot/build/robot_sim/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 robot_sim_uninstall: CMakeFiles/robot_sim_uninstall
 robot_sim_uninstall: CMakeFiles/robot_sim_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/robot_sim_uninstall.dir/clean:
 .PHONY : CMakeFiles/robot_sim_uninstall.dir/clean
 
 CMakeFiles/robot_sim_uninstall.dir/depend:
-	cd /home/duarte/edubot/build/robot_sim && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/robot_sim /home/duarte/edubot/ros_ws/src/robot_sim /home/duarte/edubot/build/robot_sim /home/duarte/edubot/build/robot_sim /home/duarte/edubot/build/robot_sim/CMakeFiles/robot_sim_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/robot_sim && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/robot_sim /home/alice/edubot/ros_ws/src/robot_sim /home/alice/edubot/build/robot_sim /home/alice/edubot/build/robot_sim /home/alice/edubot/build/robot_sim/CMakeFiles/robot_sim_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/robot_sim_uninstall.dir/depend
 

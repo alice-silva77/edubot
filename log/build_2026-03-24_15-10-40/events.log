@@ -1,0 +1,923 @@
+[0.000000] (-) TimerEvent: {}
+[0.000093] (controllers) JobQueued: {'identifier': 'controllers', 'dependencies': OrderedDict()}
+[0.000111] (feetech_cpp_lib) JobQueued: {'identifier': 'feetech_cpp_lib', 'dependencies': OrderedDict()}
+[0.000120] (python_controllers) JobQueued: {'identifier': 'python_controllers', 'dependencies': OrderedDict()}
+[0.000129] (robot_core) JobQueued: {'identifier': 'robot_core', 'dependencies': OrderedDict()}
+[0.000136] (robot_sim) JobQueued: {'identifier': 'robot_sim', 'dependencies': OrderedDict([('robot_core', '/home/alice/edubot/install/robot_core')])}
+[0.000146] (lerobot) JobQueued: {'identifier': 'lerobot', 'dependencies': OrderedDict([('feetech_cpp_lib', '/home/alice/edubot/install/feetech_cpp_lib'), ('robot_core', '/home/alice/edubot/install/robot_core'), ('robot_sim', '/home/alice/edubot/install/robot_sim')])}
+[0.000771] (robot_core) JobStarted: {'identifier': 'robot_core'}
+[0.003126] (feetech_cpp_lib) JobStarted: {'identifier': 'feetech_cpp_lib'}
+[0.004941] (controllers) JobStarted: {'identifier': 'controllers'}
+[0.007811] (python_controllers) JobStarted: {'identifier': 'python_controllers'}
+[0.011529] (robot_core) JobProgress: {'identifier': 'robot_core', 'progress': 'cmake'}
+[0.011893] (robot_core) Command: {'cmd': ['/usr/bin/cmake', '/home/alice/edubot/ros_ws/src/robot_core', '-DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/robot_core'], 'cwd': '/home/alice/edubot/build/robot_core', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/robot_core'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.013945] (feetech_cpp_lib) JobProgress: {'identifier': 'feetech_cpp_lib', 'progress': 'cmake'}
+[0.014588] (feetech_cpp_lib) Command: {'cmd': ['/usr/bin/cmake', '/home/alice/edubot/ros_ws/src/feetech_cpp_lib', '-DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/feetech_cpp_lib'], 'cwd': '/home/alice/edubot/build/feetech_cpp_lib', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/feetech_cpp_lib'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.016062] (controllers) JobProgress: {'identifier': 'controllers', 'progress': 'cmake'}
+[0.016108] (controllers) Command: {'cmd': ['/usr/bin/cmake', '/home/alice/edubot/ros_ws/src/controllers', '-DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/controllers'], 'cwd': '/home/alice/edubot/build/controllers', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/controllers'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100146] (-) TimerEvent: {}
+[0.114142] (feetech_cpp_lib) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.116134] (robot_core) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.119032] (controllers) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.191846] (feetech_cpp_lib) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.200209] (-) TimerEvent: {}
+[0.204110] (robot_core) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.206605] (feetech_cpp_lib) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.214928] (robot_core) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.215244] (controllers) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.218382] (controllers) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.279590] (robot_core) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.284635] (feetech_cpp_lib) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.284902] (robot_core) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.286377] (robot_core) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.287480] (robot_core) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.290455] (robot_core) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.294108] (feetech_cpp_lib) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.294187] (feetech_cpp_lib) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.294239] (feetech_cpp_lib) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.294541] (controllers) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.298434] (feetech_cpp_lib) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.299940] (controllers) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.300028] (controllers) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.300076] (controllers) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.300266] (-) TimerEvent: {}
+[0.302124] (controllers) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.383289] (robot_core) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.385792] (robot_core) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.386060] (robot_core) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.386906] (robot_core) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.388317] (feetech_cpp_lib) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.393126] (robot_core) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.397154] (feetech_cpp_lib) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.399359] (controllers) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.400348] (feetech_cpp_lib) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.400512] (-) TimerEvent: {}
+[0.400640] (feetech_cpp_lib) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.404106] (feetech_cpp_lib) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.404206] (controllers) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.404465] (controllers) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.404938] (controllers) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.406628] (controllers) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.500662] (-) TimerEvent: {}
+[0.522946] (robot_core) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.528451] (controllers) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.539575] (feetech_cpp_lib) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.587318] (robot_core) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.591632] (controllers) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.600945] (-) TimerEvent: {}
+[0.616847] (robot_core) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.620344] (robot_core) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.627027] (robot_core) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.634788] (controllers) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.637406] (robot_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.637826] (controllers) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.642535] (controllers) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.642715] (feetech_cpp_lib) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.645219] (feetech_cpp_lib) StdoutLine: {'line': b'-- Generating done\n'}
+[0.646486] (feetech_cpp_lib) StdoutLine: {'line': b'-- Build files have been written to: /home/alice/edubot/build/feetech_cpp_lib\n'}
+[0.649323] (robot_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.650011] (controllers) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.651405] (feetech_cpp_lib) CommandEnded: {'returncode': 0}
+[0.651866] (feetech_cpp_lib) JobProgress: {'identifier': 'feetech_cpp_lib', 'progress': 'build'}
+[0.652550] (feetech_cpp_lib) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/alice/edubot/build/feetech_cpp_lib', '--', '-j16', '-l16'], 'cwd': '/home/alice/edubot/build/feetech_cpp_lib', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/feetech_cpp_lib'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.659823] (controllers) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.665874] (python_controllers) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/python_controllers', 'build', '--build-base', '/home/alice/edubot/build/python_controllers/build', 'install', '--record', '/home/alice/edubot/build/python_controllers/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/alice/edubot/ros_ws/src/python_controllers', 'env': {'ISAACSIM_PYTHON_EXE': '/home/alice/isaacsim/python.sh', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'alice', 'LC_TIME': 'en_GB.UTF-8', 'XDG_SESSION_TYPE': 'x11', 'ISAACSIM_PATH': '/home/alice/isaacsim', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/alice', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/alice', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/alice/.nvm/versions/node/v18.20.8/bin', 'NVM_INC': '/home/alice/.nvm/versions/node/v18.20.8/include/node', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge:appmenu-gtk-module', 'LC_MONETARY': 'en_GB.UTF-8', 'SYSTEMD_EXEC_PID': '3075', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/alice/anaconda3', 'NVM_DIR': '/home/alice/.nvm', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'alice', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'alice', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'en_GB.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'en_GB.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.101', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/alice/anaconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'en_GB.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_GB.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', '_CONDA_EXE': '/home/alice/anaconda3/bin/conda', 'LC_IDENTIFICATION': 'en_GB.UTF-8', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/alice/edubot/build/python_controllers', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/alice/anaconda3/bin/conda', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/alice/edubot/build/python_controllers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'en_GB.UTF-8', 'LC_PAPER': 'en_GB.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.679834] (robot_core) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.682607] (robot_core) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.684055] (controllers) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.684277] (controllers) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.701346] (-) TimerEvent: {}
+[0.709776] (feetech_cpp_lib) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/feetech_lib.dir/src/feetech_lib.cpp.o\x1b[0m\n'}
+[0.776280] (robot_core) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.786190] (controllers) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[0.801437] (-) TimerEvent: {}
+[0.811760] (robot_core) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.815277] (controllers) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[0.852194] (controllers) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.853126] (robot_core) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.854228] (python_controllers) StdoutLine: {'line': b'running egg_info\n'}
+[0.854811] (python_controllers) StdoutLine: {'line': b'creating ../../../build/python_controllers/python_controllers.egg-info\n'}
+[0.854871] (python_controllers) StdoutLine: {'line': b'writing ../../../build/python_controllers/python_controllers.egg-info/PKG-INFO\n'}
+[0.854910] (python_controllers) StdoutLine: {'line': b'writing dependency_links to ../../../build/python_controllers/python_controllers.egg-info/dependency_links.txt\n'}
+[0.855417] (python_controllers) StdoutLine: {'line': b'writing entry points to ../../../build/python_controllers/python_controllers.egg-info/entry_points.txt\n'}
+[0.856031] (python_controllers) StdoutLine: {'line': b'writing requirements to ../../../build/python_controllers/python_controllers.egg-info/requires.txt\n'}
+[0.856095] (python_controllers) StdoutLine: {'line': b'writing top-level names to ../../../build/python_controllers/python_controllers.egg-info/top_level.txt\n'}
+[0.858118] (python_controllers) StdoutLine: {'line': b"writing manifest file '../../../build/python_controllers/python_controllers.egg-info/SOURCES.txt'\n"}
+[0.858874] (controllers) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.859166] (python_controllers) StdoutLine: {'line': b"reading manifest file '../../../build/python_controllers/python_controllers.egg-info/SOURCES.txt'\n"}
+[0.859330] (python_controllers) StdoutLine: {'line': b"writing manifest file '../../../build/python_controllers/python_controllers.egg-info/SOURCES.txt'\n"}
+[0.859437] (robot_core) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[0.861753] (python_controllers) StdoutLine: {'line': b'running build\n'}
+[0.861844] (python_controllers) StdoutLine: {'line': b'running build_py\n'}
+[0.861885] (python_controllers) StdoutLine: {'line': b'creating /home/alice/edubot/build/python_controllers/build\n'}
+[0.861919] (python_controllers) StdoutLine: {'line': b'creating /home/alice/edubot/build/python_controllers/build/lib\n'}
+[0.861952] (python_controllers) StdoutLine: {'line': b'creating /home/alice/edubot/build/python_controllers/build/lib/python_controllers\n'}
+[0.861995] (python_controllers) StdoutLine: {'line': b'copying python_controllers/example_pos_traj.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers\n'}
+[0.862030] (python_controllers) StdoutLine: {'line': b'copying python_controllers/cube_stacker.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers\n'}
+[0.862071] (python_controllers) StdoutLine: {'line': b'copying python_controllers/path_follower.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers\n'}
+[0.862107] (python_controllers) StdoutLine: {'line': b'copying python_controllers/example_vel_traj.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers\n'}
+[0.862140] (python_controllers) StdoutLine: {'line': b'copying python_controllers/pick_and_place.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers\n'}
+[0.862174] (python_controllers) StdoutLine: {'line': b'copying python_controllers/inverse_kinematics.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers\n'}
+[0.862206] (python_controllers) StdoutLine: {'line': b'copying python_controllers/__init__.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers\n'}
+[0.862237] (python_controllers) StdoutLine: {'line': b'running install\n'}
+[0.862268] (python_controllers) StdoutLine: {'line': b'running install_lib\n'}
+[0.862300] (python_controllers) StdoutLine: {'line': b'creating /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers\n'}
+[0.862333] (python_controllers) StdoutLine: {'line': b'copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/example_pos_traj.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers\n'}
+[0.862369] (python_controllers) StdoutLine: {'line': b'copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/cube_stacker.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers\n'}
+[0.862405] (python_controllers) StdoutLine: {'line': b'copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/path_follower.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers\n'}
+[0.862442] (python_controllers) StdoutLine: {'line': b'copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/example_vel_traj.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers\n'}
+[0.862478] (python_controllers) StdoutLine: {'line': b'copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/pick_and_place.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers\n'}
+[0.862514] (python_controllers) StdoutLine: {'line': b'copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/inverse_kinematics.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers\n'}
+[0.862556] (python_controllers) StdoutLine: {'line': b'copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/__init__.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers\n'}
+[0.862594] (python_controllers) StdoutLine: {'line': b'byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/example_pos_traj.py to example_pos_traj.cpython-310.pyc\n'}
+[0.862631] (python_controllers) StdoutLine: {'line': b'byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/cube_stacker.py to cube_stacker.cpython-310.pyc\n'}
+[0.862668] (python_controllers) StdoutLine: {'line': b'byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/path_follower.py to path_follower.cpython-310.pyc\n'}
+[0.862730] (python_controllers) StdoutLine: {'line': b'byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/example_vel_traj.py to example_vel_traj.cpython-310.pyc\n'}
+[0.862770] (python_controllers) StdoutLine: {'line': b'byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/pick_and_place.py to pick_and_place.cpython-310.pyc\n'}
+[0.863540] (python_controllers) StdoutLine: {'line': b'byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/inverse_kinematics.py to inverse_kinematics.cpython-310.pyc\n'}
+[0.864520] (python_controllers) StdoutLine: {'line': b'byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/__init__.py to __init__.cpython-310.pyc\n'}
+[0.864603] (python_controllers) StdoutLine: {'line': b'running install_data\n'}
+[0.864664] (python_controllers) StdoutLine: {'line': b'creating /home/alice/edubot/install/python_controllers/share/ament_index\n'}
+[0.864704] (python_controllers) StdoutLine: {'line': b'creating /home/alice/edubot/install/python_controllers/share/ament_index/resource_index\n'}
+[0.864754] (python_controllers) StdoutLine: {'line': b'creating /home/alice/edubot/install/python_controllers/share/ament_index/resource_index/packages\n'}
+[0.864825] (python_controllers) StdoutLine: {'line': b'copying resource/python_controllers -> /home/alice/edubot/install/python_controllers/share/ament_index/resource_index/packages\n'}
+[0.864866] (python_controllers) StdoutLine: {'line': b'copying package.xml -> /home/alice/edubot/install/python_controllers/share/python_controllers\n'}
+[0.864900] (python_controllers) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.866329] (python_controllers) StdoutLine: {'line': b'Copying ../../../build/python_controllers/python_controllers.egg-info to /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers-0.0.0-py3.10.egg-info\n'}
+[0.866446] (python_controllers) StdoutLine: {'line': b'running install_scripts\n'}
+[0.881237] (python_controllers) StdoutLine: {'line': b'Installing circle_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers\n'}
+[0.881429] (python_controllers) StdoutLine: {'line': b'Installing cube_stacker script to /home/alice/edubot/install/python_controllers/lib/python_controllers\n'}
+[0.881519] (python_controllers) StdoutLine: {'line': b'Installing example_pos_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers\n'}
+[0.881564] (python_controllers) StdoutLine: {'line': b'Installing example_vel_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers\n'}
+[0.881607] (python_controllers) StdoutLine: {'line': b'Installing letter_a_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers\n'}
+[0.881648] (python_controllers) StdoutLine: {'line': b'Installing path_follower script to /home/alice/edubot/install/python_controllers/lib/python_controllers\n'}
+[0.881688] (python_controllers) StdoutLine: {'line': b'Installing pick_and_place script to /home/alice/edubot/install/python_controllers/lib/python_controllers\n'}
+[0.881748] (python_controllers) StdoutLine: {'line': b"writing list of installed files to '/home/alice/edubot/build/python_controllers/install.log'\n"}
+[0.900186] (python_controllers) CommandEnded: {'returncode': 0}
+[0.901493] (-) TimerEvent: {}
+[0.907340] (python_controllers) JobEnded: {'identifier': 'python_controllers', 'rc': 0}
+[0.928681] (controllers) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.928889] (controllers) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[0.936119] (robot_core) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[0.936227] (robot_core) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.001626] (-) TimerEvent: {}
+[1.013907] (controllers) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.014158] (controllers) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.014202] (robot_core) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.014270] (robot_core) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.063671] (robot_core) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.068165] (controllers) StdoutLine: {'line': b'-- Found trajectory_msgs: 4.9.1 (/opt/ros/humble/share/trajectory_msgs/cmake)\n'}
+[1.097553] (robot_core) StdoutLine: {'line': b'-- Found trajectory_msgs: 4.9.1 (/opt/ros/humble/share/trajectory_msgs/cmake)\n'}
+[1.102357] (-) TimerEvent: {}
+[1.108236] (robot_core) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.110100] (controllers) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.182764] (controllers) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.183623] (controllers) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/alice/edubot/ros_ws/src/controllers/include/controllers>\n'}
+[1.183814] (controllers) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.183907] (controllers) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.183966] (controllers) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.184175] (controllers) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.184743] (controllers) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.184802] (controllers) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.184852] (controllers) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.185605] (controllers) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.192939] (controllers) StdoutLine: {'line': b'-- Generating done\n'}
+[1.195816] (controllers) StdoutLine: {'line': b'-- Build files have been written to: /home/alice/edubot/build/controllers\n'}
+[1.202482] (-) TimerEvent: {}
+[1.204663] (controllers) CommandEnded: {'returncode': 0}
+[1.207919] (controllers) JobProgress: {'identifier': 'controllers', 'progress': 'build'}
+[1.207942] (controllers) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/alice/edubot/build/controllers', '--', '-j16', '-l16'], 'cwd': '/home/alice/edubot/build/controllers', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/controllers'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.260971] (controllers) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/example_pos_traj.dir/src/example_pos_traj.cpp.o\x1b[0m\n'}
+[1.262357] (controllers) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/example_vel_traj.dir/src/example_vel_traj.cpp.o\x1b[0m\n'}
+[1.302598] (-) TimerEvent: {}
+[1.348697] (robot_core) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.402727] (-) TimerEvent: {}
+[1.503705] (-) TimerEvent: {}
+[1.604338] (-) TimerEvent: {}
+[1.704951] (-) TimerEvent: {}
+[1.750722] (robot_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.805287] (-) TimerEvent: {}
+[1.892870] (robot_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.905409] (-) TimerEvent: {}
+[1.916811] (robot_core) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.918357] (robot_core) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.960125] (robot_core) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.960367] (robot_core) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.960437] (robot_core) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.960491] (robot_core) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.981594] (robot_core) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.005737] (-) TimerEvent: {}
+[2.021797] (robot_core) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.070798] (robot_core) StdoutLine: {'line': b'-- Generating done\n'}
+[2.089257] (robot_core) StdoutLine: {'line': b'-- Build files have been written to: /home/alice/edubot/build/robot_core\n'}
+[2.103019] (robot_core) CommandEnded: {'returncode': 0}
+[2.103773] (robot_core) JobProgress: {'identifier': 'robot_core', 'progress': 'build'}
+[2.104022] (robot_core) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/alice/edubot/build/robot_core', '--', '-j16', '-l16'], 'cwd': '/home/alice/edubot/build/robot_core', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/robot_core'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.105795] (-) TimerEvent: {}
+[2.144274] (robot_core) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.155277] (robot_core) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.166174] (robot_core) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_robot_core\n'}
+[2.205933] (-) TimerEvent: {}
+[2.306526] (-) TimerEvent: {}
+[2.396888] (robot_core) StdoutLine: {'line': b'[  6%] Built target robot_core__cpp\n'}
+[2.406659] (-) TimerEvent: {}
+[2.409491] (robot_core) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[2.409659] (robot_core) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.410818] (robot_core) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.424118] (robot_core) StdoutLine: {'line': b'running egg_info\n'}
+[2.424398] (robot_core) StdoutLine: {'line': b'creating robot_core.egg-info\n'}
+[2.424970] (robot_core) StdoutLine: {'line': b'writing robot_core.egg-info/PKG-INFO\n'}
+[2.425081] (robot_core) StdoutLine: {'line': b'writing dependency_links to robot_core.egg-info/dependency_links.txt\n'}
+[2.425131] (robot_core) StdoutLine: {'line': b'writing top-level names to robot_core.egg-info/top_level.txt\n'}
+[2.426467] (robot_core) StdoutLine: {'line': b"writing manifest file 'robot_core.egg-info/SOURCES.txt'\n"}
+[2.428294] (robot_core) StdoutLine: {'line': b"reading manifest file 'robot_core.egg-info/SOURCES.txt'\n"}
+[2.432174] (robot_core) StdoutLine: {'line': b"writing manifest file 'robot_core.egg-info/SOURCES.txt'\n"}
+[2.459002] (robot_core) StdoutLine: {'line': b'[ 15%] Built target ament_cmake_python_build_robot_core_egg\n'}
+[2.464856] (robot_core) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/robot_core__rosidl_generator_c.dir/rosidl_generator_c/robot_core/srv/detail/set_mode__functions.c.o\x1b[0m\n'}
+[2.506990] (-) TimerEvent: {}
+[2.523303] (robot_core) StdoutLine: {'line': b'[ 21%] \x1b[32m\x1b[1mLinking C shared library librobot_core__rosidl_generator_c.so\x1b[0m\n'}
+[2.569752] (robot_core) StdoutLine: {'line': b'[ 21%] Built target robot_core__rosidl_generator_c\n'}
+[2.581440] (robot_core) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.581702] (robot_core) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.581823] (robot_core) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.607136] (-) TimerEvent: {}
+[2.624960] (robot_core) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_core/srv/set_mode__type_support.cpp.o\x1b[0m\n'}
+[2.655207] (robot_core) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_core/srv/detail/set_mode__type_support.cpp.o\x1b[0m\n'}
+[2.687762] (robot_core) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_core/srv/detail/dds_fastrtps/set_mode__type_support.cpp.o\x1b[0m\n'}
+[2.707267] (-) TimerEvent: {}
+[2.808121] (-) TimerEvent: {}
+[2.820385] (robot_core) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_core/srv/set_mode__type_support.cpp.o\x1b[0m\n'}
+[2.827556] (robot_core) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/robot_core__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_core/srv/detail/set_mode__type_support.c.o\x1b[0m\n'}
+[2.827883] (robot_core) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o\x1b[0m\n'}
+[2.854487] (robot_core) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library librobot_core__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[2.860124] (robot_core) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library librobot_core__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.866217] (robot_core) StdoutLine: {'line': b'[ 57%] \x1b[32m\x1b[1mLinking C shared library librobot_core__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.903303] (robot_core) StdoutLine: {'line': b'[ 57%] Built target robot_core__rosidl_typesupport_cpp\n'}
+[2.905048] (robot_core) StdoutLine: {'line': b'[ 57%] Built target robot_core__rosidl_typesupport_introspection_c\n'}
+[2.906599] (robot_core) StdoutLine: {'line': b'[ 57%] Built target robot_core__rosidl_typesupport_c\n'}
+[2.908184] (-) TimerEvent: {}
+[2.920886] (robot_core) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/robot.dir/src/robot.cpp.o\x1b[0m\n'}
+[2.988139] (robot_core) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX shared library librobot_core__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[3.008682] (-) TimerEvent: {}
+[3.051309] (robot_core) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library librobot_core__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[3.057104] (robot_core) StdoutLine: {'line': b'[ 66%] Built target robot_core__rosidl_typesupport_introspection_cpp\n'}
+[3.108794] (-) TimerEvent: {}
+[3.135886] (robot_core) StdoutLine: {'line': b'[ 66%] Built target robot_core__rosidl_typesupport_fastrtps_cpp\n'}
+[3.144073] (robot_core) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking CXX shared library librobot_core__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.209139] (-) TimerEvent: {}
+[3.236072] (robot_core) StdoutLine: {'line': b'[ 69%] Built target robot_core__rosidl_typesupport_fastrtps_c\n'}
+[3.264556] (robot_core) StdoutLine: {'line': b'[ 69%] Built target robot_core\n'}
+[3.299514] (robot_core) StdoutLine: {'line': b'[ 72%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[3.309466] (-) TimerEvent: {}
+[3.410273] (-) TimerEvent: {}
+[3.510782] (-) TimerEvent: {}
+[3.611379] (-) TimerEvent: {}
+[3.611737] (robot_core) StdoutLine: {'line': b'[ 72%] Built target robot_core__py\n'}
+[3.638420] (robot_core) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding C object CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o\x1b[0m\n'}
+[3.711560] (-) TimerEvent: {}
+[3.763321] (robot_core) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/robot_core/librobot_core__rosidl_generator_py.so\x1b[0m\n'}
+[3.811796] (-) TimerEvent: {}
+[3.820093] (robot_core) StdoutLine: {'line': b'[ 78%] Built target robot_core__rosidl_generator_py\n'}
+[3.848494] (robot_core) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[3.848836] (robot_core) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/robot_core__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.854125] (robot_core) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/robot_core__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/robot_core/_robot_core_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.912152] (-) TimerEvent: {}
+[3.915567] (feetech_cpp_lib) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX static library libfeetech_lib.a\x1b[0m\n'}
+[3.946146] (robot_core) StdoutLine: {'line': b'[ 90%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.949471] (robot_core) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.949654] (robot_core) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/robot_core/robot_core_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.978157] (feetech_cpp_lib) StdoutLine: {'line': b'[100%] Built target feetech_lib\n'}
+[3.988746] (robot_core) StdoutLine: {'line': b'[ 96%] Built target robot_core__rosidl_typesupport_fastrtps_c__pyext\n'}
+[3.989008] (robot_core) StdoutLine: {'line': b'[ 96%] Built target robot_core__rosidl_typesupport_introspection_c__pyext\n'}
+[3.990066] (robot_core) StdoutLine: {'line': b'[ 96%] Built target robot_core__rosidl_typesupport_c__pyext\n'}
+[3.994570] (feetech_cpp_lib) CommandEnded: {'returncode': 0}
+[3.997093] (feetech_cpp_lib) JobProgress: {'identifier': 'feetech_cpp_lib', 'progress': 'install'}
+[4.007965] (feetech_cpp_lib) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/alice/edubot/build/feetech_cpp_lib'], 'cwd': '/home/alice/edubot/build/feetech_cpp_lib', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/feetech_cpp_lib'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[4.012235] (-) TimerEvent: {}
+[4.015777] (feetech_cpp_lib) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.016021] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/library_path.sh\n'}
+[4.016426] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/library_path.dsv\n'}
+[4.016522] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib\n'}
+[4.016794] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/feetech_lib.hpp\n'}
+[4.016877] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/boost_timer.hpp\n'}
+[4.017024] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/include/feetech_cpp_lib/serial_logger.hpp\n'}
+[4.017489] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/lib/libfeetech_lib.a\n'}
+[4.020131] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/ament_index/resource_index/package_run_dependencies/feetech_cpp_lib\n'}
+[4.021244] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/ament_index/resource_index/parent_prefix_path/feetech_cpp_lib\n'}
+[4.021363] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/ament_prefix_path.sh\n'}
+[4.021548] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/ament_prefix_path.dsv\n'}
+[4.021822] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/path.sh\n'}
+[4.021902] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/environment/path.dsv\n'}
+[4.022072] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/local_setup.bash\n'}
+[4.022338] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/local_setup.sh\n'}
+[4.022415] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/local_setup.zsh\n'}
+[4.022571] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/local_setup.dsv\n'}
+[4.022857] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.dsv\n'}
+[4.022934] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/ament_index/resource_index/packages/feetech_cpp_lib\n'}
+[4.023140] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/feetech_libExport.cmake\n'}
+[4.023412] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/feetech_libExport-noconfig.cmake\n'}
+[4.023576] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[4.023651] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[4.023899] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[4.023975] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[4.024201] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/feetech_cpp_libConfig.cmake\n'}
+[4.024370] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake/feetech_cpp_libConfig-version.cmake\n'}
+[4.024439] (feetech_cpp_lib) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.xml\n'}
+[4.028892] (feetech_cpp_lib) CommandEnded: {'returncode': 0}
+[4.039472] (feetech_cpp_lib) JobEnded: {'identifier': 'feetech_cpp_lib', 'rc': 0}
+[4.112692] (-) TimerEvent: {}
+[4.213363] (-) TimerEvent: {}
+[4.313925] (-) TimerEvent: {}
+[4.414595] (-) TimerEvent: {}
+[4.515221] (-) TimerEvent: {}
+[4.615674] (-) TimerEvent: {}
+[4.718122] (-) TimerEvent: {}
+[4.818515] (-) TimerEvent: {}
+[4.921165] (-) TimerEvent: {}
+[5.021703] (-) TimerEvent: {}
+[5.122151] (-) TimerEvent: {}
+[5.222513] (-) TimerEvent: {}
+[5.323055] (-) TimerEvent: {}
+[5.408745] (controllers) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable example_vel_traj\x1b[0m\n'}
+[5.415576] (controllers) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable example_pos_traj\x1b[0m\n'}
+[5.423361] (-) TimerEvent: {}
+[5.523781] (-) TimerEvent: {}
+[5.613108] (controllers) StdoutLine: {'line': b'[100%] Built target example_pos_traj\n'}
+[5.613386] (controllers) StdoutLine: {'line': b'[100%] Built target example_vel_traj\n'}
+[5.623842] (-) TimerEvent: {}
+[5.630058] (controllers) CommandEnded: {'returncode': 0}
+[5.630420] (controllers) JobProgress: {'identifier': 'controllers', 'progress': 'install'}
+[5.630449] (controllers) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/alice/edubot/build/controllers'], 'cwd': '/home/alice/edubot/build/controllers', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/controllers'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[5.643062] (controllers) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.643208] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/launch\n'}
+[5.643280] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/launch/lerobot_controller.launch.py\n'}
+[5.643341] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/config\n'}
+[5.643399] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/config/lerobot_params.yaml\n'}
+[5.646389] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/lib/controllers/example_pos_traj\n'}
+[5.646465] (controllers) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/controllers/lib/controllers/example_pos_traj" to ""\n'}
+[5.646518] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/lib/controllers/example_vel_traj\n'}
+[5.646567] (controllers) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/controllers/lib/controllers/example_vel_traj" to ""\n'}
+[5.646615] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/ament_index/resource_index/package_run_dependencies/controllers\n'}
+[5.646673] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/ament_index/resource_index/parent_prefix_path/controllers\n'}
+[5.646718] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/environment/ament_prefix_path.sh\n'}
+[5.646771] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/environment/ament_prefix_path.dsv\n'}
+[5.646913] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/environment/path.sh\n'}
+[5.646993] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/environment/path.dsv\n'}
+[5.647045] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/local_setup.bash\n'}
+[5.647096] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/local_setup.sh\n'}
+[5.647141] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/local_setup.zsh\n'}
+[5.647342] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/local_setup.dsv\n'}
+[5.647397] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/package.dsv\n'}
+[5.647445] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/ament_index/resource_index/packages/controllers\n'}
+[5.647684] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/cmake/controllersConfig.cmake\n'}
+[5.647739] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/cmake/controllersConfig-version.cmake\n'}
+[5.647789] (controllers) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/controllers/share/controllers/package.xml\n'}
+[5.650880] (controllers) CommandEnded: {'returncode': 0}
+[5.671354] (controllers) JobEnded: {'identifier': 'controllers', 'rc': 0}
+[5.723942] (-) TimerEvent: {}
+[5.824431] (-) TimerEvent: {}
+[5.925017] (-) TimerEvent: {}
+[6.025573] (-) TimerEvent: {}
+[6.126024] (-) TimerEvent: {}
+[6.226528] (-) TimerEvent: {}
+[6.326946] (-) TimerEvent: {}
+[6.427440] (-) TimerEvent: {}
+[6.527855] (-) TimerEvent: {}
+[6.628289] (-) TimerEvent: {}
+[6.728709] (-) TimerEvent: {}
+[6.829133] (-) TimerEvent: {}
+[6.929537] (-) TimerEvent: {}
+[7.029930] (-) TimerEvent: {}
+[7.130364] (-) TimerEvent: {}
+[7.230799] (-) TimerEvent: {}
+[7.331227] (-) TimerEvent: {}
+[7.431644] (-) TimerEvent: {}
+[7.532112] (-) TimerEvent: {}
+[7.632461] (-) TimerEvent: {}
+[7.732911] (-) TimerEvent: {}
+[7.833365] (-) TimerEvent: {}
+[7.933777] (-) TimerEvent: {}
+[8.034186] (-) TimerEvent: {}
+[8.134615] (-) TimerEvent: {}
+[8.235124] (-) TimerEvent: {}
+[8.335556] (-) TimerEvent: {}
+[8.435995] (-) TimerEvent: {}
+[8.536350] (-) TimerEvent: {}
+[8.636774] (-) TimerEvent: {}
+[8.737139] (-) TimerEvent: {}
+[8.837677] (-) TimerEvent: {}
+[8.938193] (-) TimerEvent: {}
+[9.038537] (-) TimerEvent: {}
+[9.138982] (-) TimerEvent: {}
+[9.239447] (-) TimerEvent: {}
+[9.339899] (-) TimerEvent: {}
+[9.440329] (-) TimerEvent: {}
+[9.540768] (-) TimerEvent: {}
+[9.641148] (-) TimerEvent: {}
+[9.741566] (-) TimerEvent: {}
+[9.841956] (-) TimerEvent: {}
+[9.942384] (-) TimerEvent: {}
+[10.042824] (-) TimerEvent: {}
+[10.143318] (-) TimerEvent: {}
+[10.243715] (-) TimerEvent: {}
+[10.344129] (-) TimerEvent: {}
+[10.444573] (-) TimerEvent: {}
+[10.545063] (-) TimerEvent: {}
+[10.645463] (-) TimerEvent: {}
+[10.745931] (-) TimerEvent: {}
+[10.846419] (-) TimerEvent: {}
+[10.946835] (-) TimerEvent: {}
+[11.047245] (-) TimerEvent: {}
+[11.147643] (-) TimerEvent: {}
+[11.248073] (-) TimerEvent: {}
+[11.348483] (-) TimerEvent: {}
+[11.448879] (-) TimerEvent: {}
+[11.549354] (-) TimerEvent: {}
+[11.649763] (-) TimerEvent: {}
+[11.750179] (-) TimerEvent: {}
+[11.850590] (-) TimerEvent: {}
+[11.951078] (-) TimerEvent: {}
+[12.051590] (-) TimerEvent: {}
+[12.152182] (-) TimerEvent: {}
+[12.252669] (-) TimerEvent: {}
+[12.353512] (-) TimerEvent: {}
+[12.450724] (robot_core) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library librobot.so\x1b[0m\n'}
+[12.453675] (-) TimerEvent: {}
+[12.554095] (-) TimerEvent: {}
+[12.654700] (-) TimerEvent: {}
+[12.755297] (-) TimerEvent: {}
+[12.855869] (-) TimerEvent: {}
+[12.919753] (robot_core) StdoutLine: {'line': b'[100%] Built target robot\n'}
+[12.933311] (robot_core) CommandEnded: {'returncode': 0}
+[12.935414] (robot_core) JobProgress: {'identifier': 'robot_core', 'progress': 'install'}
+[12.935463] (robot_core) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/alice/edubot/build/robot_core'], 'cwd': '/home/alice/edubot/build/robot_core', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/robot_core'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[12.943383] (robot_core) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.943567] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/ament_index/resource_index/rosidl_interfaces/robot_core\n'}
+[12.943750] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core\n'}
+[12.943833] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg\n'}
+[12.943892] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.943949] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv\n'}
+[12.944004] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail\n'}
+[12.944063] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__struct.h\n'}
+[12.944114] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__functions.h\n'}
+[12.944165] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__functions.c\n'}
+[12.944216] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.h\n'}
+[12.944267] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/set_mode.h\n'}
+[12.944354] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/library_path.sh\n'}
+[12.944412] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/library_path.dsv\n'}
+[12.944463] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_c.so\n'}
+[12.946059] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_c.so" to ""\n'}
+[12.946189] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core\n'}
+[12.946265] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg\n'}
+[12.946326] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.946378] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv\n'}
+[12.946427] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail\n'}
+[12.946473] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__rosidl_typesupport_fastrtps_c.h\n'}
+[12.946523] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_c.so\n'}
+[12.946567] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.946614] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core\n'}
+[12.946657] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg\n'}
+[12.946698] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.946740] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv\n'}
+[12.946785] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail\n'}
+[12.946828] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.hpp\n'}
+[12.946869] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__traits.hpp\n'}
+[12.946910] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__builder.hpp\n'}
+[12.946951] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__struct.hpp\n'}
+[12.946992] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/set_mode.hpp\n'}
+[12.947033] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core\n'}
+[12.947140] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg\n'}
+[12.947189] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.947235] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv\n'}
+[12.947281] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail\n'}
+[12.947327] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.947374] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/dds_fastrtps\n'}
+[12.947418] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.947469] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[12.947515] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core\n'}
+[12.947558] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg\n'}
+[12.947599] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.947641] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv\n'}
+[12.947682] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail\n'}
+[12.947724] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.c\n'}
+[12.947766] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__rosidl_typesupport_introspection_c.h\n'}
+[12.947808] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_c.so\n'}
+[12.947849] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.947890] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_c.so\n'}
+[12.947930] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_c.so" to ""\n'}
+[12.948050] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core\n'}
+[12.948111] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv\n'}
+[12.948158] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail\n'}
+[12.948205] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.948250] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot_core/srv/detail/set_mode__type_support.cpp\n'}
+[12.948295] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_cpp.so\n'}
+[12.948339] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[12.948381] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_cpp.so\n'}
+[12.948426] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_typesupport_cpp.so" to ""\n'}
+[12.948471] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/pythonpath.sh\n'}
+[12.948883] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/pythonpath.dsv\n'}
+[12.948952] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info\n'}
+[12.949002] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[12.949055] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[12.949114] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[12.949162] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[12.949206] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core\n'}
+[12.949250] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.949293] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/_robot_core_s.ep.rosidl_typesupport_c.c\n'}
+[12.949335] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.949404] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/librobot_core__rosidl_generator_py.so\n'}
+[12.950096] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.950159] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/__init__.py\n'}
+[12.950209] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv\n'}
+[12.950255] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/_set_mode_s.c\n'}
+[12.950301] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/_set_mode.py\n'}
+[12.950345] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/__init__.py\n'}
+[12.950388] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/_robot_core_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.950431] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/_robot_core_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.956100] (-) TimerEvent: {}
+[12.992172] (robot_core) StdoutLine: {'line': b"Listing '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core'...\n"}
+[12.992413] (robot_core) StdoutLine: {'line': b"Compiling '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/__init__.py'...\n"}
+[12.992487] (robot_core) StdoutLine: {'line': b"Listing '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv'...\n"}
+[12.992544] (robot_core) StdoutLine: {'line': b"Compiling '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/__init__.py'...\n"}
+[12.992598] (robot_core) StdoutLine: {'line': b"Compiling '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/srv/_set_mode.py'...\n"}
+[12.999495] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.999653] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[12.999733] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.999789] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[12.999844] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.999895] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages/robot_core/robot_core_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[12.999947] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_py.so\n'}
+[13.001285] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot_core__rosidl_generator_py.so" to ""\n'}
+[13.001449] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/srv/SetMode.idl\n'}
+[13.001518] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/srv/SetMode.srv\n'}
+[13.001570] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/srv/SetMode_Request.msg\n'}
+[13.001624] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/srv/SetMode_Response.msg\n'}
+[13.001674] (robot_core) StdoutLine: {'line': b'-- Up-to-date: /home/alice/edubot/install/robot_core/include/robot_core\n'}
+[13.001724] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/include/robot_core/robot.hpp\n'}
+[13.001770] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/lib/librobot.so\n'}
+[13.009255] (robot_core) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/robot_core/lib/librobot.so" to ""\n'}
+[13.009428] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/ament_index/resource_index/package_run_dependencies/robot_core\n'}
+[13.009799] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/ament_index/resource_index/parent_prefix_path/robot_core\n'}
+[13.009970] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/ament_prefix_path.sh\n'}
+[13.010054] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/ament_prefix_path.dsv\n'}
+[13.010135] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/path.sh\n'}
+[13.010197] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/environment/path.dsv\n'}
+[13.010255] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/local_setup.bash\n'}
+[13.010329] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/local_setup.sh\n'}
+[13.010390] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/local_setup.zsh\n'}
+[13.010437] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/local_setup.dsv\n'}
+[13.010486] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/package.dsv\n'}
+[13.010535] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/ament_index/resource_index/packages/robot_core\n'}
+[13.010588] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_cExport.cmake\n'}
+[13.010701] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_cExport-noconfig.cmake\n'}
+[13.010762] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[13.010815] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[13.010894] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_cppExport.cmake\n'}
+[13.010962] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[13.011037] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[13.011126] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_introspection_cExport.cmake\n'}
+[13.011198] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[13.011299] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_cExport.cmake\n'}
+[13.011389] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[13.011490] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[13.011581] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[13.011685] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_cppExport.cmake\n'}
+[13.011778] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_core__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[13.011880] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_pyExport.cmake\n'}
+[13.011974] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/export_robot_core__rosidl_generator_pyExport-noconfig.cmake\n'}
+[13.012080] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robotExport.cmake\n'}
+[13.012174] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robotExport-noconfig.cmake\n'}
+[13.012264] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/rosidl_cmake-extras.cmake\n'}
+[13.012364] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[13.012462] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[13.012612] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[13.012711] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[13.012798] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[13.012888] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[13.012980] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_coreConfig.cmake\n'}
+[13.013068] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/cmake/robot_coreConfig-version.cmake\n'}
+[13.013158] (robot_core) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_core/share/robot_core/package.xml\n'}
+[13.016666] (robot_core) CommandEnded: {'returncode': 0}
+[13.033664] (robot_core) JobEnded: {'identifier': 'robot_core', 'rc': 0}
+[13.034517] (robot_sim) JobStarted: {'identifier': 'robot_sim'}
+[13.040748] (robot_sim) JobProgress: {'identifier': 'robot_sim', 'progress': 'cmake'}
+[13.042987] (robot_sim) Command: {'cmd': ['/usr/bin/cmake', '/home/alice/edubot/ros_ws/src/robot_sim', '-DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/robot_sim'], 'cwd': '/home/alice/edubot/build/robot_sim', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/alice/edubot/install/robot_core/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alice/edubot/install/robot_core:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/robot_sim'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/alice/edubot/install/robot_core:/opt/ros/humble')]), 'shell': False}
+[13.056189] (-) TimerEvent: {}
+[13.102454] (robot_sim) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[13.156714] (-) TimerEvent: {}
+[13.158137] (robot_sim) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[13.164746] (robot_sim) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[13.231302] (robot_sim) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[13.238703] (robot_sim) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[13.238939] (robot_sim) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[13.240296] (robot_sim) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[13.242863] (robot_sim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[13.256935] (-) TimerEvent: {}
+[13.309805] (robot_sim) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[13.316168] (robot_sim) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[13.316375] (robot_sim) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[13.316512] (robot_sim) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[13.317962] (robot_sim) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[13.357276] (-) TimerEvent: {}
+[13.454946] (robot_sim) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[13.457374] (-) TimerEvent: {}
+[13.510446] (robot_sim) StdoutLine: {'line': b'-- Found robot_core: 0.0.0 (/home/alice/edubot/install/robot_core/share/robot_core/cmake)\n'}
+[13.527120] (robot_sim) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[13.529056] (robot_sim) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[13.532473] (robot_sim) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[13.537331] (robot_sim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[13.543894] (robot_sim) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[13.557459] (-) TimerEvent: {}
+[13.567511] (robot_sim) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[13.568558] (robot_sim) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[13.642445] (robot_sim) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[13.657718] (-) TimerEvent: {}
+[13.660746] (robot_sim) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[13.682499] (robot_sim) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[13.684088] (robot_sim) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[13.756817] (robot_sim) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[13.757075] (robot_sim) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[13.757972] (-) TimerEvent: {}
+[13.844716] (robot_sim) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[13.847775] (robot_sim) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[13.858236] (-) TimerEvent: {}
+[13.951851] (robot_sim) StdoutLine: {'line': b'-- Configuring done\n'}
+[13.957003] (robot_sim) StdoutLine: {'line': b'-- Generating done\n'}
+[13.957183] (robot_sim) StdoutLine: {'line': b'-- Build files have been written to: /home/alice/edubot/build/robot_sim\n'}
+[13.958333] (-) TimerEvent: {}
+[13.962996] (robot_sim) CommandEnded: {'returncode': 0}
+[13.963497] (robot_sim) JobProgress: {'identifier': 'robot_sim', 'progress': 'build'}
+[13.964076] (robot_sim) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/alice/edubot/build/robot_sim', '--', '-j16', '-l16'], 'cwd': '/home/alice/edubot/build/robot_sim', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/alice/edubot/install/robot_core/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alice/edubot/install/robot_core:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/robot_sim'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/alice/edubot/install/robot_core:/opt/ros/humble')]), 'shell': False}
+[14.010419] (robot_sim) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/robot_sim.dir/src/robot_sim.cpp.o\x1b[0m\n'}
+[14.058557] (-) TimerEvent: {}
+[14.158999] (-) TimerEvent: {}
+[14.259511] (-) TimerEvent: {}
+[14.360001] (-) TimerEvent: {}
+[14.460493] (-) TimerEvent: {}
+[14.561114] (-) TimerEvent: {}
+[14.661518] (-) TimerEvent: {}
+[14.761933] (-) TimerEvent: {}
+[14.862352] (-) TimerEvent: {}
+[14.962831] (-) TimerEvent: {}
+[15.063396] (-) TimerEvent: {}
+[15.163820] (-) TimerEvent: {}
+[15.264282] (-) TimerEvent: {}
+[15.364717] (-) TimerEvent: {}
+[15.465201] (-) TimerEvent: {}
+[15.565754] (-) TimerEvent: {}
+[15.666359] (-) TimerEvent: {}
+[15.766859] (-) TimerEvent: {}
+[15.867265] (-) TimerEvent: {}
+[15.967688] (-) TimerEvent: {}
+[16.068131] (-) TimerEvent: {}
+[16.168556] (-) TimerEvent: {}
+[16.268985] (-) TimerEvent: {}
+[16.369395] (-) TimerEvent: {}
+[16.469801] (-) TimerEvent: {}
+[16.570227] (-) TimerEvent: {}
+[16.670630] (-) TimerEvent: {}
+[16.771070] (-) TimerEvent: {}
+[16.871545] (-) TimerEvent: {}
+[16.972116] (-) TimerEvent: {}
+[17.072591] (-) TimerEvent: {}
+[17.173124] (-) TimerEvent: {}
+[17.273624] (-) TimerEvent: {}
+[17.374154] (-) TimerEvent: {}
+[17.474572] (-) TimerEvent: {}
+[17.575068] (-) TimerEvent: {}
+[17.675562] (-) TimerEvent: {}
+[17.709549] (robot_sim) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX static library librobot_sim.a\x1b[0m\n'}
+[17.741290] (robot_sim) StdoutLine: {'line': b'[100%] Built target robot_sim\n'}
+[17.752875] (robot_sim) CommandEnded: {'returncode': 0}
+[17.753859] (robot_sim) JobProgress: {'identifier': 'robot_sim', 'progress': 'install'}
+[17.754997] (robot_sim) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/alice/edubot/build/robot_sim'], 'cwd': '/home/alice/edubot/build/robot_sim', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/alice/edubot/install/robot_core/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alice/edubot/install/robot_core:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/robot_sim'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/alice/edubot/install/robot_core:/opt/ros/humble')]), 'shell': False}
+[17.761389] (robot_sim) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.761493] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/environment/library_path.sh\n'}
+[17.761540] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/environment/library_path.dsv\n'}
+[17.761577] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/include/robot_sim\n'}
+[17.761611] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/include/robot_sim/robot_sim.hpp\n'}
+[17.762179] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/lib/librobot_sim.a\n'}
+[17.762922] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/ament_index/resource_index/package_run_dependencies/robot_sim\n'}
+[17.763027] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/ament_index/resource_index/parent_prefix_path/robot_sim\n'}
+[17.763196] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/environment/ament_prefix_path.sh\n'}
+[17.763268] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/environment/ament_prefix_path.dsv\n'}
+[17.763324] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/environment/path.sh\n'}
+[17.763378] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/environment/path.dsv\n'}
+[17.763426] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/local_setup.bash\n'}
+[17.763475] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/local_setup.sh\n'}
+[17.763522] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/local_setup.zsh\n'}
+[17.763578] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/local_setup.dsv\n'}
+[17.763622] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/package.dsv\n'}
+[17.763668] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/ament_index/resource_index/packages/robot_sim\n'}
+[17.763777] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/cmake/robot_simExport.cmake\n'}
+[17.763835] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/cmake/robot_simExport-noconfig.cmake\n'}
+[17.763888] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[17.763935] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[17.763980] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[17.764048] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[17.764093] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/cmake/robot_simConfig.cmake\n'}
+[17.764141] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/cmake/robot_simConfig-version.cmake\n'}
+[17.764375] (robot_sim) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/robot_sim/share/robot_sim/package.xml\n'}
+[17.766960] (robot_sim) CommandEnded: {'returncode': 0}
+[17.775656] (-) TimerEvent: {}
+[17.779911] (robot_sim) JobEnded: {'identifier': 'robot_sim', 'rc': 0}
+[17.781110] (lerobot) JobStarted: {'identifier': 'lerobot'}
+[17.795576] (lerobot) JobProgress: {'identifier': 'lerobot', 'progress': 'cmake'}
+[17.796477] (lerobot) Command: {'cmd': ['/usr/bin/cmake', '/home/alice/edubot/ros_ws/src/lerobot', '-DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/lerobot'], 'cwd': '/home/alice/edubot/build/lerobot', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/lerobot'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/opt/ros/humble')]), 'shell': False}
+[17.861034] (lerobot) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[17.875753] (-) TimerEvent: {}
+[17.921732] (lerobot) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[17.931844] (lerobot) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[17.976076] (-) TimerEvent: {}
+[18.020070] (lerobot) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[18.029087] (lerobot) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[18.029255] (lerobot) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[18.029341] (lerobot) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[18.033023] (lerobot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[18.076390] (-) TimerEvent: {}
+[18.109472] (lerobot) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[18.118395] (lerobot) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[18.118616] (lerobot) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[18.120369] (lerobot) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[18.121384] (lerobot) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[18.176750] (-) TimerEvent: {}
+[18.274437] (lerobot) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[18.277098] (-) TimerEvent: {}
+[18.321465] (lerobot) StdoutLine: {'line': b'-- Found robot_core: 0.0.0 (/home/alice/edubot/install/robot_core/share/robot_core/cmake)\n'}
+[18.336403] (lerobot) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[18.340219] (lerobot) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[18.341869] (lerobot) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[18.346980] (lerobot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[18.353509] (lerobot) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[18.377360] (-) TimerEvent: {}
+[18.378327] (lerobot) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[18.379513] (lerobot) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[18.445552] (lerobot) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[18.470460] (lerobot) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[18.477562] (-) TimerEvent: {}
+[18.503853] (lerobot) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[18.513458] (lerobot) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[18.577898] (-) TimerEvent: {}
+[18.598728] (lerobot) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[18.598904] (lerobot) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[18.678134] (lerobot) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[18.678318] (-) TimerEvent: {}
+[18.680060] (lerobot) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[18.749997] (lerobot) StdoutLine: {'line': b'-- Found robot_sim: 0.0.0 (/home/alice/edubot/install/robot_sim/share/robot_sim/cmake)\n'}
+[18.751249] (lerobot) StdoutLine: {'line': b'-- Found feetech_cpp_lib: 0.0.0 (/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/cmake)\n'}
+[18.758651] (lerobot) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[18.771313] (lerobot) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[18.778419] (-) TimerEvent: {}
+[18.783832] (lerobot) StdoutLine: {'line': b'-- Found tf2: 0.25.19 (/opt/ros/humble/share/tf2/cmake)\n'}
+[18.790795] (lerobot) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[18.853073] (lerobot) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[18.878550] (-) TimerEvent: {}
+[18.917564] (lerobot) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[18.918201] (lerobot) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/alice/edubot/ros_ws/src/lerobot/include/lerobot>\n'}
+[18.918392] (lerobot) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[18.918962] (lerobot) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[18.919048] (lerobot) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[18.919283] (lerobot) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[18.920260] (lerobot) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[18.920321] (lerobot) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[18.921274] (lerobot) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[18.921393] (lerobot) StdoutLine: {'line': b'-- Configuring done\n'}
+[18.931438] (lerobot) StdoutLine: {'line': b'-- Generating done\n'}
+[18.935236] (lerobot) StdoutLine: {'line': b'-- Build files have been written to: /home/alice/edubot/build/lerobot\n'}
+[18.941915] (lerobot) CommandEnded: {'returncode': 0}
+[18.942467] (lerobot) JobProgress: {'identifier': 'lerobot', 'progress': 'build'}
+[18.943035] (lerobot) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/alice/edubot/build/lerobot', '--', '-j16', '-l16'], 'cwd': '/home/alice/edubot/build/lerobot', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/lerobot'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/opt/ros/humble')]), 'shell': False}
+[18.978708] (-) TimerEvent: {}
+[19.001092] (lerobot) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/lerobot_hw.dir/src/lerobot_hw.cpp.o\x1b[0m\n'}
+[19.001304] (lerobot) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/lerobot_sim.dir/src/lerobot_sim.cpp.o\x1b[0m\n'}
+[19.003182] (lerobot) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/path_publisher.dir/src/path_publisher.cpp.o\x1b[0m\n'}
+[19.006279] (lerobot) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/lerobot_read.dir/src/lerobot_read.cpp.o\x1b[0m\n'}
+[19.078811] (-) TimerEvent: {}
+[19.179098] (-) TimerEvent: {}
+[19.279410] (-) TimerEvent: {}
+[19.379733] (-) TimerEvent: {}
+[19.480070] (-) TimerEvent: {}
+[19.583253] (-) TimerEvent: {}
+[19.683605] (-) TimerEvent: {}
+[19.784069] (-) TimerEvent: {}
+[19.884527] (-) TimerEvent: {}
+[19.984985] (-) TimerEvent: {}
+[20.086298] (-) TimerEvent: {}
+[20.186732] (-) TimerEvent: {}
+[20.287193] (-) TimerEvent: {}
+[20.387736] (-) TimerEvent: {}
+[20.488357] (-) TimerEvent: {}
+[20.588895] (-) TimerEvent: {}
+[20.689459] (-) TimerEvent: {}
+[20.790002] (-) TimerEvent: {}
+[20.890570] (-) TimerEvent: {}
+[20.991133] (-) TimerEvent: {}
+[21.091717] (-) TimerEvent: {}
+[21.192411] (-) TimerEvent: {}
+[21.292957] (-) TimerEvent: {}
+[21.393502] (-) TimerEvent: {}
+[21.494118] (-) TimerEvent: {}
+[21.594669] (-) TimerEvent: {}
+[21.695211] (-) TimerEvent: {}
+[21.795740] (-) TimerEvent: {}
+[21.896307] (-) TimerEvent: {}
+[21.996871] (-) TimerEvent: {}
+[22.097422] (-) TimerEvent: {}
+[22.197906] (-) TimerEvent: {}
+[22.298579] (-) TimerEvent: {}
+[22.399236] (-) TimerEvent: {}
+[22.499947] (-) TimerEvent: {}
+[22.600504] (-) TimerEvent: {}
+[22.701054] (-) TimerEvent: {}
+[22.801487] (-) TimerEvent: {}
+[22.901950] (-) TimerEvent: {}
+[22.903278] (lerobot) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX executable lerobot_sim\x1b[0m\n'}
+[23.003100] (-) TimerEvent: {}
+[23.103446] (-) TimerEvent: {}
+[23.173607] (lerobot) StdoutLine: {'line': b'[ 62%] Built target lerobot_sim\n'}
+[23.203629] (-) TimerEvent: {}
+[23.304079] (-) TimerEvent: {}
+[23.404721] (-) TimerEvent: {}
+[23.424715] (lerobot) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable lerobot_hw\x1b[0m\n'}
+[23.504911] (-) TimerEvent: {}
+[23.605413] (-) TimerEvent: {}
+[23.705994] (-) TimerEvent: {}
+[23.734362] (lerobot) StdoutLine: {'line': b'[ 75%] Built target lerobot_hw\n'}
+[23.806167] (-) TimerEvent: {}
+[23.906688] (-) TimerEvent: {}
+[24.007250] (-) TimerEvent: {}
+[24.107797] (-) TimerEvent: {}
+[24.208395] (-) TimerEvent: {}
+[24.269922] (lerobot) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable path_publisher\x1b[0m\n'}
+[24.308625] (-) TimerEvent: {}
+[24.409873] (-) TimerEvent: {}
+[24.510368] (-) TimerEvent: {}
+[24.521919] (lerobot) StdoutLine: {'line': b'[ 87%] Built target path_publisher\n'}
+[24.610574] (-) TimerEvent: {}
+[24.689949] (lerobot) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable lerobot_read\x1b[0m\n'}
+[24.710759] (-) TimerEvent: {}
+[24.811220] (-) TimerEvent: {}
+[24.911576] (-) TimerEvent: {}
+[24.958004] (lerobot) StdoutLine: {'line': b'[100%] Built target lerobot_read\n'}
+[24.971233] (lerobot) CommandEnded: {'returncode': 0}
+[24.971784] (lerobot) JobProgress: {'identifier': 'lerobot', 'progress': 'install'}
+[24.971985] (lerobot) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/alice/edubot/build/lerobot'], 'cwd': '/home/alice/edubot/build/lerobot', 'env': OrderedDict([('ISAACSIM_PYTHON_EXE', '/home/alice/isaacsim/python.sh'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'alice'), ('LC_TIME', 'en_GB.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('ISAACSIM_PATH', '/home/alice/isaacsim'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/alice'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/alice'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/alice/.nvm/versions/node/v18.20.8/bin'), ('NVM_INC', '/home/alice/.nvm/versions/node/v18.20.8/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge:appmenu-gtk-module'), ('LC_MONETARY', 'en_GB.UTF-8'), ('SYSTEMD_EXEC_PID', '3075'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/alice/anaconda3'), ('NVM_DIR', '/home/alice/.nvm'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'alice'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'alice'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/alice/.local/bin:/home/alice/.nvm/versions/node/v18.20.8/bin:/home/alice/anaconda3/condabin:/home/alice/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/alice:@/tmp/.ICE-unix/2758,unix/alice:/tmp/.ICE-unix/2758'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_GB.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5a63f11e_1e4c_466c_bae8_1d0f96a5feb5'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_GB.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/alice/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_GB.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_GB.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('_CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('LC_IDENTIFICATION', 'en_GB.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/alice/edubot/build/lerobot'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/alice/anaconda3/bin/conda'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/alice/edubot/install/robot_core/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_GB.UTF-8'), ('LC_PAPER', 'en_GB.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/opt/ros/humble')]), 'shell': False}
+[24.981834] (lerobot) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[24.981992] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/lib/lerobot/lerobot_sim\n'}
+[24.982138] (lerobot) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/lerobot/lib/lerobot/lerobot_sim" to ""\n'}
+[24.982204] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/lib/lerobot/lerobot_hw\n'}
+[24.983550] (lerobot) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/lerobot/lib/lerobot/lerobot_hw" to ""\n'}
+[24.983680] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/lib/lerobot/lerobot_read\n'}
+[24.985017] (lerobot) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/lerobot/lib/lerobot/lerobot_read" to ""\n'}
+[24.985194] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/lib/lerobot/path_publisher\n'}
+[24.986047] (lerobot) StdoutLine: {'line': b'-- Set runtime path of "/home/alice/edubot/install/lerobot/lib/lerobot/path_publisher" to ""\n'}
+[24.986216] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/launch\n'}
+[24.986359] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/launch/hw_velocity.launch.py\n'}
+[24.986454] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/launch/sim_position.launch.py\n'}
+[24.986533] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/launch/joint_slider.launch.py\n'}
+[24.986615] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/launch/hw_read.launch.py\n'}
+[24.986683] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/launch/hw_position.launch.py\n'}
+[24.986730] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/launch/rviz.launch.py\n'}
+[24.986802] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/launch/sim_velocity.launch.py\n'}
+[24.986864] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/config\n'}
+[24.986910] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/config/lerobot_vel_sim.yaml\n'}
+[24.986954] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/config/.gitignore\n'}
+[24.986996] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/config/robot_hw.yaml\n'}
+[24.987067] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/config/robot_read.yaml\n'}
+[24.987193] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/config/lerobot_pos_sim.yaml\n'}
+[24.987289] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/rviz\n'}
+[24.987360] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/rviz/rviz_basic_settings.rviz\n'}
+[24.987513] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/urdf\n'}
+[24.987583] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/urdf/lerobot.urdf\n'}
+[24.987671] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes\n'}
+[24.987741] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Rotation_Pitch.stl\n'}
+[24.988509] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Upper_Arm_Motor.stl\n'}
+[24.989042] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Base_Motor.stl\n'}
+[24.989439] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Rotation_Pitch_Motor.stl\n'}
+[24.989909] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Moving_Jaw.stl\n'}
+[24.990413] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Lower_Arm_Motor.stl\n'}
+[24.990911] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Lower_Arm.stl\n'}
+[24.991698] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Base.stl\n'}
+[24.992452] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Upper_Arm.stl\n'}
+[24.992950] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Fixed_Jaw_Motor.stl\n'}
+[24.993501] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Fixed_Jaw.stl\n'}
+[24.994092] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Wrist_Pitch_Roll.stl\n'}
+[24.994765] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/meshes/Wrist_Pitch_Roll_Motor.stl\n'}
+[24.995362] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/ament_index/resource_index/package_run_dependencies/lerobot\n'}
+[24.995494] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/ament_index/resource_index/parent_prefix_path/lerobot\n'}
+[24.996371] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/environment/ament_prefix_path.sh\n'}
+[24.996500] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/environment/ament_prefix_path.dsv\n'}
+[24.996568] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/environment/path.sh\n'}
+[24.996630] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/environment/path.dsv\n'}
+[24.996680] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/local_setup.bash\n'}
+[24.996733] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/local_setup.sh\n'}
+[24.996778] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/local_setup.zsh\n'}
+[24.996822] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/local_setup.dsv\n'}
+[24.996865] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/package.dsv\n'}
+[24.996909] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/ament_index/resource_index/packages/lerobot\n'}
+[24.996999] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/cmake/lerobotConfig.cmake\n'}
+[24.997083] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/cmake/lerobotConfig-version.cmake\n'}
+[24.997136] (lerobot) StdoutLine: {'line': b'-- Installing: /home/alice/edubot/install/lerobot/share/lerobot/package.xml\n'}
+[24.998646] (lerobot) CommandEnded: {'returncode': 0}
+[25.006804] (lerobot) JobEnded: {'identifier': 'lerobot', 'rc': 0}
+[25.007306] (-) EventReactorShutdown: {}

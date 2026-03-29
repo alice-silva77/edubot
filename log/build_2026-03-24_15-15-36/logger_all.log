@@ -1,0 +1,492 @@
+[0.068s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.068s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7c41c0c14f10>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7c41c0c14a60>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7c41c0c14a60>>, mixin_verb=('build',))
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.148s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/alice/edubot'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extension 'ros'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extensions ['cmake', 'python']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extension 'cmake'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extension 'python'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extensions ['python_setup_py']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws) by extension 'python_setup_py'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/build) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/build) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/build) ignored
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/install) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/install) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/install) ignored
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/log) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/log) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/log) ignored
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extension 'ros'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extensions ['cmake', 'python']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extension 'cmake'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extension 'python'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extensions ['python_setup_py']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src) by extension 'python_setup_py'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/controllers) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/controllers) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/controllers) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/controllers) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/controllers) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/controllers) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/controllers) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/controllers) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/controllers) by extension 'ros'
+[0.160s] DEBUG:colcon.colcon_core.package_identification:Package 'ros_ws/src/controllers' with type 'ros.ament_cmake' and name 'controllers'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/feetech_cpp_lib) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/feetech_cpp_lib) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/feetech_cpp_lib) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/feetech_cpp_lib) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/feetech_cpp_lib) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/feetech_cpp_lib) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/feetech_cpp_lib) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/feetech_cpp_lib) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/feetech_cpp_lib) by extension 'ros'
+[0.161s] DEBUG:colcon.colcon_core.package_identification:Package 'ros_ws/src/feetech_cpp_lib' with type 'ros.ament_cmake' and name 'feetech_cpp_lib'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/lerobot) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/lerobot) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/lerobot) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/lerobot) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/lerobot) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/lerobot) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/lerobot) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/lerobot) by extensions ['ros']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/lerobot) by extension 'ros'
+[0.161s] DEBUG:colcon.colcon_core.package_identification:Package 'ros_ws/src/lerobot' with type 'ros.ament_cmake' and name 'lerobot'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/python_controllers) by extensions ['ignore', 'ignore_ament_install']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/python_controllers) by extension 'ignore'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/python_controllers) by extension 'ignore_ament_install'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/python_controllers) by extensions ['colcon_pkg']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/python_controllers) by extension 'colcon_pkg'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/python_controllers) by extensions ['colcon_meta']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/python_controllers) by extension 'colcon_meta'
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/python_controllers) by extensions ['ros']
+[0.161s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/python_controllers) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'ros_ws/src/python_controllers' with type 'ros.ament_python' and name 'python_controllers'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_core) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_core) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_core) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_core) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_core) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_core) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_core) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_core) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_core) by extension 'ros'
+[0.162s] DEBUG:colcon.colcon_core.package_identification:Package 'ros_ws/src/robot_core' with type 'ros.ament_cmake' and name 'robot_core'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_sim) by extension 'ignore'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_sim) by extension 'ignore_ament_install'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_sim) by extensions ['colcon_pkg']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_sim) by extension 'colcon_pkg'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_sim) by extensions ['colcon_meta']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_sim) by extension 'colcon_meta'
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_sim) by extensions ['ros']
+[0.162s] Level 1:colcon.colcon_core.package_identification:_identify(ros_ws/src/robot_sim) by extension 'ros'
+[0.163s] DEBUG:colcon.colcon_core.package_identification:Package 'ros_ws/src/robot_sim' with type 'ros.ament_cmake' and name 'robot_sim'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extensions ['ignore', 'ignore_ament_install']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extension 'ignore'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extension 'ignore_ament_install'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extensions ['colcon_pkg']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extension 'colcon_pkg'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extensions ['colcon_meta']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extension 'colcon_meta'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extensions ['ros']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extension 'ros'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extensions ['cmake', 'python']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extension 'cmake'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extension 'python'
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extensions ['python_setup_py']
+[0.163s] Level 1:colcon.colcon_core.package_identification:_identify(testing) by extension 'python_setup_py'
+[0.163s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.163s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.163s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.163s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.163s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.172s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.173s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/alice/edubot/install
+[0.174s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 275 installed packages in /opt/ros/humble
+[0.175s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'controllers' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'controllers' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'controllers' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'controllers' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'controllers' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'controllers' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'controllers' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'controllers' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'controllers' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'controllers' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/alice/edubot/build/controllers', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/alice/edubot/install/controllers', 'merge_install': False, 'path': '/home/alice/edubot/ros_ws/src/controllers', 'symlink_install': False, 'test_result_base': None}
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'feetech_cpp_lib' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'feetech_cpp_lib' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'feetech_cpp_lib' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'feetech_cpp_lib' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'feetech_cpp_lib' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'feetech_cpp_lib' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'feetech_cpp_lib' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'feetech_cpp_lib' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'feetech_cpp_lib' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'feetech_cpp_lib' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/alice/edubot/build/feetech_cpp_lib', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/alice/edubot/install/feetech_cpp_lib', 'merge_install': False, 'path': '/home/alice/edubot/ros_ws/src/feetech_cpp_lib', 'symlink_install': False, 'test_result_base': None}
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'python_controllers' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'python_controllers' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'python_controllers' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'python_controllers' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'python_controllers' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'python_controllers' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'python_controllers' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'python_controllers' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'python_controllers' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'python_controllers' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/alice/edubot/build/python_controllers', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/alice/edubot/install/python_controllers', 'merge_install': False, 'path': '/home/alice/edubot/ros_ws/src/python_controllers', 'symlink_install': False, 'test_result_base': None}
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'robot_core' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'robot_core' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/alice/edubot/build/robot_core', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/alice/edubot/install/robot_core', 'merge_install': False, 'path': '/home/alice/edubot/ros_ws/src/robot_core', 'symlink_install': False, 'test_result_base': None}
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'robot_sim' build argument 'cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'robot_sim' build argument 'cmake_target' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'robot_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'robot_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'robot_sim' build argument 'cmake_clean_first' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'robot_sim' build argument 'cmake_force_configure' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'robot_sim' build argument 'ament_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'robot_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'robot_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.191s] DEBUG:colcon.colcon_core.verb:Building package 'robot_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/alice/edubot/build/robot_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/alice/edubot/install/robot_sim', 'merge_install': False, 'path': '/home/alice/edubot/ros_ws/src/robot_sim', 'symlink_install': False, 'test_result_base': None}
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'lerobot' build argument 'cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'lerobot' build argument 'cmake_target' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'lerobot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'lerobot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'lerobot' build argument 'cmake_clean_first' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'lerobot' build argument 'cmake_force_configure' from command line to 'False'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'lerobot' build argument 'ament_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'lerobot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.191s] Level 5:colcon.colcon_core.verb:set package 'lerobot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.191s] DEBUG:colcon.colcon_core.verb:Building package 'lerobot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/alice/edubot/build/lerobot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/alice/edubot/install/lerobot', 'merge_install': False, 'path': '/home/alice/edubot/ros_ws/src/lerobot', 'symlink_install': False, 'test_result_base': None}
+[0.191s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.192s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.192s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/alice/edubot/ros_ws/src/robot_core' with build type 'ament_cmake'
+[0.192s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/alice/edubot/ros_ws/src/robot_core'
+[0.193s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.193s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.193s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.195s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/alice/edubot/ros_ws/src/feetech_cpp_lib' with build type 'ament_cmake'
+[0.195s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/alice/edubot/ros_ws/src/feetech_cpp_lib'
+[0.195s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.195s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.197s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/alice/edubot/ros_ws/src/controllers' with build type 'ament_cmake'
+[0.197s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/alice/edubot/ros_ws/src/controllers'
+[0.197s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.197s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.200s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/alice/edubot/ros_ws/src/python_controllers' with build type 'ament_python'
+[0.200s] Level 1:colcon.colcon_core.shell:create_environment_hook('python_controllers', 'ament_prefix_path')
+[0.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/python_controllers/share/python_controllers/hook/ament_prefix_path.ps1'
+[0.200s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/python_controllers/share/python_controllers/hook/ament_prefix_path.dsv'
+[0.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/python_controllers/share/python_controllers/hook/ament_prefix_path.sh'
+[0.201s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.201s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/robot_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/robot_core -- -j16 -l16
+[0.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/feetech_cpp_lib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/feetech_cpp_lib -- -j16 -l16
+[0.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/controllers -- -j16 -l16
+[0.431s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/alice/edubot/ros_ws/src/python_controllers'
+[0.431s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.431s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.436s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/controllers -- -j16 -l16
+[0.451s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/controllers
+[0.453s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/feetech_cpp_lib' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/feetech_cpp_lib -- -j16 -l16
+[0.455s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/feetech_cpp_lib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/feetech_cpp_lib
+[0.466s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controllers)
+[0.468s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/controllers
+[0.470s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers' for CMake module files
+[0.471s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers' for CMake config files
+[0.472s] Level 1:colcon.colcon_core.shell:create_environment_hook('controllers', 'cmake_prefix_path')
+[0.472s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/controllers/share/controllers/hook/cmake_prefix_path.ps1'
+[0.472s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/controllers/share/controllers/hook/cmake_prefix_path.dsv'
+[0.473s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/controllers/share/controllers/hook/cmake_prefix_path.sh'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/lib'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/bin'
+[0.473s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/lib/pkgconfig/controllers.pc'
+[0.474s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/lib/python3.10/site-packages'
+[0.474s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/bin'
+[0.474s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/controllers/share/controllers/package.ps1'
+[0.474s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/controllers/share/controllers/package.dsv'
+[0.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/controllers/share/controllers/package.sh'
+[0.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/controllers/share/controllers/package.bash'
+[0.476s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/controllers/share/controllers/package.zsh'
+[0.476s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/controllers/share/colcon-core/packages/controllers)
+[0.476s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controllers)
+[0.477s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers' for CMake module files
+[0.477s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers' for CMake config files
+[0.477s] Level 1:colcon.colcon_core.shell:create_environment_hook('controllers', 'cmake_prefix_path')
+[0.477s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/controllers/share/controllers/hook/cmake_prefix_path.ps1'
+[0.477s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/controllers/share/controllers/hook/cmake_prefix_path.dsv'
+[0.478s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/controllers/share/controllers/hook/cmake_prefix_path.sh'
+[0.478s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/lib'
+[0.478s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/bin'
+[0.478s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/lib/pkgconfig/controllers.pc'
+[0.478s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/lib/python3.10/site-packages'
+[0.478s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/controllers/bin'
+[0.479s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/controllers/share/controllers/package.ps1'
+[0.479s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/controllers/share/controllers/package.dsv'
+[0.479s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/controllers/share/controllers/package.sh'
+[0.479s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/controllers/share/controllers/package.bash'
+[0.480s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/controllers/share/controllers/package.zsh'
+[0.480s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/controllers/share/colcon-core/packages/controllers)
+[0.481s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(feetech_cpp_lib)
+[0.481s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib' for CMake module files
+[0.482s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/feetech_cpp_lib' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/feetech_cpp_lib
+[0.482s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib' for CMake config files
+[0.482s] Level 1:colcon.colcon_core.shell:create_environment_hook('feetech_cpp_lib', 'cmake_prefix_path')
+[0.482s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/hook/cmake_prefix_path.ps1'
+[0.482s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/hook/cmake_prefix_path.dsv'
+[0.483s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/hook/cmake_prefix_path.sh'
+[0.483s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/lib'
+[0.483s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/bin'
+[0.483s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/lib/pkgconfig/feetech_cpp_lib.pc'
+[0.483s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/lib/python3.10/site-packages'
+[0.483s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/bin'
+[0.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.ps1'
+[0.484s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.dsv'
+[0.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.sh'
+[0.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.bash'
+[0.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.zsh'
+[0.485s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/feetech_cpp_lib/share/colcon-core/packages/feetech_cpp_lib)
+[0.485s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(feetech_cpp_lib)
+[0.485s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib' for CMake module files
+[0.485s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib' for CMake config files
+[0.485s] Level 1:colcon.colcon_core.shell:create_environment_hook('feetech_cpp_lib', 'cmake_prefix_path')
+[0.486s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/hook/cmake_prefix_path.ps1'
+[0.486s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/hook/cmake_prefix_path.dsv'
+[0.486s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/hook/cmake_prefix_path.sh'
+[0.486s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/lib'
+[0.486s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/bin'
+[0.486s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/lib/pkgconfig/feetech_cpp_lib.pc'
+[0.487s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/lib/python3.10/site-packages'
+[0.487s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/feetech_cpp_lib/bin'
+[0.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.ps1'
+[0.487s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.dsv'
+[0.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.sh'
+[0.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.bash'
+[0.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/feetech_cpp_lib/share/feetech_cpp_lib/package.zsh'
+[0.488s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/feetech_cpp_lib/share/colcon-core/packages/feetech_cpp_lib)
+[0.494s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/robot_core -- -j16 -l16
+[0.496s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/robot_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/robot_core
+[0.544s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_core)
+[0.545s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core' for CMake module files
+[0.546s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core' for CMake config files
+[0.547s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/robot_core
+[0.548s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_core', 'cmake_prefix_path')
+[0.548s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_core/share/robot_core/hook/cmake_prefix_path.ps1'
+[0.549s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/robot_core/share/robot_core/hook/cmake_prefix_path.dsv'
+[0.549s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_core/share/robot_core/hook/cmake_prefix_path.sh'
+[0.550s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/lib'
+[0.550s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_core', 'ld_library_path_lib')
+[0.550s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_core/share/robot_core/hook/ld_library_path_lib.ps1'
+[0.550s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/robot_core/share/robot_core/hook/ld_library_path_lib.dsv'
+[0.551s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_core/share/robot_core/hook/ld_library_path_lib.sh'
+[0.551s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/bin'
+[0.551s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/lib/pkgconfig/robot_core.pc'
+[0.551s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/lib/python3.10/site-packages'
+[0.552s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/bin'
+[0.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_core/share/robot_core/package.ps1'
+[0.553s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/robot_core/share/robot_core/package.dsv'
+[0.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_core/share/robot_core/package.sh'
+[0.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_core/share/robot_core/package.bash'
+[0.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_core/share/robot_core/package.zsh'
+[0.554s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/robot_core/share/colcon-core/packages/robot_core)
+[0.555s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_core)
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core' for CMake module files
+[0.556s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core' for CMake config files
+[0.556s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_core', 'cmake_prefix_path')
+[0.556s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_core/share/robot_core/hook/cmake_prefix_path.ps1'
+[0.557s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/robot_core/share/robot_core/hook/cmake_prefix_path.dsv'
+[0.557s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_core/share/robot_core/hook/cmake_prefix_path.sh'
+[0.558s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/lib'
+[0.558s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_core', 'ld_library_path_lib')
+[0.558s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_core/share/robot_core/hook/ld_library_path_lib.ps1'
+[0.558s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/robot_core/share/robot_core/hook/ld_library_path_lib.dsv'
+[0.559s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_core/share/robot_core/hook/ld_library_path_lib.sh'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/bin'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/lib/pkgconfig/robot_core.pc'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/lib/python3.10/site-packages'
+[0.560s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_core/bin'
+[0.560s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_core/share/robot_core/package.ps1'
+[0.561s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/robot_core/share/robot_core/package.dsv'
+[0.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_core/share/robot_core/package.sh'
+[0.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_core/share/robot_core/package.bash'
+[0.562s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_core/share/robot_core/package.zsh'
+[0.563s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/robot_core/share/colcon-core/packages/robot_core)
+[0.563s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/alice/edubot/ros_ws/src/robot_sim' with build type 'ament_cmake'
+[0.563s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/alice/edubot/ros_ws/src/robot_sim'
+[0.564s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.564s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/robot_sim': CMAKE_PREFIX_PATH=/home/alice/edubot/install/robot_core:/home/alice/edubot/install/lerobot:/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/feetech_cpp_lib:/home/alice/edubot/install/controllers:/home/alice/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/alice/edubot/build/robot_sim -- -j16 -l16
+[0.655s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/alice/edubot/install/robot_core:/home/alice/edubot/install/lerobot:/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/feetech_cpp_lib:/home/alice/edubot/install/controllers:/home/alice/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/alice/edubot/build/robot_sim -- -j16 -l16
+[0.657s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/robot_sim': CMAKE_PREFIX_PATH=/home/alice/edubot/install/robot_core:/home/alice/edubot/install/lerobot:/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/feetech_cpp_lib:/home/alice/edubot/install/controllers:/home/alice/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/alice/edubot/build/robot_sim
+[0.671s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_sim)
+[0.672s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim' for CMake module files
+[0.674s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/robot_sim' returned '0': CMAKE_PREFIX_PATH=/home/alice/edubot/install/robot_core:/home/alice/edubot/install/lerobot:/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/feetech_cpp_lib:/home/alice/edubot/install/controllers:/home/alice/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/alice/edubot/build/robot_sim
+[0.674s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim' for CMake config files
+[0.674s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_sim', 'cmake_prefix_path')
+[0.675s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_sim/share/robot_sim/hook/cmake_prefix_path.ps1'
+[0.675s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/robot_sim/share/robot_sim/hook/cmake_prefix_path.dsv'
+[0.676s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_sim/share/robot_sim/hook/cmake_prefix_path.sh'
+[0.676s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/lib'
+[0.677s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/bin'
+[0.677s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/lib/pkgconfig/robot_sim.pc'
+[0.677s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/lib/python3.10/site-packages'
+[0.677s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/bin'
+[0.678s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_sim/share/robot_sim/package.ps1'
+[0.678s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/robot_sim/share/robot_sim/package.dsv'
+[0.679s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_sim/share/robot_sim/package.sh'
+[0.679s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_sim/share/robot_sim/package.bash'
+[0.680s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_sim/share/robot_sim/package.zsh'
+[0.680s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/robot_sim/share/colcon-core/packages/robot_sim)
+[0.681s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_sim)
+[0.681s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim' for CMake module files
+[0.682s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim' for CMake config files
+[0.682s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_sim', 'cmake_prefix_path')
+[0.682s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_sim/share/robot_sim/hook/cmake_prefix_path.ps1'
+[0.682s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/robot_sim/share/robot_sim/hook/cmake_prefix_path.dsv'
+[0.683s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/robot_sim/share/robot_sim/hook/cmake_prefix_path.sh'
+[0.683s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/lib'
+[0.684s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/bin'
+[0.684s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/lib/pkgconfig/robot_sim.pc'
+[0.684s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/lib/python3.10/site-packages'
+[0.684s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/robot_sim/bin'
+[0.685s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_sim/share/robot_sim/package.ps1'
+[0.685s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/robot_sim/share/robot_sim/package.dsv'
+[0.686s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_sim/share/robot_sim/package.sh'
+[0.686s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_sim/share/robot_sim/package.bash'
+[0.687s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/robot_sim/share/robot_sim/package.zsh'
+[0.687s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/robot_sim/share/colcon-core/packages/robot_sim)
+[0.688s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/alice/edubot/ros_ws/src/lerobot' with build type 'ament_cmake'
+[0.688s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/alice/edubot/ros_ws/src/lerobot'
+[0.688s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.688s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.715s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/lerobot': CMAKE_PREFIX_PATH=/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/home/alice/edubot/install/lerobot:/home/alice/edubot/install/controllers:/home/alice/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/alice/edubot/build/lerobot -- -j16 -l16
+[0.757s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/ros_ws/src/python_controllers': PYTHONPATH=/home/alice/edubot/build/python_controllers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/python_controllers build --build-base /home/alice/edubot/build/python_controllers/build install --record /home/alice/edubot/build/python_controllers/install.log --single-version-externally-managed install_data
+[0.804s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/lerobot' returned '0': CMAKE_PREFIX_PATH=/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/home/alice/edubot/install/lerobot:/home/alice/edubot/install/controllers:/home/alice/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/alice/edubot/build/lerobot -- -j16 -l16
+[0.805s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/alice/edubot/build/lerobot': CMAKE_PREFIX_PATH=/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/home/alice/edubot/install/lerobot:/home/alice/edubot/install/controllers:/home/alice/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/alice/edubot/build/lerobot
+[0.820s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lerobot)
+[0.821s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot' for CMake module files
+[0.821s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot' for CMake config files
+[0.822s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/build/lerobot' returned '0': CMAKE_PREFIX_PATH=/home/alice/edubot/install/robot_sim:/home/alice/edubot/install/robot_core:/home/alice/edubot/install/feetech_cpp_lib:/home/alice/edubot/install/lerobot:/home/alice/edubot/install/controllers:/home/alice/edubot/install/python_controllers:/opt/ros/humble LD_LIBRARY_PATH=/home/alice/edubot/install/robot_core/lib:/home/alice/edubot/install/robot_sim/lib:/home/alice/edubot/install/feetech_cpp_lib/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/alice/edubot/build/lerobot
+[0.822s] Level 1:colcon.colcon_core.shell:create_environment_hook('lerobot', 'cmake_prefix_path')
+[0.823s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/lerobot/share/lerobot/hook/cmake_prefix_path.ps1'
+[0.823s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/lerobot/share/lerobot/hook/cmake_prefix_path.dsv'
+[0.824s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/lerobot/share/lerobot/hook/cmake_prefix_path.sh'
+[0.824s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/lib'
+[0.825s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/bin'
+[0.825s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/lib/pkgconfig/lerobot.pc'
+[0.825s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/lib/python3.10/site-packages'
+[0.826s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/bin'
+[0.826s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/lerobot/share/lerobot/package.ps1'
+[0.827s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/lerobot/share/lerobot/package.dsv'
+[0.827s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/lerobot/share/lerobot/package.sh'
+[0.827s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/lerobot/share/lerobot/package.bash'
+[0.828s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/lerobot/share/lerobot/package.zsh'
+[0.828s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/lerobot/share/colcon-core/packages/lerobot)
+[0.829s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lerobot)
+[0.829s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot' for CMake module files
+[0.830s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot' for CMake config files
+[0.830s] Level 1:colcon.colcon_core.shell:create_environment_hook('lerobot', 'cmake_prefix_path')
+[0.830s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/lerobot/share/lerobot/hook/cmake_prefix_path.ps1'
+[0.831s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/lerobot/share/lerobot/hook/cmake_prefix_path.dsv'
+[0.831s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/lerobot/share/lerobot/hook/cmake_prefix_path.sh'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/lib'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/bin'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/lib/pkgconfig/lerobot.pc'
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/lib/python3.10/site-packages'
+[0.833s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/lerobot/bin'
+[0.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/lerobot/share/lerobot/package.ps1'
+[0.834s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/lerobot/share/lerobot/package.dsv'
+[0.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/lerobot/share/lerobot/package.sh'
+[0.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/lerobot/share/lerobot/package.bash'
+[0.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/lerobot/share/lerobot/package.zsh'
+[0.836s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/lerobot/share/colcon-core/packages/lerobot)
+[0.956s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/python_controllers' for CMake module files
+[0.956s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/alice/edubot/ros_ws/src/python_controllers' returned '0': PYTHONPATH=/home/alice/edubot/build/python_controllers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/python_controllers build --build-base /home/alice/edubot/build/python_controllers/build install --record /home/alice/edubot/build/python_controllers/install.log --single-version-externally-managed install_data
+[0.956s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/python_controllers' for CMake config files
+[0.957s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/python_controllers/lib'
+[0.957s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/python_controllers/bin'
+[0.957s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/python_controllers/lib/pkgconfig/python_controllers.pc'
+[0.957s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages'
+[0.957s] Level 1:colcon.colcon_core.shell:create_environment_hook('python_controllers', 'pythonpath')
+[0.958s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/python_controllers/share/python_controllers/hook/pythonpath.ps1'
+[0.958s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/alice/edubot/install/python_controllers/share/python_controllers/hook/pythonpath.dsv'
+[0.959s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/alice/edubot/install/python_controllers/share/python_controllers/hook/pythonpath.sh'
+[0.959s] Level 1:colcon.colcon_core.environment:checking '/home/alice/edubot/install/python_controllers/bin'
+[0.959s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(python_controllers)
+[0.960s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/python_controllers/share/python_controllers/package.ps1'
+[0.960s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/alice/edubot/install/python_controllers/share/python_controllers/package.dsv'
+[0.961s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/python_controllers/share/python_controllers/package.sh'
+[0.961s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/python_controllers/share/python_controllers/package.bash'
+[0.961s] INFO:colcon.colcon_core.shell:Creating package script '/home/alice/edubot/install/python_controllers/share/python_controllers/package.zsh'
+[0.962s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/alice/edubot/install/python_controllers/share/colcon-core/packages/python_controllers)
+[0.962s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.962s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.962s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.962s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.968s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.968s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.968s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.982s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.982s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/alice/edubot/install/local_setup.ps1'
+[0.983s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/alice/edubot/install/_local_setup_util_ps1.py'
+[0.985s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/alice/edubot/install/setup.ps1'
+[0.986s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/alice/edubot/install/local_setup.sh'
+[0.987s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/alice/edubot/install/_local_setup_util_sh.py'
+[0.987s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/alice/edubot/install/setup.sh'
+[0.989s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/alice/edubot/install/local_setup.bash'
+[0.989s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/alice/edubot/install/setup.bash'
+[0.990s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/alice/edubot/install/local_setup.zsh'
+[0.991s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/alice/edubot/install/setup.zsh'

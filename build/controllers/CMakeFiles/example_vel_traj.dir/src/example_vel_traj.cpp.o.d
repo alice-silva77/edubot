@@ -1,7 +1,7 @@
 CMakeFiles/example_vel_traj.dir/src/example_vel_traj.cpp.o: \
- /home/duarte/edubot/ros_ws/src/controllers/src/example_vel_traj.cpp \
+ /home/alice/edubot/ros_ws/src/controllers/src/example_vel_traj.cpp \
  /usr/include/stdc-predef.h \
- /home/duarte/edubot/ros_ws/src/controllers/include/controllers/example_vel_traj.hpp \
+ /home/alice/edubot/ros_ws/src/controllers/include/controllers/example_vel_traj.hpp \
  /opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp \
  /usr/include/c++/11/csignal \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \

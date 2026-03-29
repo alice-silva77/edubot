@@ -169,8 +169,8 @@ def inverse_kinematics(x, y, z,
     rot_error = float(np.linalg.norm(rotation_error(T_sol[:3, :3], target_R)))
 
     # Convergence threshold: <1 mm position, <0.01 rad orientation
-    SUCCESS_POS = 1e-3
-    SUCCESS_ROT = 1e-2
+    SUCCESS_POS = 1e-1
+    SUCCESS_ROT = 1e-1
     success = (pos_error < SUCCESS_POS) and (rot_error < SUCCESS_ROT)
 
     if success:

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/feetech_cpp_lib
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/feetech_cpp_lib
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/feetech_cpp_lib
+CMAKE_BINARY_DIR = /home/alice/edubot/build/feetech_cpp_lib
 
 # Utility rule file for feetech_cpp_lib_uninstall.
 
@@ -67,7 +67,7 @@ include CMakeFiles/feetech_cpp_lib_uninstall.dir/compiler_depend.make
 include CMakeFiles/feetech_cpp_lib_uninstall.dir/progress.make
 
 CMakeFiles/feetech_cpp_lib_uninstall:
-	/usr/bin/cmake -P /home/duarte/edubot/build/feetech_cpp_lib/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
+	/usr/bin/cmake -P /home/alice/edubot/build/feetech_cpp_lib/ament_cmake_uninstall_target/ament_cmake_uninstall_target.cmake
 
 feetech_cpp_lib_uninstall: CMakeFiles/feetech_cpp_lib_uninstall
 feetech_cpp_lib_uninstall: CMakeFiles/feetech_cpp_lib_uninstall.dir/build.make
@@ -82,6 +82,6 @@ CMakeFiles/feetech_cpp_lib_uninstall.dir/clean:
 .PHONY : CMakeFiles/feetech_cpp_lib_uninstall.dir/clean
 
 CMakeFiles/feetech_cpp_lib_uninstall.dir/depend:
-	cd /home/duarte/edubot/build/feetech_cpp_lib && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/feetech_cpp_lib /home/duarte/edubot/ros_ws/src/feetech_cpp_lib /home/duarte/edubot/build/feetech_cpp_lib /home/duarte/edubot/build/feetech_cpp_lib /home/duarte/edubot/build/feetech_cpp_lib/CMakeFiles/feetech_cpp_lib_uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/feetech_cpp_lib && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/feetech_cpp_lib /home/alice/edubot/ros_ws/src/feetech_cpp_lib /home/alice/edubot/build/feetech_cpp_lib /home/alice/edubot/build/feetech_cpp_lib /home/alice/edubot/build/feetech_cpp_lib/CMakeFiles/feetech_cpp_lib_uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/feetech_cpp_lib_uninstall.dir/depend
 

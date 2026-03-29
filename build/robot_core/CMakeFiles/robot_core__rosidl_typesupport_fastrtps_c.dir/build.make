@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/robot_core
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/robot_core
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/robot_core
+CMAKE_BINARY_DIR = /home/alice/edubot/build/robot_core
 
 # Include any dependencies generated for this target.
 include CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/depend.make
@@ -80,8 +80,8 @@ rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__rosidl_typesupport
 rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__rosidl_typesupport_fastrtps_c.h: rosidl_adapter/robot_core/srv/SetMode.idl
 rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/builtin_interfaces/msg/Duration.idl
 rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__rosidl_typesupport_fastrtps_c.h: /opt/ros/humble/share/builtin_interfaces/msg/Time.idl
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/duarte/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C type support for eProsima Fast-RTPS"
-	/usr/bin/python3 /opt/ros/humble/lib/rosidl_typesupport_fastrtps_c/rosidl_typesupport_fastrtps_c --generator-arguments-file /home/duarte/edubot/build/robot_core/rosidl_typesupport_fastrtps_c__arguments.json
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/alice/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C type support for eProsima Fast-RTPS"
+	/usr/bin/python3 /opt/ros/humble/lib/rosidl_typesupport_fastrtps_c/rosidl_typesupport_fastrtps_c --generator-arguments-file /home/alice/edubot/build/robot_core/rosidl_typesupport_fastrtps_c__arguments.json
 
 rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp: rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__rosidl_typesupport_fastrtps_c.h
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp
@@ -89,16 +89,16 @@ rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp
 CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o: CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/flags.make
 CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o: rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp
 CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o: CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/duarte/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o -MF CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o.d -o CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o -c /home/duarte/edubot/build/robot_core/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/alice/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o -MF CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o.d -o CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.o -c /home/alice/edubot/build/robot_core/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp
 
 CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/duarte/edubot/build/robot_core/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp > CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alice/edubot/build/robot_core/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp > CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.i
 
 CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/duarte/edubot/build/robot_core/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp -o CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alice/edubot/build/robot_core/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp -o CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp.s
 
 # Object files for target robot_core__rosidl_typesupport_fastrtps_c
 robot_core__rosidl_typesupport_fastrtps_c_OBJECTS = \
@@ -119,7 +119,7 @@ librobot_core__rosidl_typesupport_fastrtps_c.so: /opt/ros/humble/lib/libbuiltin_
 librobot_core__rosidl_typesupport_fastrtps_c.so: /opt/ros/humble/lib/librosidl_runtime_c.so
 librobot_core__rosidl_typesupport_fastrtps_c.so: /opt/ros/humble/lib/librcutils.so
 librobot_core__rosidl_typesupport_fastrtps_c.so: CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/duarte/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX shared library librobot_core__rosidl_typesupport_fastrtps_c.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/alice/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX shared library librobot_core__rosidl_typesupport_fastrtps_c.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -132,6 +132,6 @@ CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/clean:
 
 CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__rosidl_typesupport_fastrtps_c.h
 CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/depend: rosidl_typesupport_fastrtps_c/robot_core/srv/detail/set_mode__type_support_c.cpp
-	cd /home/duarte/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core/CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core/CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/robot_core__rosidl_typesupport_fastrtps_c.dir/depend
 

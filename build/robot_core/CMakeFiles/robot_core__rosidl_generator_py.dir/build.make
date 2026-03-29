@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/robot_core
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/robot_core
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/robot_core
+CMAKE_BINARY_DIR = /home/alice/edubot/build/robot_core
 
 # Include any dependencies generated for this target.
 include CMakeFiles/robot_core__rosidl_generator_py.dir/depend.make
@@ -72,16 +72,16 @@ include CMakeFiles/robot_core__rosidl_generator_py.dir/flags.make
 CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o: CMakeFiles/robot_core__rosidl_generator_py.dir/flags.make
 CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o: rosidl_generator_py/robot_core/srv/_set_mode_s.c
 CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o: CMakeFiles/robot_core__rosidl_generator_py.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/duarte/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o -MF CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o.d -o CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o -c /home/duarte/edubot/build/robot_core/rosidl_generator_py/robot_core/srv/_set_mode_s.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/alice/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o -MF CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o.d -o CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.o -c /home/alice/edubot/build/robot_core/rosidl_generator_py/robot_core/srv/_set_mode_s.c
 
 CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.i"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/duarte/edubot/build/robot_core/rosidl_generator_py/robot_core/srv/_set_mode_s.c > CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.i
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/alice/edubot/build/robot_core/rosidl_generator_py/robot_core/srv/_set_mode_s.c > CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.i
 
 CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.s"
-	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/duarte/edubot/build/robot_core/rosidl_generator_py/robot_core/srv/_set_mode_s.c -o CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.s
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/alice/edubot/build/robot_core/rosidl_generator_py/robot_core/srv/_set_mode_s.c -o CMakeFiles/robot_core__rosidl_generator_py.dir/rosidl_generator_py/robot_core/srv/_set_mode_s.c.s
 
 # Object files for target robot_core__rosidl_generator_py
 robot_core__rosidl_generator_py_OBJECTS = \
@@ -102,7 +102,7 @@ rosidl_generator_py/robot_core/librobot_core__rosidl_generator_py.so: /opt/ros/h
 rosidl_generator_py/robot_core/librobot_core__rosidl_generator_py.so: /opt/ros/humble/lib/librosidl_runtime_c.so
 rosidl_generator_py/robot_core/librobot_core__rosidl_generator_py.so: /opt/ros/humble/lib/librcutils.so
 rosidl_generator_py/robot_core/librobot_core__rosidl_generator_py.so: CMakeFiles/robot_core__rosidl_generator_py.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/duarte/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C shared library rosidl_generator_py/robot_core/librobot_core__rosidl_generator_py.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/alice/edubot/build/robot_core/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking C shared library rosidl_generator_py/robot_core/librobot_core__rosidl_generator_py.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/robot_core__rosidl_generator_py.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -114,6 +114,6 @@ CMakeFiles/robot_core__rosidl_generator_py.dir/clean:
 .PHONY : CMakeFiles/robot_core__rosidl_generator_py.dir/clean
 
 CMakeFiles/robot_core__rosidl_generator_py.dir/depend:
-	cd /home/duarte/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/ros_ws/src/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core /home/duarte/edubot/build/robot_core/CMakeFiles/robot_core__rosidl_generator_py.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/ros_ws/src/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core /home/alice/edubot/build/robot_core/CMakeFiles/robot_core__rosidl_generator_py.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/robot_core__rosidl_generator_py.dir/depend
 

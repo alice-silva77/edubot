@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/feetech_cpp_lib
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/feetech_cpp_lib
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/feetech_cpp_lib
+CMAKE_BINARY_DIR = /home/alice/edubot/build/feetech_cpp_lib
 
 # Utility rule file for uninstall.
 
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/duarte/edubot/build/feetech_cpp_lib && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duarte/edubot/ros_ws/src/feetech_cpp_lib /home/duarte/edubot/ros_ws/src/feetech_cpp_lib /home/duarte/edubot/build/feetech_cpp_lib /home/duarte/edubot/build/feetech_cpp_lib /home/duarte/edubot/build/feetech_cpp_lib/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/alice/edubot/build/feetech_cpp_lib && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/alice/edubot/ros_ws/src/feetech_cpp_lib /home/alice/edubot/ros_ws/src/feetech_cpp_lib /home/alice/edubot/build/feetech_cpp_lib /home/alice/edubot/build/feetech_cpp_lib /home/alice/edubot/build/feetech_cpp_lib/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/uninstall.dir/depend
 

@@ -9,6 +9,7 @@ setup.py
 ../../../build/python_controllers/python_controllers.egg-info/top_level.txt
 ../../../build/python_controllers/python_controllers.egg-info/zip-safe
 python_controllers/__init__.py
+python_controllers/cube_stacker.py
 python_controllers/example_pos_traj.py
 python_controllers/example_vel_traj.py
 python_controllers/inverse_kinematics.py

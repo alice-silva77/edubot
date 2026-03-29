@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duarte/edubot/ros_ws/src/robot_core
+CMAKE_SOURCE_DIR = /home/alice/edubot/ros_ws/src/robot_core
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duarte/edubot/build/robot_core
+CMAKE_BINARY_DIR = /home/alice/edubot/build/robot_core
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -142,14 +142,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd /home/duarte/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_progress_start /home/duarte/edubot/build/robot_core/CMakeFiles /home/duarte/edubot/build/robot_core/robot_core__py//CMakeFiles/progress.marks
-	cd /home/duarte/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/duarte/edubot/build/robot_core/CMakeFiles 0
+	cd /home/alice/edubot/build/robot_core && $(CMAKE_COMMAND) -E cmake_progress_start /home/alice/edubot/build/robot_core/CMakeFiles /home/alice/edubot/build/robot_core/robot_core__py//CMakeFiles/progress.marks
+	cd /home/alice/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alice/edubot/build/robot_core/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd /home/duarte/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/clean
+	cd /home/alice/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/clean
 .PHONY : clean
 
 # The main clean target
@@ -158,22 +158,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd /home/duarte/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/preinstall
+	cd /home/alice/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd /home/duarte/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/preinstall
+	cd /home/alice/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd /home/duarte/edubot/build/robot_core && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/alice/edubot/build/robot_core && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 robot_core__py/CMakeFiles/robot_core__py.dir/rule:
-	cd /home/duarte/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/CMakeFiles/robot_core__py.dir/rule
+	cd /home/alice/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 robot_core__py/CMakeFiles/robot_core__py.dir/rule
 .PHONY : robot_core__py/CMakeFiles/robot_core__py.dir/rule
 
 # Convenience name for target.
@@ -182,7 +182,7 @@ robot_core__py: robot_core__py/CMakeFiles/robot_core__py.dir/rule
 
 # fast build rule for target.
 robot_core__py/fast:
-	cd /home/duarte/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f robot_core__py/CMakeFiles/robot_core__py.dir/build.make robot_core__py/CMakeFiles/robot_core__py.dir/build
+	cd /home/alice/edubot/build/robot_core && $(MAKE) $(MAKESILENT) -f robot_core__py/CMakeFiles/robot_core__py.dir/build.make robot_core__py/CMakeFiles/robot_core__py.dir/build
 .PHONY : robot_core__py/fast
 
 # Help Target
@@ -210,6 +210,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd /home/duarte/edubot/build/robot_core && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/alice/edubot/build/robot_core && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

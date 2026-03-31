@@ -3,9 +3,8 @@ from sympy import (pprint, symbols, cos, sin, pi, eye, Matrix,
                    trigsimp, lambdify, atan2, sqrt, diff, latex)
 from python_controllers.fwd_complete import (forward_kinematics_symbolic, rot_rpy, transform, joint_z, pose_vector_from_T)
 
-# ============================================================
+
 #  Symbolic joint variables
-# ============================================================
 theta_1, theta_2, theta_3, theta_4, theta_5 = symbols(
     'theta_1 theta_2 theta_3 theta_4 theta_5',
     real=True
@@ -14,13 +13,6 @@ theta_1, theta_2, theta_3, theta_4, theta_5 = symbols(
 JOINTS = [theta_1, theta_2, theta_3, theta_4, theta_5]
 
 
-# ============================================================
-#  Build symbolic Jacobians, then lambdify for fast numerics
-#
-#  lambdify converts a SymPy expression into a NumPy function.
-#  This is critical for the control loop — evaluating symbolic
-#  expressions at every timestep would be extremely slow.
-# ============================================================
 
 def build_numeric_functions():
     """
@@ -69,43 +61,11 @@ def build_numeric_functions():
     return fk, J_lin, J_rot
 
 
-# ============================================================
-#  Resolved-rate velocity controller
-#
-#  At each timestep:
-#    1. Evaluate J_lin at current theta              [3x5]
-#    2. Compute pseudoinverse J_lin^+                [5x3]
-#    3. Map desired Cartesian velocity -> joint vel: theta_dot = J_lin^+ @ v_d
-#    4. Integrate: theta += theta_dot * dt
-#
-#  The pseudoinverse (np.linalg.pinv) handles the redundancy
-#  of the 5-DOF arm — it finds the minimum-norm joint velocity
-#  solution. The Moore-Penrose pseudoinverse (via SVD) gives the
-#  minimum-norm joint velocity solution exactly.
-# ============================================================
 
 def resolved_rate_control(fk, J_lin, theta_start,
                           v_desired, duration,
                           dt=0.01):
-    """
-    Drives the end-effector at a constant Cartesian velocity v_desired (m/s)
-    for `duration` seconds using resolved-rate control.
 
-    Parameters
-    ----------
-    fk          : callable  theta -> pose [6]
-    J_lin       : callable  theta -> linear Jacobian [3x5]
-    theta_start : np.array  initial joint angles [5]
-    v_desired   : np.array  desired end-effector velocity [3]  (m/s, world frame)
-    duration    : float     seconds to run
-    dt          : float     timestep (s)
-
-    Returns
-    -------
-    t_hist     : (N,)   time stamps
-    pos_hist   : (N,3)  end-effector positions
-    theta_hist : (N,5)  joint angles
-    """
     theta = theta_start.copy()
     v_d   = np.array(v_desired, dtype=float)
 
@@ -128,11 +88,7 @@ def resolved_rate_control(fk, J_lin, theta_start,
         # Linear Jacobian at current configuration
         Jl = J_lin(theta)                          # [3x5]
 
-        # Moore-Penrose pseudoinverse via SVD: J^+ = V Sigma^+ U^T
-        # Gives the minimum-norm joint velocity solution: of all theta_dot
-        # that satisfy J @ theta_dot = v_d, this picks the one with
-        # the smallest ||theta_dot||. Blows up near singularities —
-        # add damping if that becomes an issue.
+
         Jl_pinv = np.linalg.pinv(Jl)               # [5x3]
 
         # Resolved-rate: theta_dot = J^+ @ v_desired
@@ -147,9 +103,6 @@ def resolved_rate_control(fk, J_lin, theta_start,
             np.array(theta_hist))
 
 
-# ============================================================
-#  Main — example: move +5 cm/s along X for 1 second
-# ============================================================
 
 if __name__ == "__main__":
 

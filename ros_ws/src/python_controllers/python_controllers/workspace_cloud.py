@@ -44,7 +44,6 @@ class WorkspacePublisher(Node):
         N = 40000
         PI = np.pi
         lims = [(-2,2), (-1.57,1.57), (-1.58,1.58), (-1.57,1.57), (-PI,PI)]
-        #lims = [(-np.pi, np.pi)] * 5
         pts = []
         for _ in range(N):
             angles = [np.random.uniform(lo, hi) for lo, hi in lims]
@@ -58,7 +57,7 @@ class WorkspacePublisher(Node):
         msg.header.frame_id = 'world'
         pts = self.cloud
 
-        # Pack RGBA into a single float (RViz expects this)
+        # Pack RGBA into a single float 
         r, g, b, a = 100, 150, 255, 80  # blue-ish, a=80 out of 255 (~30% opacity)
 
         rgba = struct.pack('BBBB', b, g, r, a)  # note: BGR order

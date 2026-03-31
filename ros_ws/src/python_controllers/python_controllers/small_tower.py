@@ -8,32 +8,21 @@ from python_controllers.inverse_kinematics import (
     rpy_to_matrix, rotation_error, BOUNDS,
 )
 
-# ============================================================
-#  Tune these for your setup
-# ============================================================
 
-# Gripper values (from robot_hw.yaml)
-GRIPPER_OPEN   = np.pi / 6   # 1.5708 rad
-GRIPPER_CLOSED = np.pi / 13        # rad
+# Gripper values 
+GRIPPER_OPEN   = np.pi / 6  
+GRIPPER_CLOSED = np.pi / 13       
 
-# Object pick location: in front of the robot and to its left.
-# Z=0.20 corresponds to a ~5 cm platform in the FK world frame
-# (the robot's reachable working zone is z ≈ 0.20–0.27).
-# Positive X = left, negative X = right (base is rotated 180° about Z).
+
 PICK_X, PICK_Y, PICK_Z = 0.00, 0.18, 0.04
 
-# Object place location: to the right of pick, same depth and height
 PLACE_X, PLACE_Y, PLACE_Z = 0.10, 0.14, 0.0403
 
 HOR_STEP = 0.02
 VER_STEP = 0.0207
 
-# Safe transit height — raise to this Z before any lateral move
 APPROACH_Z = 0.20
 
-# Horizontal gripper orientation — same as the working square trajectory.
-# roll=-π/2 keeps the jaws horizontal; do not change pitch/yaw unless the
-# gripper arrives at the wrong angle.
 GRASP_ROLL, GRASP_PITCH, GRASP_YAW = np.pi, 0.0, 0.0
 
 # Seconds between each waypoint during transit
@@ -41,13 +30,8 @@ MOVE_INTERVAL  = 1.8
 # Seconds to hold still at grasp / release (gives gripper time to actuate)
 DWELL_INTERVAL = 2.0
 
-# IK restarts — more = more reliable but slower startup
+# IK restarts 
 IK_RESTARTS = 12
-
-# Wrist-pitch is locked to this angle for a top-down grasp (90° downward)
-WRIST_PITCH_DOWN = -np.pi / 2
-
-# ============================================================
 
 JOINT_NAMES = [
     'shoulder_rotation', 'shoulder_pitch', 'elbow',
@@ -70,30 +54,6 @@ def _dwell(x, y, z, gripper,
                roll=roll, pitch=pitch, yaw=yaw)
 
 
-# ============================================================
-#  Waypoint sequence
-# ============================================================
-#
-#  Each entry is one commanded pose.  The arm moves to it, waits
-#  `interval` seconds, then moves to the next.
-#
-#  Sequence:
-#    1. Open gripper and approach above pick location
-#    2. Lower onto pick platform
-#    3. Close gripper (dwell)                → object grasped
-#    4. Lift up
-#    5. Transit above place location
-#    6. Lower onto place platform
-#    7. Open gripper (dwell)                 → object released
-#    8. Lift up
-#    9. Transit above pick location (empty return)
-#   10. Lower onto pick platform             (for re-grasp)
-#   11. Close gripper (dwell)               → object re-grasped
-#   12. Lift up
-#   13. Transit above original pick location
-#   14. Lower onto original pick location
-#   15. Open gripper (dwell)                → object restored
-#   16. Lift away
 
 WAYPOINTS_SPEC = [
     # ── Approach pick ──────────────────────────────────────────
@@ -142,25 +102,11 @@ WAYPOINTS_SPEC = [
     _dwell   (PLACE_X, PLACE_Y, PLACE_Z + VER_STEP*3, GRIPPER_OPEN),   # lift away
     _wp   (PLACE_X, PLACE_Y, APPROACH_Z, GRIPPER_OPEN),   # lift away
 
-
-    # _wp   (PLACE_X, PLACE_Y, PLACE_Z,    GRIPPER_OPEN),   # lower to re-grasp
-    # _dwell(PLACE_X, PLACE_Y, PLACE_Z,    GRIPPER_CLOSED), # GRASP (pick back up)
-    # # ── Lift and transit back to original pick location ────────
-    # _wp   (PLACE_X, PLACE_Y, APPROACH_Z, GRIPPER_CLOSED), # lift
-    # _wp   (PICK_X,  PICK_Y,  APPROACH_Z, GRIPPER_CLOSED), # transit
-    # _wp   (PICK_X,  PICK_Y,  APPROACH_Z,     GRIPPER_CLOSED), # lower to original spot
-    # _dwell(PICK_X,  PICK_Y,  PICK_Z,     GRIPPER_CLOSED),   # RELEASE → restored
-    # # ── Retreat to safe height ─────────────────────────────────
-    # _wp   (PICK_X,  PICK_Y,  APPROACH_Z, GRIPPER_OPEN),   # lift away — done
 ]
 
 
 def _ik_wrist_fixed(x, y, z, roll, pitch, yaw, wrist_pitch, q0=None, n_restarts=IK_RESTARTS):
-    """4-DOF IK with wrist_pitch pinned to a fixed angle.
 
-    Solves for (shoulder_rotation, shoulder_pitch, elbow, wrist_roll)
-    while holding wrist_pitch constant.
-    """
     target_pos = np.array([x, y, z])
     target_R   = rpy_to_matrix(roll, pitch, yaw)
 
@@ -235,7 +181,6 @@ class PickAndPlace(Node):
             result = inverse_kinematics(
                 wp['x'], wp['y'], wp['z'],
                 wp['roll'], wp['pitch'], wp['yaw'],
-                # wrist_pitch=WRIST_PITCH_DOWN,
                 q0=last_q,
                 n_restarts=IK_RESTARTS,
             )

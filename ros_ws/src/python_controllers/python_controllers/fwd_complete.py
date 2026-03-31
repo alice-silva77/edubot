@@ -2,18 +2,16 @@ from sympy import (symbols, cos, sin, pi, eye, Matrix,
                    simplify, trigsimp, pprint, atan2, sqrt)
 
 
-# ============================================================
+
 #  Symbolic joint variables
-# ============================================================
+
 theta_1, theta_2, theta_3, theta_4, theta_5 = symbols(
     'theta_1 theta_2 theta_3 theta_4 theta_5',
     real=True
 )
 
 
-# ============================================================
-#  Helpers
-# ============================================================
+
 
 def rot_rpy(roll, pitch, yaw):
     Rx = Matrix([
@@ -70,9 +68,7 @@ def pose_vector_from_T(T):
     return Matrix([x, y, z, roll, pitch, yaw])
 
 
-# ============================================================
 #  Symbolic forward kinematics
-# ============================================================
 
 def forward_kinematics_symbolic():
     """
@@ -98,34 +94,20 @@ def forward_kinematics_symbolic():
     return T
 
 
-# ============================================================
-#  Main
-# ============================================================
 
 if __name__ == "__main__":
     print("Computing symbolic forward kinematics  (may take a moment)...\n")
     T_sym = forward_kinematics_symbolic()
 
-    # --------------------------------------------------------
-    #  Simplify T first, then extract the pose vector
-    #  (trigsimp on the rotation entries cleans up the
-    #   expressions before atan2 operates on them)
-    # --------------------------------------------------------
     print("Simplifying T matrix (this may take a while)...\n")
     T_simplified = trigsimp(T_sym)
 
-    # --------------------------------------------------------
-    #  Combined symbolic pose vector [x, y, z, roll, pitch, yaw]
-    # --------------------------------------------------------
     print("=" * 60)
     print("  Simplified pose vector  [x, y, z, roll, pitch, yaw]")
     print("=" * 60)
     pose_sym = pose_vector_from_T(T_simplified)
     pprint(pose_sym)
 
-    # --------------------------------------------------------
-    #  Numerical evaluation at an example configuration
-    # --------------------------------------------------------
     print("\n" + "=" * 60)
     print("  Numerical check at example joint angles")
     print("=" * 60)

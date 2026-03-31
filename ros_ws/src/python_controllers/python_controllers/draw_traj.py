@@ -8,9 +8,6 @@ from python_controllers.inverse_kinematics import (
     inverse_kinematics, BOUNDS,
 )
 
-# ============================================================
-#  Tune these for your setup
-# ============================================================
 
 CENTRE_X = 0.13
 CENTRE_Y = 0.15
@@ -28,7 +25,6 @@ DWELL_INTERVAL = 0.5
 IK_RESTARTS   = 20
 IK_CACHE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ik_cache_square.json')
 
-# ============================================================
 
 JOINT_NAMES = [
     'shoulder_rotation', 'shoulder_pitch', 'elbow',
@@ -56,9 +52,7 @@ def _move_to(x, y):
     ]
 
 
-# ============================================================
 #  Letter definitions
-# ============================================================
 
 def letter_D(cx, cy, s):
     spine = [
@@ -75,17 +69,14 @@ def letter_D(cx, cy, s):
 
 
 def letter_A(cx, cy, s):
-    # Left stroke: bottom-left → apex
     left = [
         (cx - 0.6*s, cy - s),
         (cx,          cy + s),
     ]
-    # Right stroke: apex → bottom-right
     right = [
         (cx,          cy + s),
         (cx + 0.6*s, cy - s),
     ]
-    # Crossbar: left-mid → right-mid
     crossbar = [
         (cx - 0.3*s, cy),
         (cx + 0.3*s, cy),
@@ -94,19 +85,16 @@ def letter_A(cx, cy, s):
 
 
 def letter_B(cx, cy, s):
-    # Spine: bottom to top
     spine = [
         (cx - 0.5*s, cy - s),
         (cx - 0.5*s, cy + s),
     ]
-    # Top arc: top-left → middle-left (small bump)
     top_arc = []
     for t in np.linspace(0, 1, 8):
         angle = np.pi/2 - np.pi * t
         ax = cx - 0.5*s + 0.8*s * np.cos(angle)
         ay = cy + 0.5*s + 0.5*s * np.sin(angle)
         top_arc.append((ax, ay))
-    # Bottom arc: middle-left → bottom-left (bigger bump)
     bottom_arc = []
     for t in np.linspace(0, 1, 8):
         angle = np.pi/2 - np.pi * t
@@ -116,9 +104,7 @@ def letter_B(cx, cy, s):
     return spine, top_arc, bottom_arc
 
 
-# ============================================================
-#  Position each letter — evenly spaced in X
-# ============================================================
+#  Position each letter 
 
 D_cx = CENTRE_X - 2.5 * SCALE
 A_cx = CENTRE_X
@@ -138,20 +124,20 @@ WAYPOINTS_SPEC = (
 
     # ── Draw A ────────────────────────────────────────────
     + _move_to(*A_left[0])
-    + _draw(A_left)                  # left stroke up to apex
-    + _draw(A_right)                 # right stroke down
+    + _draw(A_left)                 
+    + _draw(A_right)               
     + [_wp(*A_right[-1], TRANSIT_Z)]
-    + _move_to(*A_cross[0])          # lift and draw crossbar
+    + _move_to(*A_cross[0])         
     + _draw(A_cross)
     + [_wp(*A_cross[-1], TRANSIT_Z)]
 
     # ── Draw B ────────────────────────────────────────────
     + _move_to(*B_spine[0])
-    + _draw(B_spine)                 # spine bottom → top
-    + _draw(B_top)                   # top bump
+    + _draw(B_spine)                
+    + _draw(B_top)                  
     + [_wp(*B_top[-1], TRANSIT_Z)]
-    + _move_to(*B_spine[0])          # back to bottom for bottom bump
-    + _draw(B_bot)                   # bottom bump
+    + _move_to(*B_spine[0])          
+    + _draw(B_bot)                   
     + [_wp(*B_bot[-1], TRANSIT_Z)]
 
     # ── Return home ───────────────────────────────────────

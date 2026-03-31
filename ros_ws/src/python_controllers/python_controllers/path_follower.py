@@ -5,9 +5,9 @@ from geometry_msgs.msg import PoseArray, Pose
 import numpy as np
 from rclpy.qos import QoSProfile, DurabilityPolicy
 from scipy.spatial.transform import Rotation
-from python_controllers.inverse_kinematics import inverse_kinematics  # Adjust path if needed
+from python_controllers.inverse_kinematics import inverse_kinematics  
 
-POINT_INTERVAL = 0.5 # seconds between each waypoint sent to sim
+POINT_INTERVAL = 0.5 
 
 class CartesianPathFollower(Node):
     def __init__(self):
@@ -27,7 +27,7 @@ class CartesianPathFollower(Node):
         # State: Track last joint angles for IK seeding
         self.last_joints = np.array([0.0, 0.0, 0.0, 0.0, 0.0])
 
-        # Queued waypoints to replay one-at-a-time (sim reads only points[0])
+        # Queued waypoints to replay one-at-a-time 
         self._waypoints = []
         self._wp_index = 0
         self._replay_timer = None

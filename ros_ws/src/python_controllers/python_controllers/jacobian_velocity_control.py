@@ -4,18 +4,16 @@ from rclpy.node import Node
 from sensor_msgs.msg import JointState
 from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
 
-# ============================================================
-#  Import your symbolic FK and Jacobian builders
-#  Make sure this file is in the same package / directory
-# ============================================================
+
+#  Import symbolic FK and Jacobian builders
+
 from python_controllers.jacobian import build_numeric_functions
 from rclpy.qos import QoSProfile, ReliabilityPolicy
 
 qos = QoSProfile(depth=10, reliability=ReliabilityPolicy.BEST_EFFORT)
 
-# ============================================================
-#  Test parameters — edit these
-# ============================================================
+
+#  Test parameters 
 V_DESIRED  = np.array([0.1, 0.0, 0.0])   # m/s in world frame (X axis)
 DURATION   = 2                           # seconds to run
 TIMER_PERIOD = 0.02                        # seconds (25 Hz, same as example)
@@ -27,13 +25,13 @@ class JacobianVelocityControl(Node):
     def __init__(self, fk, J_lin):
         super().__init__('jacobian_velocity_control')
 
-        # Numeric FK and Jacobian functions from your jacobian.py
+        # Numeric FK and Jacobian functions
         self._fk    = fk
         self._J_lin = J_lin
 
-        # Current joint angles — updated by subscriber
+        # Current joint angles - updated by subscriber
         self._theta         = None   # unknown until first message arrives
-        self._theta_initial = None   # recorded at t=0 for comparison at end´
+        self._theta_initial = None   # recorded at t=0 for comparison at end
         self._done = False
  
    
@@ -67,9 +65,8 @@ class JacobianVelocityControl(Node):
             f'{"="*55}'
         )
 
-    # ----------------------------------------------------------
-    #  Subscriber callback — runs every time /joint_states publishes
-    # ----------------------------------------------------------
+
+    #  Subscriber callback
     def _joint_state_callback(self, msg):
         """
         Reads the first N_JOINTS values from /joint_states.
@@ -90,9 +87,8 @@ class JacobianVelocityControl(Node):
             )
             self._running = True
 
-    # ----------------------------------------------------------
-    #  Timer callback — resolved-rate control step at 25 Hz
-    # ----------------------------------------------------------
+
+    #  Timer callback - resolved-rate control step at 25 Hz
     def _timer_callback(self):
         msg   = JointTrajectory()
         point = JointTrajectoryPoint()
@@ -140,9 +136,8 @@ class JacobianVelocityControl(Node):
         msg.points = [point]
         self._pub.publish(msg)
 
-    # ----------------------------------------------------------
+
     #  Final report — compare actual vs predicted displacement
-    # ----------------------------------------------------------
     def _report_final(self):
         pos_start = self._fk(self._theta_initial)[:3]
         pos_final = self._fk(self._theta)[:3]
@@ -170,9 +165,7 @@ class JacobianVelocityControl(Node):
         )
 
 
-# ============================================================
-#  Main
-# ============================================================
+
 def main(args=None):
     rclpy.init(args=args)
 

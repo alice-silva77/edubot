@@ -1,6 +1,0 @@
-Invoking command in '/home/alice/edubot/build/controllers': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/alice/edubot/ros_ws/src/controllers -DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/controllers
-Invoked command in '/home/alice/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/alice/edubot/ros_ws/src/controllers -DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/controllers
-Invoking command in '/home/alice/edubot/build/controllers': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/controllers -- -j16 -l16
-Invoked command in '/home/alice/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/controllers -- -j16 -l16
-Invoking command in '/home/alice/edubot/build/controllers': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/controllers
-Invoked command in '/home/alice/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/controllers

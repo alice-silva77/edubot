@@ -1,6 +1,0 @@
-Invoking command in '/home/alice/edubot/build/robot_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/alice/edubot/ros_ws/src/robot_core -DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/robot_core
-Invoked command in '/home/alice/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/alice/edubot/ros_ws/src/robot_core -DCMAKE_INSTALL_PREFIX=/home/alice/edubot/install/robot_core
-Invoking command in '/home/alice/edubot/build/robot_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/robot_core -- -j16 -l16
-Invoked command in '/home/alice/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/robot_core -- -j16 -l16
-Invoking command in '/home/alice/edubot/build/robot_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/robot_core
-Invoked command in '/home/alice/edubot/build/robot_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/robot_core

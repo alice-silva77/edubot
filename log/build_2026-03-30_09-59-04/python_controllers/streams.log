@@ -1,0 +1,35 @@
+[0.833s] Invoking command in '/home/alice/edubot/ros_ws/src/python_controllers': PYTHONPATH=/home/alice/edubot/build/python_controllers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/python_controllers build --build-base /home/alice/edubot/build/python_controllers/build install --record /home/alice/edubot/build/python_controllers/install.log --single-version-externally-managed install_data
+[1.090s] running egg_info
+[1.090s] writing ../../../build/python_controllers/python_controllers.egg-info/PKG-INFO
+[1.091s] writing dependency_links to ../../../build/python_controllers/python_controllers.egg-info/dependency_links.txt
+[1.091s] writing entry points to ../../../build/python_controllers/python_controllers.egg-info/entry_points.txt
+[1.092s] writing requirements to ../../../build/python_controllers/python_controllers.egg-info/requires.txt
+[1.092s] writing top-level names to ../../../build/python_controllers/python_controllers.egg-info/top_level.txt
+[1.094s] reading manifest file '../../../build/python_controllers/python_controllers.egg-info/SOURCES.txt'
+[1.095s] writing manifest file '../../../build/python_controllers/python_controllers.egg-info/SOURCES.txt'
+[1.096s] running build
+[1.096s] running build_py
+[1.096s] copying python_controllers/four_poses.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers
+[1.096s] running install
+[1.096s] running install_lib
+[1.097s] copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/four_poses.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers
+[1.097s] byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/four_poses.py to four_poses.cpython-310.pyc
+[1.099s] running install_data
+[1.099s] running install_egg_info
+[1.101s] removing '/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers-0.0.0-py3.10.egg-info' (and everything under it)
+[1.104s] Copying ../../../build/python_controllers/python_controllers.egg-info to /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers-0.0.0-py3.10.egg-info
+[1.104s] running install_scripts
+[1.126s] Installing circle_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing cube_stacker script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing double_tower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing example_pos_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing example_vel_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing fast_tower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing four_poses script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing letter_a_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing path_follower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing pick_and_place script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing tall_tower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] Installing tower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[1.126s] writing list of installed files to '/home/alice/edubot/build/python_controllers/install.log'
+[1.149s] Invoked command in '/home/alice/edubot/ros_ws/src/python_controllers' returned '0': PYTHONPATH=/home/alice/edubot/build/python_controllers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/python_controllers build --build-base /home/alice/edubot/build/python_controllers/build install --record /home/alice/edubot/build/python_controllers/install.log --single-version-externally-managed install_data

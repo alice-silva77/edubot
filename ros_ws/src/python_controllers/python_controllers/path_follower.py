@@ -3,10 +3,11 @@ from rclpy.node import Node
 from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
 from geometry_msgs.msg import PoseArray, Pose
 import numpy as np
+from rclpy.qos import QoSProfile, DurabilityPolicy
 from scipy.spatial.transform import Rotation
 from python_controllers.inverse_kinematics import inverse_kinematics  # Adjust path if needed
 
-POINT_INTERVAL = 0.5  # seconds between each waypoint sent to sim
+POINT_INTERVAL = 0.5 # seconds between each waypoint sent to sim
 
 class CartesianPathFollower(Node):
     def __init__(self):
@@ -18,8 +19,9 @@ class CartesianPathFollower(Node):
         )
 
         # Subscriber for Cartesian paths
+        qos = QoSProfile(depth=10, durability=DurabilityPolicy.TRANSIENT_LOCAL)
         self.path_subscriber = self.create_subscription(
-            PoseArray, 'cartesian_path', self.path_callback, 10
+            PoseArray, 'cartesian_path', self.path_callback, qos
         )
 
         # State: Track last joint angles for IK seeding
@@ -47,7 +49,7 @@ class CartesianPathFollower(Node):
             result = inverse_kinematics(
                 x, y, z, roll, pitch, yaw,
                 q0=self.last_joints.tolist(),
-                n_restarts=10
+                n_restarts=20
             )
 
             if result["success"]:

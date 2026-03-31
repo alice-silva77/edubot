@@ -1,0 +1,56 @@
+[0.442s] Invoking command in '/home/alice/edubot/ros_ws/src/python_controllers': PYTHONPATH=/home/alice/edubot/build/python_controllers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/python_controllers build --build-base /home/alice/edubot/build/python_controllers/build install --record /home/alice/edubot/build/python_controllers/install.log --single-version-externally-managed install_data
+[0.556s] running egg_info
+[0.556s] writing ../../../build/python_controllers/python_controllers.egg-info/PKG-INFO
+[0.556s] writing dependency_links to ../../../build/python_controllers/python_controllers.egg-info/dependency_links.txt
+[0.556s] writing entry points to ../../../build/python_controllers/python_controllers.egg-info/entry_points.txt
+[0.556s] writing requirements to ../../../build/python_controllers/python_controllers.egg-info/requires.txt
+[0.556s] writing top-level names to ../../../build/python_controllers/python_controllers.egg-info/top_level.txt
+[0.558s] reading manifest file '../../../build/python_controllers/python_controllers.egg-info/SOURCES.txt'
+[0.558s] writing manifest file '../../../build/python_controllers/python_controllers.egg-info/SOURCES.txt'
+[0.558s] running build
+[0.558s] running build_py
+[0.558s] copying python_controllers/tall_tower.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers
+[0.558s] copying python_controllers/double_tower.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers
+[0.558s] copying python_controllers/cube_stacker.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers
+[0.558s] copying python_controllers/four_poses.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers
+[0.559s] copying python_controllers/tower.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers
+[0.559s] copying python_controllers/pick_and_place.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers
+[0.559s] copying python_controllers/inverse_kinematics.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers
+[0.559s] copying python_controllers/fast_tower.py -> /home/alice/edubot/build/python_controllers/build/lib/python_controllers
+[0.559s] running install
+[0.559s] running install_lib
+[0.559s] copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/tall_tower.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers
+[0.559s] copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/double_tower.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers
+[0.559s] copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/cube_stacker.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers
+[0.559s] copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/four_poses.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers
+[0.559s] copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/tower.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers
+[0.559s] copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/pick_and_place.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers
+[0.559s] copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/inverse_kinematics.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers
+[0.560s] copying /home/alice/edubot/build/python_controllers/build/lib/python_controllers/fast_tower.py -> /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers
+[0.560s] byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/tall_tower.py to tall_tower.cpython-310.pyc
+[0.560s] byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/double_tower.py to double_tower.cpython-310.pyc
+[0.561s] byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/cube_stacker.py to cube_stacker.cpython-310.pyc
+[0.561s] byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/four_poses.py to four_poses.cpython-310.pyc
+[0.562s] byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/tower.py to tower.cpython-310.pyc
+[0.563s] byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/pick_and_place.py to pick_and_place.cpython-310.pyc
+[0.563s] byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/inverse_kinematics.py to inverse_kinematics.cpython-310.pyc
+[0.564s] byte-compiling /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers/fast_tower.py to fast_tower.cpython-310.pyc
+[0.565s] running install_data
+[0.565s] running install_egg_info
+[0.566s] removing '/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers-0.0.0-py3.10.egg-info' (and everything under it)
+[0.567s] Copying ../../../build/python_controllers/python_controllers.egg-info to /home/alice/edubot/install/python_controllers/lib/python3.10/site-packages/python_controllers-0.0.0-py3.10.egg-info
+[0.568s] running install_scripts
+[0.578s] Installing circle_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing cube_stacker script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing double_tower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing example_pos_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing example_vel_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing fast_tower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing four_poses script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing letter_a_traj script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing path_follower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing pick_and_place script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing tall_tower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] Installing tower script to /home/alice/edubot/install/python_controllers/lib/python_controllers
+[0.578s] writing list of installed files to '/home/alice/edubot/build/python_controllers/install.log'
+[0.590s] Invoked command in '/home/alice/edubot/ros_ws/src/python_controllers' returned '0': PYTHONPATH=/home/alice/edubot/build/python_controllers/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/alice/edubot/install/python_controllers/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/python_controllers build --build-base /home/alice/edubot/build/python_controllers/build install --record /home/alice/edubot/build/python_controllers/install.log --single-version-externally-managed install_data

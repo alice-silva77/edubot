@@ -1,9 +1,14 @@
 [console_scripts]
 circle_traj = python_controllers.circle_traj:main
 cube_stacker = python_controllers.cube_stacker:main
+double_tower = python_controllers.double_tower:main
 example_pos_traj = python_controllers.example_pos_traj:main
 example_vel_traj = python_controllers.example_vel_traj:main
+fast_tower = python_controllers.fast_tower:main
+four_poses = python_controllers.four_poses:main
 letter_a_traj = python_controllers.letter_a_traj:main
 path_follower = python_controllers.path_follower:main
 pick_and_place = python_controllers.pick_and_place:main
+tall_tower = python_controllers.tall_tower:main
+tower = python_controllers.tower:main
 

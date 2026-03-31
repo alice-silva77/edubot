@@ -4,17 +4,14 @@ from rclpy.node import Node
 from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
 from python_controllers.inverse_kinematics import inverse_kinematics
 
-# ============================================================
-#  Tune these for your setup
-# ============================================================
 
 GRIPPER_OPEN   = np.pi / 6
 GRIPPER_CLOSED = np.pi / 13
 
-# Pick location — fixed for every cube
+# Pick location 
 PICK_X, PICK_Y, PICK_Z = 0.00, 0.19, 0.038
 
-# Place location — base; each cube goes one VER_STEP higher
+# Place location 
 PLACE_X, PLACE_Y, PLACE_Z = 0.09, 0.15, 0.0403
 
 VER_STEP = 0.021
@@ -22,14 +19,13 @@ VER_STEP = 0.021
 # Safe transit height
 APPROACH_Z = 0.20
 
-NUM_CUBES = 8
+NUM_CUBES = 7
 
 MOVE_INTERVAL  = 1.3
 DWELL_INTERVAL = 1.8
 
 IK_RESTARTS = 12
 
-# ============================================================
 
 JOINT_NAMES = [
     'shoulder_rotation', 'shoulder_pitch', 'elbow',
@@ -45,13 +41,12 @@ def _dwell(x, y, z, gripper):
     return _wp(x, y, z, gripper, interval=DWELL_INTERVAL)
 
 
-# ============================================================
 #  Waypoint sequence — one pick-and-place cycle per cube
-# ============================================================
 
 WAYPOINTS_SPEC = []
 for _n in range(NUM_CUBES):
     _place_z = PLACE_Z + _n * VER_STEP
+    _approach_z = APPROACH_Z
     WAYPOINTS_SPEC += [
         _wp   (PICK_X,  PICK_Y,  APPROACH_Z, GRIPPER_OPEN),    # above pick
         _wp   (PICK_X,  PICK_Y,  PICK_Z,     GRIPPER_OPEN),    # lower to cube

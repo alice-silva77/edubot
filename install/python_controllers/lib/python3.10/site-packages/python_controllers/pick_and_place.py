@@ -13,17 +13,17 @@ from python_controllers.inverse_kinematics import (
 # ============================================================
 
 # Gripper values (from robot_hw.yaml)
-GRIPPER_OPEN   = np.pi / 2   # 1.5708 rad
+GRIPPER_OPEN   = np.pi / 4   # 1.5708 rad
 GRIPPER_CLOSED = 0.00        # rad
 
 # Object pick location: in front of the robot and to its left.
 # Z=0.20 corresponds to a ~5 cm platform in the FK world frame
 # (the robot's reachable working zone is z ≈ 0.20–0.27).
 # Positive X = left, negative X = right (base is rotated 180° about Z).
-PICK_X, PICK_Y, PICK_Z = 0.07, 0.10, 0.03
+PICK_X, PICK_Y, PICK_Z = 0.15, 0.07, 0.05
 
 # Object place location: to the right of pick, same depth and height
-PLACE_X, PLACE_Y, PLACE_Z = -0.07, 0.10, 0.03
+PLACE_X, PLACE_Y, PLACE_Z = -0.15, 0.07, 0.05
 
 # Safe transit height — raise to this Z before any lateral move
 APPROACH_Z = 0.10
@@ -150,7 +150,7 @@ def _ik_wrist_fixed(x, y, z, roll, pitch, yaw, wrist_pitch, q0=None, n_restarts=
     T_sol = forward_kinematics(*q_sol)
     pos_err = float(np.linalg.norm(T_sol[:3, 3] - target_pos))
     rot_err = float(np.linalg.norm(rotation_error(T_sol[:3, :3], target_R)))
-    success = pos_err < 1e-3 and rot_err < 1e-2
+    success = pos_err < 1e-1 and rot_err < 1e-1
     return {
         'success':           success,
         'shoulder_rotation': q_sol[0],
@@ -158,7 +158,7 @@ def _ik_wrist_fixed(x, y, z, roll, pitch, yaw, wrist_pitch, q0=None, n_restarts=
         'elbow':             q_sol[2],
         'wrist_pitch':       wrist_pitch,
         'wrist_roll':        q_sol[3],
-        'message': 'OK' if success else
+        'message': f'joint values ={q_sol[0]:.4f}, {q_sol[1]:.4f}, {q_sol[2]:.4f}, {q_sol[3]:.4f}' if success else
                    f'pos_err={pos_err:.4f} m, rot_err={rot_err:.4f} rad',
     }
 
@@ -193,10 +193,10 @@ class PickAndPlace(Node):
         last_q = [0.0] * 5
 
         for i, wp in enumerate(specs):
-            result = _ik_wrist_fixed(
+            result = inverse_kinematics(
                 wp['x'], wp['y'], wp['z'],
                 wp['roll'], wp['pitch'], wp['yaw'],
-                wrist_pitch=WRIST_PITCH_DOWN,
+                # wrist_pitch=WRIST_PITCH_DOWN,
                 q0=last_q,
                 n_restarts=IK_RESTARTS,
             )
@@ -209,6 +209,7 @@ class PickAndPlace(Node):
                 # Still use best-effort result so motion continues
             else:
                 self.get_logger().info(f'  Waypoint {i} OK')
+                self.get_logger().info(f"    Joint values: {result['shoulder_rotation']:.4f}, {result['shoulder_pitch']:.4f}, {result['elbow']:.4f}, {result['wrist_roll']:.4f}")
 
             joints = [
                 result['shoulder_rotation'],

@@ -1,0 +1,28 @@
+[0.014s] Invoking command in '/home/alice/edubot/build/controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/controllers -- -j16 -l16
+[0.078s] [ 50%] Built target example_pos_traj
+[0.087s] [100%] Built target example_vel_traj
+[0.183s] Invoked command in '/home/alice/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --build /home/alice/edubot/build/controllers -- -j16 -l16
+[0.202s] Invoking command in '/home/alice/edubot/build/controllers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/controllers
+[0.203s] -- Install configuration: ""
+[0.203s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/launch
+[0.203s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/launch/lerobot_controller.launch.py
+[0.203s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/config
+[0.203s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/config/lerobot_params.yaml
+[0.203s] -- Up-to-date: /home/alice/edubot/install/controllers/lib/controllers/example_pos_traj
+[0.203s] -- Up-to-date: /home/alice/edubot/install/controllers/lib/controllers/example_vel_traj
+[0.203s] -- Up-to-date: /home/alice/edubot/install/controllers/share/ament_index/resource_index/package_run_dependencies/controllers
+[0.203s] -- Up-to-date: /home/alice/edubot/install/controllers/share/ament_index/resource_index/parent_prefix_path/controllers
+[0.206s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/environment/ament_prefix_path.sh
+[0.206s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/environment/ament_prefix_path.dsv
+[0.207s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/environment/path.sh
+[0.207s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/environment/path.dsv
+[0.210s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/local_setup.bash
+[0.211s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/local_setup.sh
+[0.211s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/local_setup.zsh
+[0.211s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/local_setup.dsv
+[0.212s] -- Installing: /home/alice/edubot/install/controllers/share/controllers/package.dsv
+[0.212s] -- Up-to-date: /home/alice/edubot/install/controllers/share/ament_index/resource_index/packages/controllers
+[0.212s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/cmake/controllersConfig.cmake
+[0.212s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/cmake/controllersConfig-version.cmake
+[0.212s] -- Up-to-date: /home/alice/edubot/install/controllers/share/controllers/package.xml
+[0.219s] Invoked command in '/home/alice/edubot/build/controllers' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/alice/edubot/install/python_controllers:/opt/ros/humble /usr/bin/cmake --install /home/alice/edubot/build/controllers

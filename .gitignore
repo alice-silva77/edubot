@@ -1,2 +1,12 @@
 .vscode/
 ik_cache_square.json
+
+# ROS 2 workspace build artifacts
+build/
+install/
+log/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo

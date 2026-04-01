@@ -1,3 +1,4 @@
+
 from sympy import (symbols, cos, sin, pi, eye, Matrix,
                    simplify, trigsimp, pprint, atan2, sqrt)
 
@@ -9,9 +10,6 @@ theta_1, theta_2, theta_3, theta_4, theta_5 = symbols(
     'theta_1 theta_2 theta_3 theta_4 theta_5',
     real=True
 )
-
-
-
 
 def rot_rpy(roll, pitch, yaw):
     Rx = Matrix([
@@ -75,6 +73,7 @@ def forward_kinematics_symbolic():
     Returns the symbolic 4x4 homogeneous transformation matrix T
     of the gripper centre in the world frame, as a function of the
     five joint symbols (theta_1 ... theta_5).
+    Gripper angles does not affect FK since we assume a fixed gripper opening.
     """
     T_world_base          = transform( 0,       0,       0,      0,        0,       pi      )
     T_base_shoulder       = transform( 0,      -0.0452,  0.0165, 0,        0,       0       )
@@ -96,10 +95,9 @@ def forward_kinematics_symbolic():
 
 
 if __name__ == "__main__":
-    print("Computing symbolic forward kinematics  (may take a moment)...\n")
+    print("Computing symbolic forward kinematics\n")
     T_sym = forward_kinematics_symbolic()
 
-    print("Simplifying T matrix (this may take a while)...\n")
     T_simplified = trigsimp(T_sym)
 
     print("=" * 60)
@@ -109,6 +107,8 @@ if __name__ == "__main__":
     pprint(pose_sym)
 
     print("\n" + "=" * 60)
+
+    # Numerical check at example joint angles
     print("  Numerical check at example joint angles")
     print("=" * 60)
     vals = {

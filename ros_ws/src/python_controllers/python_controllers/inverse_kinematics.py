@@ -1,16 +1,23 @@
+import sys
+from pathlib import Path
+
+# Add install directory to path so imports work when script is run directly
+_install_dir = Path(__file__).parent.parent.parent.parent / "install"
+if _install_dir.exists():
+    sys.path.insert(0, str(_install_dir))
+
 import numpy as np
 from scipy.optimize import minimize
 from scipy.spatial.transform import Rotation
 
-
 #  Joint constraints (radians)
 
 JOINT_LIMITS = {
-    "shoulder_rotation": (-2.0,       2.0      ),
-    "shoulder_pitch":    (-1.57,      1.57     ),
-    "elbow":             (-1.58,      1.58     ),
-    "wrist_pitch":       (-1.57,      1.57     ),
-    "wrist_roll":        (-np.pi,     np.pi    ),
+    "shoulder_rotation": (-2.145,     2.037      ),
+    "shoulder_pitch":    (-1.98,      1.821     ),
+    "elbow":             (-1.598,     1.402     ),
+    "wrist_pitch":       (-1.787,     1.798     ),
+    "wrist_roll":        (-3.142,     3.142    ),
 }
 
 BOUNDS = [
@@ -62,8 +69,6 @@ def forward_kinematics(shoulder_rotation, shoulder_pitch, elbow, wrist_pitch, wr
          @ T_wrist_gripper       @ joint_z(wrist_roll)
          @ T_gripper_center)
     return T
-
-
 
 def rpy_to_matrix(roll, pitch, yaw):
     return rot_rpy(roll, pitch, yaw)

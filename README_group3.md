@@ -2,7 +2,65 @@
 
 ---
 
-## Task 1: Inverse Kinematics
+## Task 1: Forward Kinematics
+
+Forward kinematics computes the gripper position and orientation given the five joint angles. This task includes two related tools: a symbolic derivation and a workspace visualization node.
+
+### `fwd_complete.py` — Symbolic Forward Kinematics
+
+This script derives the complete forward kinematics symbolically using SymPy. It builds the kinematic chain as a product of 4×4 homogeneous transformation matrices—one for each fixed link geometry and one for each revolute joint—then simplifies the result using trigonometric identities.
+
+**The kinematic chain:**
+
+```
+T_gripper = T_world_base · T_base_shoulder · R(θ₁)
+          · T_shoulder_upper_arm · R(θ₂)
+          · T_upper_arm_lower_arm · R(θ₃)
+          · T_lower_arm_wrist · R(θ₄)
+          · T_wrist_gripper · R(θ₅)
+          · T_gripper_center
+```
+
+where each `T_*` is a fixed transform encoding the link geometry, and `R(θᵢ)` is a rotation about the local Z-axis by joint angle `θᵢ`.
+
+**Output:** A simplified symbolic expression for `[x, y, z, roll, pitch, yaw]` of the gripper in the world frame, plus a numerical verification at a reference configuration.
+
+**Run:**
+
+```bash
+python3 fwd_complete.py
+```
+
+### `workspace_cloud.py` — Workspace Visualization
+
+This ROS 2 node samples the reachable workspace by randomly evaluating the forward kinematics at 40,000 joint configurations within the joint limits. The resulting 3D point cloud is published for visualization in RViz, giving a clear picture of where the gripper can reach.
+
+**How it works:**
+
+1. Samples 40,000 random joint angle vectors, each element uniformly drawn from its joint limits
+2. Evaluates forward kinematics at each sample to get a gripper tip position `(x, y, z)`
+3. Packs all points into a `PointCloud2` message with semi-transparent blue color
+4. Publishes once every 2 seconds on `/workspace_cloud`
+
+**Why it's useful:** The resulting point cloud approximates the reachable workspace boundary and reveals singularities or unreachable regions as gaps in the cloud.
+
+**Run:**
+
+```bash
+# Terminal 1 — start simulation
+source install/setup.bash
+ros2 launch lerobot sim_position.launch.py
+
+# Terminal 2 — run the workspace publisher
+source install/setup.bash
+ros2 run python_controllers workspace_cloud
+
+# In RViz: Add a PointCloud2 display and set topic to /workspace_cloud
+```
+
+---
+
+## Task 2: Inverse Kinematics
 
 This task implements inverse kinematics (IK) for the EduBot arm. It is split across three files, each building on the previous:
 
@@ -163,7 +221,277 @@ The robot will cycle through all distinct configurations across all four poses (
 
 ---
 
-## Task 2: Pick and Place
+### Part 4: `draw_traj.py` — Draw Trajectory
+
+This part uses inverse kinematics to draw letters on a surface. The `draw_traj.py` node generates and executes a sequence of waypoints that spell out "DAB" when traced on a horizontal drawing surface.
+
+#### What it does
+
+The node programmatically defines letter shapes (D, A, B) composed of line segments, converts each waypoint to Cartesian coordinates, solves the IK for all waypoints up-front, then executes them sequentially to draw the letters on a surface using the robot's end-effector.
+
+#### How it works
+
+**Letter generation**
+
+Three letter templates are defined geometrically as collections of line segments and arcs. The letters are positioned side-by-side in a coordinate system centered at `(CENTRE_X, CENTRE_Y)` and scaled by `SCALE`. Each stroke is either a straight line segment or a circular arc sampled at multiple points.
+
+**Waypoint construction**
+
+Each letter's strokes are unpacked into waypoints with:
+- Position: `(x, y, DRAW_Z)` — a fixed drawing height on the surface
+- Orientation: `(roll=π, pitch=0, yaw=0)` — downward-pointing pen
+- Interval: `MOVE_INTERVAL` for transit, `DWELL_INTERVAL` at the start of each letter
+
+Waypoints between letters include a `TRANSIT_Z` height to safely lift the end-effector and avoid dragging across the paper.
+
+**IK caching**
+
+All waypoints are solved up-front using `inverse_kinematics(...)` with 20 restarts and chain-seeding. Results are cached to `ik_cache_square.json` to avoid re-solving on subsequent runs.
+
+#### Node architecture
+
+| Element | Detail |
+|---------|--------|
+| Node name | `draw_square` |
+| Publisher | `/joint_cmds` — `trajectory_msgs/JointTrajectory` |
+| Joints commanded | `shoulder_rotation`, `shoulder_pitch`, `elbow`, `wrist_pitch`, `wrist_roll`, `gripper` |
+| Timer period | Per-waypoint: 2.0 s (transit) or 0.5 s (dwell start) |
+| Drawing height | `DRAW_Z = 0.08 m` |
+| Transit height | `TRANSIT_Z = 0.10 m` |
+
+#### How to run
+
+**Simulation:**
+
+```bash
+# Terminal 1 — start the simulation
+source install/setup.bash
+ros2 launch lerobot sim_position.launch.py
+
+# Terminal 2 — run the draw trajectory node
+source install/setup.bash
+ros2 run python_controllers draw_traj
+```
+
+**Real hardware:**
+
+```bash
+# Terminal 1 — start the hardware driver
+source install/setup.bash
+ros2 launch lerobot hw_position.launch.py
+
+# Terminal 2 — run the draw trajectory node
+source install/setup.bash
+ros2 run python_controllers draw_traj
+```
+
+Place a blank sheet of paper on the drawing surface before execution. The robot will draw the letters "DAB" starting from the top-left. The node logs each waypoint as it is executed and caches IK solutions for faster re-runs.
+
+---
+
+#### `path_laser.py` — Path Laser Visualization
+
+This node visualizes the trajectory of the end-effector in RViz as a series of colored line segments (the "path laser"). It subscribes to joint states and computes the forward kinematics in real-time to trace the gripper's motion.
+
+##### What it does
+
+The node subscribes to `/joint_states`, evaluates the forward kinematics continually, and publishes line-strip markers to `/ee_path_marker6` in RViz. The path is drawn as a continuous line in the 3D workspace, giving visual feedback of where the end-effector has moved during task execution.
+
+##### How it works
+
+**Streaming computation**
+
+The node maintains a list of strokes, where each stroke is a sequence of 3D points. On each joint state message:
+1. Evaluates forward kinematics to get the current end-effector position `(x, y, z)`
+2. If the position is within the drawing zone (z between `z_min` and `z_max`), adds the point to the current stroke
+3. When the end-effector leaves the drawing zone, the current stroke ends and a new one begins
+
+
+##### Node architecture
+
+| Element | Detail |
+|---------|--------|
+| Node name | `path_laser` |
+| Subscriber | `/joint_states` — `sensor_msgs/JointState` |
+| Publisher | `/ee_path_marker6` — `visualization_msgs/Marker` (line-strip) |
+| Marker type | `LINE_STRIP` (red, semi-transparent) |
+| Update rate | On each joint state message (variable) |
+| Drawing zone | `z_min = 0.0 m` to `z_max = 40.0 m` (configurable) |
+
+##### How to run
+
+**Simulation:**
+
+```bash
+# Terminal 1 — start the simulation
+source install/setup.bash
+ros2 launch lerobot sim_position.launch.py
+
+# Terminal 2 — run the path laser node
+source install/setup.bash
+ros2 run python_controllers path_laser
+
+# Terminal 3 — run the draw trajectory node
+source install/setup.bash
+ros2 run python_controllers draw_traj
+
+# In RViz: Add a Marker display and set topic to /ee_path_marker6
+```
+
+**Real hardware:**
+
+```bash
+# Terminal 1 — start the hardware driver and joint state publisher
+source install/setup.bash
+ros2 launch lerobot hw_position.launch.py
+
+# Terminal 2 — run the path laser node
+source install/setup.bash
+ros2 run python_controllers path_laser
+
+# Terminal 3 — run the draw trajectory node
+source install/setup.bash
+ros2 run python_controllers draw_traj
+
+# In RViz: Add a Marker display and set topic to /ee_path_marker6
+```
+
+
+## Task 3: Jacobian Analysis & Velocity Control
+
+This task derives and analyzes the Jacobian matrix of the robot arm, and implements velocity-based control. It is split across three files: symbolic derivation, pose analysis, and real-time velocity control.
+
+---
+
+### Part 1: `jacobian.py` — Jacobian Derivation & Numeric Functions
+
+#### What it does
+
+This file derives the Jacobian matrix symbolically using SymPy, simplifies it using trigonometric identities, and generates fast numerical functions for forward kinematics and both linear and rotational Jacobians. The Jacobian maps joint velocities to end-effector Cartesian velocities.
+
+#### How it works
+
+**Symbolic derivation**
+
+Starting from the symbolic forward kinematics (imported from `fwd_complete.py`), the pose vector `[x, y, z, roll, pitch, yaw]` is differentiated with respect to each of the five joint angles. This produces the full 6×5 Jacobian matrix:
+
+```
+J = [∂x/∂θ₁  ∂x/∂θ₂  ∂x/∂θ₃  ∂x/∂θ₄  ∂x/∂θ₅]
+    [  ...                                    ]
+    [∂yaw/∂θ₁  ∂yaw/∂θ₂  ∂yaw/∂θ₃  ∂yaw/∂θ₄  ∂yaw/∂θ₅]
+```
+
+The matrix is split into two 3×5 sub-matrices:
+- **Linear Jacobian** `J_lin`: maps joint velocities to end-effector linear velocity
+- **Rotational Jacobian** `J_rot`: maps joint velocities to end-effector rotational velocity (RPY rates)
+
+**Numeric compilation**
+
+SymPy expressions are compiled into fast numpy-based functions using `lambdify()`. This allows real-time evaluation without the overhead of symbolic computation.
+
+**Output:**
+
+Running `python3 jacobian.py` prints the simplified symbolic Jacobians in both human-readable and LaTeX formats, plus a numerical verification at a reference configuration.
+
+#### How to run
+
+```bash
+python3 jacobian.py
+```
+
+This generates and displays the symbolic Jacobians. First run takes ~30 seconds due to simplification cost.
+
+---
+
+### Part 2: `teste_configurations_jacobian.py` — Pose Analysis
+
+#### What it does
+
+This utility tests and analyzes the Jacobian at specific arm configurations defined in the assignment. It evaluates both linear and rotational Jacobians for each pose and reports their singular values and conditioning.
+
+#### How it works
+
+Predefined configurations are stored in a dictionary with their joint angles
+
+For each pose, the script evaluates `J_lin` and `J_rot` and prints them for analysis. This allows checking rank, manipulation margins, and whether a configuration is at a singularity.
+
+#### How to run
+
+```bash
+python3 teste_configurations_jacobian.py
+```
+
+Outputs the Jacobians for all test poses so you can analyze their properties
+
+---
+
+### Part 3: `jacobian_velocity_control.py` — Real-Time Velocity Control
+
+#### What it does
+
+This ROS 2 node implements **resolved-rate control**: it subscribes to current joint angles from `/joint_states`, computes the Jacobian pseudoinverse, and publishes joint velocity commands that track a desired end-effector Cartesian velocity in the world frame.
+
+#### How it works
+
+**Control loop** (runs at 25 Hz via `TIMER_PERIOD = 0.04 s`):
+
+1. Read current joint angles from `/joint_states`
+2. Evaluate `J_lin` (linear Jacobian) at current configuration
+3. Compute pseudoinverse: `J_lin^+ = (J_lin^T J_lin)^{-1} J_lin^T`
+4. Map desired velocity to joint velocities: `θ̇ = J_lin^+ v_desired`
+5. Publish `θ̇` as `JointTrajectory` velocity commands to `/joint_cmds`
+
+**Configuration:**
+
+| Parameter | Default |
+|-----------|---------|
+| `V_DESIRED` | `[0.1, 0.0, 0.0]` m/s (X-axis) |
+| `DURATION` | `2` seconds |
+| `TIMER_PERIOD` | `0.04` s (25 Hz) |
+
+During testing was found that increasing the velocity and reducing the duration produced better results.
+
+#### Node architecture
+
+| Element | Detail |
+|---------|--------|
+| Node name | `jacobian_velocity_control` |
+| Subscriber | `/joint_states` — `sensor_msgs/JointState` |
+| Publisher | `/joint_cmds` — `trajectory_msgs/JointTrajectory` |
+| Update rate | 25 Hz |
+| Control law | Resolved-rate: `θ̇ = J^+ v_desired` |
+
+#### How to run
+
+**Simulation (velocity control ):**
+
+```bash
+# Terminal 1 — start the simulation with velocity controller
+source install/setup.bash
+ros2 launch lerobot sim_velocity.launch.py
+
+# Terminal 2 — run the velocity control node
+source install/setup.bash
+ros2 run python_controllers jacobian_velocity_control
+```
+
+**Real hardware (velocity control):**
+
+```bash
+# Terminal 1 — start the hardware driver with velocity controller
+source install/setup.bash
+ros2 launch lerobot hw_velocity.launch.py
+
+# Terminal 2 — run the velocity control node
+source install/setup.bash
+ros2 run python_controllers jacobian_velocity_control
+```
+
+The node logs its progress every 0.5 seconds, showing the current end-effector position and joint velocity commands. At the end of the duration, it compares the actual displacement to the ideal straight-line trajectory and reports the error. 
+
+---
+
+## Task 4: Pick and Place
 
 This task implements a full pick-and-place cycle using the `pick_and_place.py` script. The goal is to pick a fragile object from one platform, place it onto a second platform and then return it to the original location, all using IK-computed trajectories with gripper control.
 
@@ -261,7 +589,7 @@ Before running on hardware, place the object on the pick platform at approximate
 
 ---
 
-## Task 3: Dynamic Cube Stacking
+## Task 5: Dynamic Cube Stacking
 
 This task implements dynamic stacking of cubes into a tower on a designated area. The goal was to stack at least three cubes stably. Two approaches were developed and tested:
 

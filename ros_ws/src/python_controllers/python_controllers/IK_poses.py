@@ -39,6 +39,7 @@ JOINT_NAMES = [
     'wrist_pitch', 'wrist_roll', 'gripper',
 ]
 
+# Publisher of the IK for all four poses, visited sequentially with a delay in between
 
 class FourPoses(Node):
     def __init__(self):

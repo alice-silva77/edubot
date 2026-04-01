@@ -1,18 +1,27 @@
-# lerobot/scripts/workspace_cloud.py
+# Publishes reachable workspace as point cloud for visualization in RViz
 import rclpy
 from rclpy.node import Node
 from sensor_msgs.msg import PointCloud2, PointField
 import numpy as np
 import struct
 
+
 class WorkspacePublisher(Node):
+    """ROS 2 node that publishes the arm's reachable workspace as a PointCloud2.
+    
+    Randomly samples joint space, computes FK for each sample, and publishes
+    40k points as a blue translucent cloud in RViz to visualize workspace bounds.
+    """
     def __init__(self):
         super().__init__('workspace_publisher')
         self.pub = self.create_publisher(PointCloud2, '/workspace_cloud', 10)
         self.timer = self.create_timer(2.0, self.publish_once)
+        
+        # Pre-compute cloud on startup (expensive)
         self.cloud = self.build_cloud()
 
     def fk_tip(self, t1, t2, t3, t4, t5):
+        """Compute gripper position from joint angles using transformation matrices."""
         def rpy(tx, ty, tz, roll, pitch, yaw):
             cr, sr = np.cos(roll), np.sin(roll)
             cp, sp = np.cos(pitch), np.sin(pitch)
@@ -40,29 +49,35 @@ class WorkspacePublisher(Node):
         return T[:3,3]
 
     def build_cloud(self):
+        """Sample random joint configurations, compute reachable end-effector positions."""
         self.get_logger().info('Sampling workspace...')
-        N = 40000
+        N = 40000  # number of random samples
         PI = np.pi
-        lims = [(-2,2), (-1.57,1.57), (-1.58,1.58), (-1.57,1.57), (-PI,PI)]
+        
+        # Joint angle limits (roughly matches physical bounds)
+        lims = [(-2, 2), (-1.57, 1.57), (-1.58, 1.58), (-1.57, 1.57), (-PI, PI)]
+        
         pts = []
         for _ in range(N):
             angles = [np.random.uniform(lo, hi) for lo, hi in lims]
             pts.append(self.fk_tip(*angles))
+        
         self.get_logger().info(f'Done. {len(pts)} points.')
         return np.array(pts, dtype=np.float32)
 
     def publish_once(self):
+        """Format point cloud message and publish periodically."""
         msg = PointCloud2()
         msg.header.stamp = self.get_clock().now().to_msg()
         msg.header.frame_id = 'world'
         pts = self.cloud
 
-        # Pack RGBA into a single float 
-        r, g, b, a = 100, 150, 255, 80  # blue-ish, a=80 out of 255 (~30% opacity)
-
-        rgba = struct.pack('BBBB', b, g, r, a)  # note: BGR order
+        # Pack RGBA color: blue-ish with ~30% opacity
+        r, g, b, a = 100, 150, 255, 80
+        rgba = struct.pack('BBBB', b, g, r, a)  # PointCloud2 expects BGR order
         rgba_float = struct.unpack('f', rgba)[0]
 
+        # Serialize points as binary data: (x, y, z, rgba_packed)
         data = []
         for p in pts:
             data.append(struct.pack('ffff', p[0], p[1], p[2], rgba_float))
@@ -82,7 +97,9 @@ class WorkspacePublisher(Node):
         msg.data = b''.join(data)
         self.pub.publish(msg)
 
+
 def main():
+    """Initialize ROS 2 and start workspace cloud publisher."""
     rclpy.init()
     node = WorkspacePublisher()
     rclpy.spin(node)

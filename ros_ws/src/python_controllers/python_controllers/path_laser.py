@@ -6,24 +6,37 @@ from geometry_msgs.msg import Point
 import numpy as np
 from rclpy.qos import QoSProfile, ReliabilityPolicy
 
+# Visualizes end-effector trajectory in RViz using forward kinematics
+
+
 class PathLaser(Node):
+    """ROS 2 node that publishes end-effector path as Marker line strips.
+    
+    Subscribes to /joint_states, computes FK locally, and publishes red lines
+    showing the path traced by the gripper tip when within drawing height bounds.
+    """
     def __init__(self):
         super().__init__('path_laser')
         qos = QoSProfile(depth=10)
         qos.reliability = ReliabilityPolicy.BEST_EFFORT
+        
+        # Subscribe to real/sim joint states
         self.sub = self.create_subscription(
             JointState, '/joint_states', self.joint_cb, qos)
+        
+        # Publish visualization markers to RViz
         self.pub = self.create_publisher(Marker, '/ee_path_marker6', 10)
 
-        self.strokes = []           # list of strokes, each is a list of Points
+        # Track strokes (continuous segments while gripper is drawing)
+        self.strokes = []
         self.current_stroke = []
         self.drawing = False
-
-        self.published_stroke_lengths = {}  # stroke_id -> last published point count
+        self.published_stroke_lengths = {}  # cache to only update changed strokes
 
         self.timer = self.create_timer(0.05, self.publish_marker)
 
     def fk_tip(self, t1, t2, t3, t4, t5):
+        """Compute gripper tip position from 5 joint angles using transformation matrices."""
         def rpy(tx, ty, tz, roll, pitch, yaw):
             cr, sr = np.cos(roll), np.sin(roll)
             cp, sp = np.cos(pitch), np.sin(pitch)
@@ -51,15 +64,13 @@ class PathLaser(Node):
         return T[:3, 3]
 
     def joint_cb(self, msg):
+        """Update path based on current joint state. Record points when drawing height is active."""
         try:
             t1, t2, t3, t4, t5 = msg.position[:5]
             p = self.fk_tip(t1, t2, t3, t4, t5)
 
-            # z_min = 0.078 constrains used to the drawing task
-            # z_max = 0.0805
-
-            z_min = 0.0
-            z_max = 40.0
+            # Only record points within drawing height bounds
+            z_min, z_max = 0.79, 0.85
 
             if z_min <= p[2] <= z_max:
                 point = Point()
@@ -68,6 +79,7 @@ class PathLaser(Node):
                 point.z = float(p[2])
 
                 if not self.drawing:
+                    # Start new stroke
                     self.current_stroke = []
                     self.strokes.append(self.current_stroke)
                     self.drawing = True
@@ -75,17 +87,19 @@ class PathLaser(Node):
                 self.current_stroke.append(point)
 
             else:
+                # Outside bounds — end current stroke
                 self.drawing = False
 
         except Exception as e:
             self.get_logger().warn(str(e))
 
     def publish_marker(self):
+        """Publish each stroke as red line marker. Only update strokes that have grown."""
         for i, stroke in enumerate(self.strokes):
             current_len = len(stroke)
             last_len = self.published_stroke_lengths.get(i, 0)
 
-            # Only republish this stroke if it has grown
+            # Skip if stroke hasn't grown (already published)
             if current_len < 2 or current_len == last_len:
                 continue
 
@@ -97,17 +111,21 @@ class PathLaser(Node):
             marker.type = Marker.LINE_STRIP
             marker.action = Marker.ADD
             marker.scale.x = 0.005
+            
+            # Red color for end-effector path
             marker.color.r = 1.0
             marker.color.g = 0.1
             marker.color.b = 0.1
             marker.color.a = 1.0
-            marker.points = list(stroke)  # snapshot to avoid race
+            
+            marker.points = list(stroke)
             self.pub.publish(marker)
 
             self.published_stroke_lengths[i] = current_len
 
 
 def main():
+    """Start the path laser visualization node."""
     rclpy.init()
     node = PathLaser()
     rclpy.spin(node)

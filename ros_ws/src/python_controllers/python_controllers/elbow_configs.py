@@ -9,6 +9,7 @@ from python_controllers.inverse_kinematics import (
     forward_kinematics, cost_function, rpy_to_matrix, rotation_error, BOUNDS,
 )
 
+# Feasible poses to be explored
 
 POSES = [
     dict(x= 0.20, y= 0.20, z= 0.20,
@@ -32,6 +33,8 @@ POSES = [
          label="Pose 4"),
 ]
 
+# Experimentally defined seeds to explore elbow-up and elbow-down configurations for each pose
+
 POSE_SEEDS = [
     # Pose 1
     [[-0.227,  0.570, -0.782,  0.355, -0.002],
@@ -47,7 +50,10 @@ POSE_SEEDS = [
      [ 0.046, -0.276,  1.784,  0.701,  1.591]],
 ]
 
+# Time in each pose
 DWELL_TIME         = 8.0   
+
+# Minimum difference in shoulder/elbow angles to consider two configurations distinct
 DISTINCT_THRESHOLD = 0.3   
 
 JOINT_NAMES = [

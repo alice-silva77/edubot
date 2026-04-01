@@ -4,50 +4,54 @@ from rclpy.node import Node
 from sensor_msgs.msg import JointState
 from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
 
+# Add paths to imports if running standalone
+import sys
+import os
+_install_dir = os.environ.get('AMENT_PREFIX_PATH', '').split(':')[0] if 'AMENT_PREFIX_PATH' in os.environ else None
+if _install_dir and _install_dir not in sys.path:
+    sys.path.insert(0, _install_dir)
 
-#  Import symbolic FK and Jacobian builders
-
+# Resolved-rate control: maps desired end-effector velocity to joint velocities via Jacobian
 from python_controllers.jacobian import build_numeric_functions
 from rclpy.qos import QoSProfile, ReliabilityPolicy
 
 qos = QoSProfile(depth=10, reliability=ReliabilityPolicy.BEST_EFFORT)
 
-
-#  Test parameters 
-V_DESIRED  = np.array([0.1, 0.0, 0.0])   # m/s in world frame (X axis)
-DURATION   = 2                           # seconds to run
-TIMER_PERIOD = 0.02                        # seconds (25 Hz, same as example)
-N_JOINTS   = 5                             # arm joints (excluding gripper)
+# Control parameters
+V_DESIRED  = np.array([0.1, 0.0, 0.0])   # target velocity: 0.1 m/s along X
+DURATION   = 2                           # run for 2 seconds
+TIMER_PERIOD = 0.04                      # 25 Hz control loop
+N_JOINTS   = 5                           # arm joints (gripper separate)
 
 
 class JacobianVelocityControl(Node):
+    """ROS 2 node implementing velocity control.
+    
+    Computes joint velocities from desired end-effector velocity using the
+    linear Jacobian pseudoinverse: theta_dot = J_lin^+ * v_desired
+    """
 
     def __init__(self, fk, J_lin):
         super().__init__('jacobian_velocity_control')
 
-        # Numeric FK and Jacobian functions
-        self._fk    = fk
-        self._J_lin = J_lin
+        self._fk    = fk       # numeric forward kinematics function
+        self._J_lin = J_lin    # numeric linear Jacobian function
 
-        # Current joint angles - updated by subscriber
-        self._theta         = None   # unknown until first message arrives
-        self._theta_initial = None   # recorded at t=0 for comparison at end
+        self._theta         = None   # current joint angles (from /joint_states)
+        self._theta_initial = None   # starting configuration for error analysis
         self._done = False
- 
-   
-        # Time tracking
         self._t_elapsed = 0.0
-        self._running   = False      # only start once we have joint angles
+        self._running   = False      # starts once first joint state arrives
 
-        # Subscriber: reads current joint angles from simulation
+        # Subscriber: reads current joint angles
         self._sub = self.create_subscription(
             JointState,
             '/joint_states',
             self._joint_state_callback,
-            qos          # <-- replace the 10 here
+            qos
         )
 
-        # Publisher: sends joint velocity commands to simulation
+        # Publisher: sends joint velocity commands 
         self._pub = self.create_publisher(
             JointTrajectory,
             'joint_cmds',
@@ -66,18 +70,14 @@ class JacobianVelocityControl(Node):
         )
 
 
-    #  Subscriber callback
     def _joint_state_callback(self, msg):
-        """
-        Reads the first N_JOINTS values from /joint_states.
-        Assumes joint ordering matches your FK convention.
-        """
+        """Store current joint angles. Record initial pose on first message."""
         if len(msg.position) < N_JOINTS:
             return
 
         self._theta = np.array(msg.position[:N_JOINTS], dtype=float)
 
-        # Record starting position once
+        # On first message, record starting configuration
         if self._theta_initial is None:
             self._theta_initial = self._theta.copy()
             pos_start = self._fk(self._theta_initial)[:3]
@@ -88,8 +88,11 @@ class JacobianVelocityControl(Node):
             self._running = True
 
 
-    #  Timer callback - resolved-rate control step at 25 Hz
     def _timer_callback(self):
+        """Execute one step of resolved-rate control at 25 Hz.
+        
+        Pseudoinverse maps desired Cartesian velocity to joint velocities
+        """
         msg   = JointTrajectory()
         point = JointTrajectoryPoint()
 
@@ -101,16 +104,10 @@ class JacobianVelocityControl(Node):
             return
 
         if self._t_elapsed < DURATION:
-            # ---- Resolved-rate control step ----
-
-            # 1. Jacobian at current configuration (read from simulation)
-            Jl = self._J_lin(self._theta)           # [3x5]
-
-            # 2. Pseudoinverse — minimum-norm joint velocity solution
-            Jl_pinv = np.linalg.pinv(Jl)            # [5x3]
-
-            # 3. Map desired Cartesian velocity -> joint velocities
-            theta_dot = Jl_pinv @ V_DESIRED          # [5]
+            # Resolved-rate control: J_lin^+ maps v → theta_dot
+            Jl = self._J_lin(self._theta)           # current Jacobian [3×5]
+            Jl_pinv = np.linalg.pinv(Jl)            # pseudoinverse [5×3]
+            theta_dot = Jl_pinv @ V_DESIRED         # joint velocity command
 
             self._t_elapsed += TIMER_PERIOD
 
@@ -126,7 +123,7 @@ class JacobianVelocityControl(Node):
             point.velocities = theta_dot.tolist() + [0.0]   # gripper stays still
 
         else:
-            # Duration reached — stop and report
+            # Duration reached; stop motion and report results
             point.velocities = [0.0] * (N_JOINTS + 1)
             if not self._done:
                 self._report_final()
@@ -137,8 +134,8 @@ class JacobianVelocityControl(Node):
         self._pub.publish(msg)
 
 
-    #  Final report — compare actual vs predicted displacement
     def _report_final(self):
+        """Compare actual end-effector path to ideal straight line trajectory."""
         pos_start = self._fk(self._theta_initial)[:3]
         pos_final = self._fk(self._theta)[:3]
 
@@ -158,20 +155,17 @@ class JacobianVelocityControl(Node):
             f'    (= v_desired * duration, ideal straight line)\n'
             f'\n'
             f'  Error                   : {error*100:.3f} cm\n'
-            f'{"="*55}\n'
-            f'  If error < ~1 cm  -> Jacobian is correct\n'
-            f'  If error is large -> check FK joint ordering or signs\n'
-            f'{"="*55}'
         )
 
 
 
 def main(args=None):
+    """Build symbolic Jacobian, then start the control node."""
     rclpy.init(args=args)
 
-    print("Building FK and Jacobian functions (one-time cost)...")
+    print("Building FK and Jacobian functions...")
     fk, J_lin, _ = build_numeric_functions()
-    print("Done. Starting node.\n")
+    print("Ready. Starting control node.\n")
 
     node = JacobianVelocityControl(fk, J_lin)
     rclpy.spin(node)

@@ -23,7 +23,6 @@ setup(
             'example_pos_traj = python_controllers.example_pos_traj:main',
             'example_vel_traj = python_controllers.example_vel_traj:main',
             'pick_and_place = python_controllers.pick_and_place:main',
-            'path_follower = python_controllers.path_follower:main',
             'small_tower = python_controllers.small_tower:main',
             'tall_tower = python_controllers.tall_tower:main',
             'IK_poses = python_controllers.IK_poses:main',
